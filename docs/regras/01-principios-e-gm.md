@@ -21,4 +21,3 @@ Medidas em OKLCH: **L** claridade (0 a 1), **C** croma, **h** matiz. "Colorizar 
 - **A matiz é fixa dentro de cada material** (desvio de 1 a 3°). O que varia é a claridade e o croma.
 - **Cada coisa vira algo real:** a galinha é um pato-real, a tocha é uma vela, o enderman é o Slender Man, a armadura de ouro é a roupa de um rei, a interface é o caderno de um explorador.
 - Temas: livro ilustrado infantil, aventura e pirataria, fazenda de verdade, monstros do cinema e o **medo desarmado**.
-- Recortes limpos: **alfa só 0 ou 255**. Os blocos cheios são 100% opacos.

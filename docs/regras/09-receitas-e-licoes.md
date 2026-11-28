@@ -14,7 +14,7 @@ Primeiro os materiais transversais (madeira, pedras), depois os lugares. Para ca
 - Um bloco de lugar escuro pede amplitude maior; um bloco iluminado de dia pede calma.
 
 ## 9.4 Conferência (a régua é a GM)
-- Desvio de matiz de 1 a 3°; diferença entre vizinhos de ~0,02 a 0,05; de 0 a 5% de pixels isolados; emenda de 0,7 a 1,2; piso de 0,24 em coisa viva; alfa só 0 ou 255.
+- Desvio de matiz de 1 a 3°; diferença entre vizinhos de ~0,02 a 0,05; de 0 a 5% de pixels isolados; emenda de 0,7 a 1,2; piso de 0,24 em coisa viva.
 - Pranchas: **mosaico 3x3, cena, cena em preto e branco e vista de longe.** Sempre ampliado.
 
 # 10. Lições

@@ -30,11 +30,11 @@ Este arquivo é o único que se lê sempre. **Todo o resto é consulta sob deman
 
 ## Estilo em 5 linhas (o resto está em docs/regras)
 - Pintada, sem contorno escuro, calma e clara. Matiz fixa dentro de cada material (1 a 3°). Cinza é cinza puro (C 0).
-- Coisa viva não desce de L 0,24; itens não descem de L 0,30. Alfa só 0 ou 255.
+- Coisa viva não desce de L 0,24; itens não descem de L 0,30.
 - O valor é relativo ao vizinho: julgar na cena (bloco) ou no slot (item).
 - Medir em OKLCH, nunca HSL.
 
 ## Ao terminar / quando o Gabriel aprovar
-- Salvar a textura final no caminho certo em `assets/minecraft/textures/` (16x16 salvo outro tamanho combinado; `salvar()` força o alfa). Imagem sem lugar → `inbox/`.
+- Salvar a textura final no caminho certo em `assets/minecraft/textures/` (16x16 salvo outro tamanho combinado). Imagem sem lugar → `inbox/`.
 - Aprovado ("ficou pronto"): **uma linha** em `docs/decisoes/<categoria>.md` (formato no topo do arquivo). Não registrar rodadas.
 - Atualizar `STATUS.md` (curto: só mudar as listas, sem histórico longo) e fazer commit + push.

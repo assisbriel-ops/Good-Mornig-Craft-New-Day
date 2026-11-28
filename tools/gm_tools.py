@@ -29,7 +29,7 @@ def abrir(p, quadro=True):
 
 def salvar(a, p):
     a = np.clip(np.rint(a), 0, 255).astype(np.uint8)
-    a[..., 3] = np.where(a[..., 3] >= 128, 255, 0); a[a[..., 3] == 0] = 0   # alfa so 0 ou 255
+    a[a[..., 3] == 0] = 0
     os.makedirs(os.path.dirname(p) or '.', exist_ok=True); Image.fromarray(a, 'RGBA').save(p)
 
 def hexs(cores): return ['#%02X%02X%02X' % tuple(int(round(v)) for v in c[:3]) for c in cores]
@@ -136,7 +136,7 @@ def medir(a):
                 vizinhos=round(float(np.median(d)), 3) if len(d) else 0, L=(round(float(L[m].min()), 2),
                 round(float(np.median(L[m])), 2), round(float(L[m].max()), 2)), C=round(float(np.median(C[m])), 3),
                 matiz=round(float(np.median(H[cm]))) if cm.any() else None,
-                cores=len(np.unique(a[m][:, :3].astype(int), axis=0)), alfa_parcial=int(((a[..., 3] > 0) & (a[..., 3] < 255)).sum()))
+                cores=len(np.unique(a[m][:, :3].astype(int), axis=0))))
 
 def comparar(texs):
     """Tabela curta: {nome: array} -> uma linha por textura (atual x opcoes x parentes)."""
