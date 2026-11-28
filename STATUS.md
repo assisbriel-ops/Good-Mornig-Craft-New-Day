@@ -58,6 +58,7 @@
 - 28/11: tartaruga (`entity/turtle/big_sea_turtle`): casco refeito, fileira central de placas hexagonais em domo + 3 placas de cada lado + borda segmentada, simétrico, juntas pintadas sem contorno escuro; laterais do casco no mesmo estilo (juntas a cada 4 px). Escama de tartaruga mantida como está. Aprovado; falta testar no jogo.
 - 28/11: ovos de sapo (`block/frogspawn`) refeitos: 6 ovinhos separados, cada um com halo claro e gosma própria, água aparecendo entre eles (no Java o bloco é recorte, sem transparência parcial). Aprovado; falta testar no jogo.
 - 28/11: bloco de bambu e descascado com nós reorganizados (espaçamentos diferentes por vara, 1 ou 2 nós). Aprovado.
+- 28/11: feixe que energiza o dragão (`end_crystal_beam`) virou uma mola branca com sombra cinza. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 26/11: **revisão do bambu.** Feito: rampas, tronco, folhas, blocos, tábua, broto, mosaico, porta e alçapão (verdes), andaimes (verdes), jangada, cerca/portão, placas, ícones do bambu e da porta. Falta: ícones da placa, placa pendurada, jangada e jangada com baú; grão/veio da tábua no bloco descascado. Alternativas para testar no jogo em `inbox/`.
@@ -73,7 +74,6 @@
 - Brilho de encantamento de armadura vestida, tridente e élitro (`misc/enchanted_glint_entity`) ainda é o vanilla: decidir se segue o dos itens.
 - Conferir `colormap()` do `gm_tools`: para planície devolve #F5C300 (amarelo).
 - Cerejeira: conferir as flores, a parte de cima não casa com as hastes que a sustentam.
-- Por último: feixe que energiza o dragão (`entity/end_crystal/end_crystal_beam`) em forma de mola/espiral ou vários círculos em volta; base branca com sombreado cinza leve.
 
 ## 📥 Inbox (imagens soltas para organizar)
 - `bamboo_block(_top)_alt2`, `stripped_bamboo_block(_top)_alt1`, `_alt2`: alternativas do bambu para testar no jogo (trocar pelos de `block/`).
