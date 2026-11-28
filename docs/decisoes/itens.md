@@ -9,3 +9,5 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `item/bamboo_door` · 27-11 · desenhado do zero em par com a porta verde: montantes e ripas com luz/sombra na casca, ripa no meio da janela, 1 nó, puxador descascado A.
 - `item/seagrass` · 28/11 · = quadro 1 do bloco `block/seagrass`, idêntico, parado.
 - `item/seagrass` · 28/11 · ícone = quadro 1 do bloco `block/seagrass` GM, idêntico e parado.
+- `item/armadillo_scute` · 28/11 · mesmo desenho, repintado na rampa do casco do tatu (#854F2B a #B1774F).
+- `item/turtle_egg` · 28/11 · bola 10x10 centralizada (margem de 3 px), luz do alto, grão no nível do bloco; cores do ovo (bloco + item anterior), 4% mais escuro.

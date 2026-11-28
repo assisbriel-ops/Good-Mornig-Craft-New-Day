@@ -53,6 +53,10 @@
 - 28/11: ícones de idioma (balão da GM) e acessibilidade (símbolo universal) + setas da lista de pacotes em madeira, no pixel dos itens. Aprovado; falta ver no jogo.
 - 28/11: ícone da grama marinha (`item/seagrass`) = quadro 1 do bloco. Aprovado.
 - 28/11: ícone da grama marinha (`item/seagrass`) = quadro 1 do bloco. Aprovado.
+- 28/11: tatu: orelhas sem a piscadinha (verso de cada orelha = frente espelhada; as duas faces ficam no mesmo lugar e brigavam). Casca de tatu (`item/armadillo_scute`) com o mesmo desenho, na rampa do casco do tatu (#854F2B a #B1774F). Aprovado; falta testar a orelha no jogo.
+- 28/11: ovo de tartaruga: item 10x10 centralizado, com grão no nível do bloco, 4% mais escuro; blocos (`turtle_egg` e os 2 rachados) também 4% mais escuros. Aprovado.
+- 28/11: tartaruga (`entity/turtle/big_sea_turtle`): casco refeito, fileira central de placas hexagonais em domo + 3 placas de cada lado + borda segmentada, simétrico, juntas pintadas sem contorno escuro; laterais do casco no mesmo estilo (juntas a cada 4 px). Escama de tartaruga mantida como está. Aprovado; falta testar no jogo.
+- 28/11: ovos de sapo (`block/frogspawn`) refeitos: 6 ovinhos separados, cada um com halo claro e gosma própria, água aparecendo entre eles (no Java o bloco é recorte, sem transparência parcial). Aprovado; falta testar no jogo.
 
 ## 🔨 Em andamento
 - 26/11: **revisão do bambu.** Feito: rampas, tronco, folhas, blocos, tábua, broto, mosaico, porta e alçapão (verdes), andaimes (verdes), jangada, cerca/portão, placas, ícones do bambu e da porta. Falta: ícones da placa, placa pendurada, jangada e jangada com baú; grão/veio da tábua no bloco descascado. Alternativas para testar no jogo em `inbox/`.
