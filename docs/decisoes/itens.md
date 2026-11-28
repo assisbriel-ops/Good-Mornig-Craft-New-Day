@@ -11,3 +11,4 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `item/seagrass` · 28/11 · ícone = quadro 1 do bloco `block/seagrass` GM, idêntico e parado.
 - `item/armadillo_scute` · 28/11 · mesmo desenho, repintado na rampa do casco do tatu (#854F2B a #B1774F).
 - `item/turtle_egg` · 28/11 · bola 10x10 centralizada (margem de 3 px), luz do alto, grão no nível do bloco; cores do ovo (bloco + item anterior), 4% mais escuro.
+- `item/end_crystal` · 28-11 · deixa de ser estrela: moldura de vidro lilás (cores da entidade) com o núcleo do beacon roxo 6x6 centralizado (2 px de folga em volta) sobre base com o desenho da rocha-matriz clareado até L 0,30 (cinza puro).

@@ -59,6 +59,8 @@
 - 28/11: ovos de sapo (`block/frogspawn`) refeitos: 6 ovinhos separados, cada um com halo claro e gosma própria, água aparecendo entre eles (no Java o bloco é recorte, sem transparência parcial). Aprovado; falta testar no jogo.
 - 28/11: bloco de bambu e descascado com nós reorganizados (espaçamentos diferentes por vara, 1 ou 2 nós). Aprovado.
 - 28/11: feixe que energiza o dragão (`end_crystal_beam`) virou uma mola branca com sombra cinza. Aprovado; falta ver no jogo.
+- 28/11: lhama do mercador com cabeçada ligada à focinheira + rédeas no pescoço. Aprovado.
+- 28/11: cristal do End (entidade e ícone): núcleo com o desenho do beacon em roxo, vidro lilás sem brilho, base da própria rocha-matriz; ícone deixou de ser estrela. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 26/11: **revisão do bambu.** Feito: rampas, tronco, folhas, blocos, tábua, broto, mosaico, porta e alçapão (verdes), andaimes (verdes), jangada, cerca/portão, placas, ícones do bambu e da porta. Falta: ícones da placa, placa pendurada, jangada e jangada com baú; grão/veio da tábua no bloco descascado. Alternativas para testar no jogo em `inbox/`.
