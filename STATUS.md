@@ -49,6 +49,7 @@
 - 28/11: cacau estágio 2 (`block/cocoa_stage2`) estava no molde antigo e quebrava no jogo (buracos na lateral e no topo); reposicionado, desenho igual. Aprovado.
 - 28/11: barra de rolagem (`widget/scroller`) consertada: o rosa e preto era a borda do nine-slice maior que a largura. Falta testar no jogo.
 - 28/11: deslizador e pesquisa (`widget/slider`, `text_field` + `_highlighted`) refeitos do zero com a faixa cinza da bigorna, degradê inteiro sem o recorte. Aprovado.
+- 28/11: contêiner do cavalo (vale também para burro, mula, lhama e camelo) adaptado do da GM antiga ao 1.21.1 + corações da montaria em marrom castanho. Aprovado; falta testar no jogo.
 
 ## 🔨 Em andamento
 - 26/11: **revisão do bambu.** Feito: rampas, tronco, folhas, blocos, tábua, broto, mosaico, porta e alçapão (verdes), andaimes (verdes), jangada, cerca/portão, placas, ícones do bambu e da porta. Falta: ícones da placa, placa pendurada, jangada e jangada com baú; grão/veio da tábua no bloco descascado. Alternativas para testar no jogo em `inbox/`.
