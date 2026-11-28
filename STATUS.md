@@ -5,7 +5,7 @@
 ## ✅ Feito
 - Estrutura do pacote criada
 - 26/11: pacote unificado GM_25-11 subido (3305 arquivos): base 25-11 + efeitos, receitas e interface, estandartes e escudos, shulker (cores e concha), colete do cão de resgate, pendências (empty_slot, light, water_overlay), variações de blocos (coarse_dirt, mud, nether_wart_block, minérios, dirt/stone/granite) e pé de mirtilo.
-- `entity/banner/base.png` e `widget/text_field` (+ `highlighted`) ficaram na versão antiga, de propósito.
+- `entity/banner/base.png` ficou na versão antiga, de propósito.
 
 - 26/11: couro de coelho com silhueta própria; ensopado de coelho só com as orelhas.
 - 26/11: favo de mel (`item/honeycomb`) menor, 3 células.
@@ -47,6 +47,8 @@
 - 28/11: farinha de osso, aldeão feliz e composteira com partícula própria: florzinha de 4 pétalas (`particle/gm_flor`) + brilhinhos `gm_cruz_0-2`, 2 flores para cada brilho (`particles/happy_villager.json`, `composter.json`). Aprovado.
 - 28/11: bolinha de experiência (`entity/experience_orb`) virou moeda dourada com anel, 15 px, igual nos 11 níveis (âmbar da estrela anterior). Alternativa em cinza pintado com anel em relevo em `inbox/`. Aprovado; falta testar no jogo.
 - 28/11: cacau estágio 2 (`block/cocoa_stage2`) estava no molde antigo e quebrava no jogo (buracos na lateral e no topo); reposicionado, desenho igual. Aprovado.
+- 28/11: barra de rolagem (`widget/scroller`) consertada: o rosa e preto era a borda do nine-slice maior que a largura. Falta testar no jogo.
+- 28/11: deslizador e pesquisa (`widget/slider`, `text_field` + `_highlighted`) refeitos do zero com a faixa cinza da bigorna, degradê inteiro sem o recorte. Aprovado.
 
 ## 🔨 Em andamento
 - 26/11: **revisão do bambu.** Feito: rampas, tronco, folhas, blocos, tábua, broto, mosaico, porta e alçapão (verdes), andaimes (verdes), jangada, cerca/portão, placas, ícones do bambu e da porta. Falta: ícones da placa, placa pendurada, jangada e jangada com baú; grão/veio da tábua no bloco descascado. Alternativas para testar no jogo em `inbox/`.
@@ -61,6 +63,10 @@
 - Zoglin: ainda é o desenho antigo do hoglin em marrom (sem crina, mancha borrada no dorso, disco de nariz, presas mais brancas que o osso GM). Decidir se segue o hoglin novo.
 - Brilho de encantamento de armadura vestida, tridente e élitro (`misc/enchanted_glint_entity`) ainda é o vanilla: decidir se segue o dos itens.
 - Conferir `colormap()` do `gm_tools`: para planície devolve #F5C300 (amarelo).
+- Cerejeira: conferir as flores, a parte de cima não casa com as hastes que a sustentam.
+- Ícone da grama marinha (`item/seagrass`) mais fiel ao bloco, se possível idêntico.
+- Bloco de bambu e bambu descascado: reorganizar a posição dos nós em relação ao bloco.
+- Menu: ícones de idioma e acessibilidade; setinhas de navegação da lista de pacotes de textura.
 
 ## 📥 Inbox (imagens soltas para organizar)
 - `bamboo_block(_top)_alt2`, `stripped_bamboo_block(_top)_alt1`, `_alt2`: alternativas do bambu para testar no jogo (trocar pelos de `block/`).
