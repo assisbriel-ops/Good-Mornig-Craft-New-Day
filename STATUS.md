@@ -73,7 +73,6 @@
 - Brilho de encantamento de armadura vestida, tridente e élitro (`misc/enchanted_glint_entity`) ainda é o vanilla: decidir se segue o dos itens.
 - Conferir `colormap()` do `gm_tools`: para planície devolve #F5C300 (amarelo).
 - Cerejeira: conferir as flores, a parte de cima não casa com as hastes que a sustentam.
-- Por último: feixe que energiza o dragão (cristal do End) em mola/espiral ou vários círculos em volta, base branca com leve sombra cinza.
 - Por último: feixe que energiza o dragão (`entity/end_crystal/end_crystal_beam`) em forma de mola/espiral ou vários círculos em volta; base branca com sombreado cinza leve.
 
 ## 📥 Inbox (imagens soltas para organizar)
