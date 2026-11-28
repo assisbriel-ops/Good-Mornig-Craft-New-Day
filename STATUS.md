@@ -46,6 +46,7 @@
 - 28/11: água integrada ao azul que o jogo dá à água (água GM cinza × #3F76E4, matiz azul-royal, claridade e saturação mantidas): respingos (`splash_0-3`), esteira da pesca (`gm_pesca_0-3`), visão debaixo d'água (`misc/underwater`), chuva (`environment/rain`), água do balde e dos 6 baldes com bicho (só os pixels de água; o bacalhau azul ficou). Bolhas e estouro sem mudança. Falta testar no jogo e o "ficou pronto".
 - 28/11: farinha de osso, aldeão feliz e composteira com partícula própria: florzinha de 4 pétalas (`particle/gm_flor`) + brilhinhos `gm_cruz_0-2`, 2 flores para cada brilho (`particles/happy_villager.json`, `composter.json`). Aprovado.
 - 28/11: bolinha de experiência (`entity/experience_orb`) virou moeda dourada com anel, 15 px, igual nos 11 níveis (âmbar da estrela anterior). Alternativa em cinza pintado com anel em relevo em `inbox/`. Aprovado; falta testar no jogo.
+- 28/11: cacau estágio 2 (`block/cocoa_stage2`) estava no molde antigo e quebrava no jogo (buracos na lateral e no topo); reposicionado, desenho igual. Aprovado.
 
 ## 🔨 Em andamento
 - 26/11: **revisão do bambu.** Feito: rampas, tronco, folhas, blocos, tábua, broto, mosaico, porta e alçapão (verdes), andaimes (verdes), jangada, cerca/portão, placas, ícones do bambu e da porta. Falta: ícones da placa, placa pendurada, jangada e jangada com baú; grão/veio da tábua no bloco descascado. Alternativas para testar no jogo em `inbox/`.
