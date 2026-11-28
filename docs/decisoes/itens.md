@@ -7,3 +7,4 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `item/rabbit_stew` · 26-11 · sem a cabeça (3x2 com olhos e nariz): só as orelhas saindo do caldo, +8% de claridade; no lugar da cabeça, caldo e cenoura (#866343, #866141, #8B6B4E, #D87D2A, #D78031, do próprio ensopado) + 1 pedaço de cenoura a mais.
 - `item/bamboo` · 27-11 · cana verde na casca (degraus 1–5, nó no 7), folha redonda de 10 px na casca (degraus 2–6).
 - `item/bamboo_door` · 27-11 · desenhado do zero em par com a porta verde: montantes e ripas com luz/sombra na casca, ripa no meio da janela, 1 nó, puxador descascado A.
+- `item/seagrass` · 28/11 · = quadro 1 do bloco `block/seagrass`, idêntico, parado.
