@@ -136,7 +136,7 @@ def medir(a):
                 vizinhos=round(float(np.median(d)), 3) if len(d) else 0, L=(round(float(L[m].min()), 2),
                 round(float(np.median(L[m])), 2), round(float(L[m].max()), 2)), C=round(float(np.median(C[m])), 3),
                 matiz=round(float(np.median(H[cm]))) if cm.any() else None,
-                cores=len(np.unique(a[m][:, :3].astype(int), axis=0))))
+                cores=len(np.unique(a[m][:, :3].astype(int), axis=0)))
 
 def comparar(texs):
     """Tabela curta: {nome: array} -> uma linha por textura (atual x opcoes x parentes)."""
