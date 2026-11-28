@@ -60,3 +60,4 @@ Regra das variações (25-11): toda variação = bloco principal intacto por bai
 - `block/cocoa_stage2` · 28/11 · só reposicionado para o molde do 1.21.1 (lateral 8x9 em x8–15/y4–12, topo 8x8 a partir dos próprios pixels, cabinho igual ao do estágio 1). Desenho e cores sem mudança. Estágios 0 e 1 já estavam certos.
 - `block/turtle_egg`, `_slightly_cracked`, `_very_cracked` · 28/11 · 4% mais escuros, desenho igual (casam com o item).
 - `block/frogspawn` · 28/11 · 6 ovinhos separados (1 px de água entre eles): célula 5x5 de cantos cortados = ovo #3A3028 + halo claro 3x3 + gosma (#C4BDBB/#BFB7B5/#BAB2B0, luz do alto à esquerda). Alfa só 0/255: no Java o frogspawn é recorte.
+- `block/bamboo_block`, `stripped_bamboo_block` (laterais) · 28/11 · nós reorganizados, mesmo desenho e cor: vara 1 em 2/9, vara 2 com 1 nó em 12, vara 3 em 5/11, vara 4 em 0/8 (linha clara + sombra embaixo); emenda vertical mantida.
