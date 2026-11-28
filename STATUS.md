@@ -50,6 +50,7 @@
 - 28/11: barra de rolagem (`widget/scroller`) consertada: o rosa e preto era a borda do nine-slice maior que a largura. Falta testar no jogo.
 - 28/11: deslizador e pesquisa (`widget/slider`, `text_field` + `_highlighted`) refeitos do zero com a faixa cinza da bigorna, degradê inteiro sem o recorte. Aprovado.
 - 28/11: contêiner do cavalo (vale também para burro, mula, lhama e camelo) adaptado do da GM antiga ao 1.21.1 + corações da montaria em marrom castanho. Aprovado; falta testar no jogo.
+- 28/11: ícones de idioma (balão da GM) e acessibilidade (símbolo universal) + setas da lista de pacotes em madeira, no pixel dos itens. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 26/11: **revisão do bambu.** Feito: rampas, tronco, folhas, blocos, tábua, broto, mosaico, porta e alçapão (verdes), andaimes (verdes), jangada, cerca/portão, placas, ícones do bambu e da porta. Falta: ícones da placa, placa pendurada, jangada e jangada com baú; grão/veio da tábua no bloco descascado. Alternativas para testar no jogo em `inbox/`.
@@ -67,7 +68,6 @@
 - Cerejeira: conferir as flores, a parte de cima não casa com as hastes que a sustentam.
 - Ícone da grama marinha (`item/seagrass`) mais fiel ao bloco, se possível idêntico.
 - Bloco de bambu e bambu descascado: reorganizar a posição dos nós em relação ao bloco.
-- Menu: ícones de idioma e acessibilidade; setinhas de navegação da lista de pacotes de textura.
 
 ## 📥 Inbox (imagens soltas para organizar)
 - `bamboo_block(_top)_alt2`, `stripped_bamboo_block(_top)_alt1`, `_alt2`: alternativas do bambu para testar no jogo (trocar pelos de `block/`).
