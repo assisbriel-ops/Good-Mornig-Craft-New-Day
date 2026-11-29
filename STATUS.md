@@ -73,6 +73,8 @@
 
 - 29/11: caldeirão: topo com borda de fora dourada e de dentro escura; paredes de dentro sem as alças (modelos próprios, todos os níveis). Aprovado; falta ver no jogo.
 
+- 29/11: base do suporte de poções com manchas centradas e beirada de cada placa 6% mais escura. Aprovado; falta ver no jogo.
+
 ## 🔨 Em andamento
 - 29/11: **lajes duplas no jeito da pedra lisa**, uma por vez: falta granito (opções mostradas), diorito e andesito polidos, com a divisão em quatro.
 - 26/11: **revisão do bambu.** Feito: rampas, tronco, folhas, blocos, tábua, broto, mosaico, porta e alçapão (verdes), andaimes (verdes), jangada, cerca/portão, placas, ícones do bambu e da porta. Falta: ícones da placa, placa pendurada, jangada e jangada com baú; grão/veio da tábua no bloco descascado. Alternativas para testar no jogo em `inbox/`.
