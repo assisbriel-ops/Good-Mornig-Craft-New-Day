@@ -76,7 +76,7 @@
 - 29/11: base do suporte de poções com manchas centradas e beirada de cada placa 6% mais escura. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
-- 29/11: **lajes duplas no jeito da pedra lisa**, uma por vez: falta granito (opções mostradas), diorito e andesito polidos, com a divisão em quatro.
+- 29/11: **lajes duplas no jeito da pedra lisa**, uma por vez: granito polido feito (aba inteira, divisão em quatro, pinta extra na laje de baixo); falta diorito (opções mostradas) e andesito.
 - 26/11: **revisão do bambu.** Feito: rampas, tronco, folhas, blocos, tábua, broto, mosaico, porta e alçapão (verdes), andaimes (verdes), jangada, cerca/portão, placas, ícones do bambu e da porta. Falta: ícones da placa, placa pendurada, jangada e jangada com baú; grão/veio da tábua no bloco descascado. Alternativas para testar no jogo em `inbox/`.
 - 26/11: menu do beacon (`gui/container/beacon` + `sprites/container/beacon/*`): papel do baú duplo, painéis rebaixados, pirâmides de blocos de minério, botões de madeira, escolhido = face do beacon, visto/X das lãs. Falta testar no jogo e o "ficou pronto".
 
