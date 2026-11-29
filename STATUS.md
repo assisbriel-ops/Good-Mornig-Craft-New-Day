@@ -71,6 +71,8 @@
 
 - 29/11: lajes duplas com risco no meio (modelo próprio `*_slab_double` + textura `*_slab_side`; a laje sozinha não muda): quartzo, arenito e arenito vermelho lisos com risco −12% e filete +6% logo abaixo (aprovado); ardósia polida no jeito da pedra lisa (aba clara, sulco, miolo em degradê, 70% da força), mancha da metade de baixo suavizada; tufo polido igual (sem o filete claro dos lados), sulco e base da metade de baixo espelhados para não formar coluna clara. Falta testar no jogo.
 
+- 29/11: caldeirão: topo com borda de fora dourada e de dentro escura; paredes de dentro sem as alças (modelos próprios, todos os níveis). Aprovado; falta ver no jogo.
+
 ## 🔨 Em andamento
 - 29/11: **lajes duplas no jeito da pedra lisa**, uma por vez: falta pedra negra polida (opções mostradas); depois granito, diorito e andesito polidos com a divisão em quatro do talhado.
 - 26/11: **revisão do bambu.** Feito: rampas, tronco, folhas, blocos, tábua, broto, mosaico, porta e alçapão (verdes), andaimes (verdes), jangada, cerca/portão, placas, ícones do bambu e da porta. Falta: ícones da placa, placa pendurada, jangada e jangada com baú; grão/veio da tábua no bloco descascado. Alternativas para testar no jogo em `inbox/`.
