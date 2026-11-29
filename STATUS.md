@@ -69,7 +69,10 @@
 
 - 29/11: rebolo (`gui/container/grindstone`): base da fornalha; espada de ouro GM (cabo escuro do cabo da espada de ferro) no tamanho do martelo da bigorna; painel rebaixado simétrico aos 2 slots; slots fundos; resultado em slot quadrado grande. Falta o X de "não dá", testar no jogo e o "ficou pronto".- 29/11: raízes do mangue retas com a casca do tronco, topo casado com as laterais. Aprovado.
 
+- 29/11: lajes duplas com risco no meio (modelo próprio `*_slab_double` + textura `*_slab_side`; a laje sozinha não muda): quartzo, arenito e arenito vermelho lisos com risco −12% e filete +6% logo abaixo (aprovado); ardósia polida no jeito da pedra lisa (aba clara, sulco, miolo em degradê, 70% da força), mancha da metade de baixo suavizada. Falta testar no jogo.
+
 ## 🔨 Em andamento
+- 29/11: **lajes duplas no jeito da pedra lisa**, uma por vez: falta tufo polido (opções mostradas) e pedra negra polida. Granito, diorito e andesito polidos já têm o risco no desenho.
 - 26/11: **revisão do bambu.** Feito: rampas, tronco, folhas, blocos, tábua, broto, mosaico, porta e alçapão (verdes), andaimes (verdes), jangada, cerca/portão, placas, ícones do bambu e da porta. Falta: ícones da placa, placa pendurada, jangada e jangada com baú; grão/veio da tábua no bloco descascado. Alternativas para testar no jogo em `inbox/`.
 - 26/11: menu do beacon (`gui/container/beacon` + `sprites/container/beacon/*`): papel do baú duplo, painéis rebaixados, pirâmides de blocos de minério, botões de madeira, escolhido = face do beacon, visto/X das lãs. Falta testar no jogo e o "ficou pronto".
 
@@ -77,6 +80,12 @@
 - 26/11: tijolo do nether rachado (`block/cracked_nether_bricks`): desenho do Gabriel; só as 25 px abaixo de L 0,15 subiram para 0,15 (mesmo matiz e saturação). Falta testar no jogo e o "ficou pronto".
 
 ## 📋 Próximo
+- Tufo cinzelado: topo idêntico à lateral.
+- Tijolo de tufo cinzelado: pensar em topo novo mais coerente e conferir o grão do detalhe.
+- Ardósia abissal: travar o topo para não girar.
+- Tijolo de ardósia cinzelado: conferir se não está escuro demais.
+- Lâmpada de cobre acesa sem sinal: centro igual ao da energizada.
+- Raiz do mangue exposta (`mangrove_roots_side`): corte entre os dois troncos da esquerda, na linha mais escura.
 - Rodada 29/11 em espera (opções já mostradas): para-raios simplificado, cobre cortado com menos grão.
 - Ícones de slot vazio da armadura (`empty_armor_slot_*`, também no inventário) em contorno marrom, diferente dos outros cinza pintados: Gabriel decide depois.
 - Piglin bruto "sem uma orelha" no jogo: a textura tem as duas orelhas (iguais às do piglin); falta print para achar a causa.
@@ -86,6 +95,7 @@
 - Cerejeira: conferir as flores, a parte de cima não casa com as hastes que a sustentam.
 
 ## 📥 Inbox (imagens soltas para organizar)
+- `polished_deepslate/tuff/blackstone_slab_side_alt1`: laje dupla com a moldura recortada em cada metade (versão mecânica, alternativa).
 - `bamboo_block(_top)_alt2`, `stripped_bamboo_block(_top)_alt1`, `_alt2`: alternativas do bambu para testar no jogo (trocar pelos de `block/`).
 - `kelp_alt1` + `kelp_plant_alt1` (kelp redesenhado) e `seagrass_alt1` (seagrass antiga ajustada), com `.mcmeta`: alternativas das algas para testar no jogo.
 - `enchanted_glint_item_alt1`: alternativa do brilho de encantamento (olho do Ender só até o médio, mais perto do roxo conhecido) para testar no jogo (trocar por `misc/enchanted_glint_item`).
