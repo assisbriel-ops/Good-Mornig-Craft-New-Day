@@ -64,3 +64,5 @@ Regra das variações (25-11): toda variação = bloco principal intacto por bai
 - `block/crying_obsidian` · 29/11 · sobre a obsidiana GM, acesas só as 4 pedras que não tocam a borda (emenda limpa com a obsidiana comum), violeta da obsidiana chorona anterior, mais claro no meio de cada pedra; sem animação.
 - `block/nether_sprouts` · 29/11 · desenho igual, 2 colunas a menos, 1 px livre de cada lado.
 - `block/*copper_bulb_lit` (4 estágios, com e sem cera) · 29/11 · acesa sem sinal: só o centro aceso, os 4 vidros dos cantos apagados (vidro da lâmpada apagada). Com sinal (`_lit_powered`) segue toda acesa.
+- `block/chorus_flower`, `block/chorus_flower_dead` · 29-11 · flor em xis: 4 pétalas redondas 4x4 nas diagonais + 4 botões 2x2 + miolo 4x4, tudo dentro de 2 px de borda (o jogo usa a borda na lateral); pétalas e fundo na pérola do Ender (#5F516A a #C0BBC5), miolo na íris do olho do Ender (#623C83 a #A28BB5). Murcha: mesmo desenho um degrau abaixo, miolo em pérola.
+- `blockstates/bedrock.json` · 29-11 · rocha-matriz sem rotação aleatória (uma variante só).

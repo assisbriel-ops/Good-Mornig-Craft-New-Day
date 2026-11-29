@@ -14,3 +14,5 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `item/end_crystal` · 28-11 · deixa de ser estrela: moldura de vidro lilás (cores da entidade) com o núcleo do beacon roxo 6x6 centralizado (2 px de folga em volta) sobre base com o desenho da rocha-matriz clareado até L 0,30 (cinza puro).
 - `item/nether_sprouts` · 29/11 · desenho do bloco apertado em 10 colunas, 3 px livres de cada lado, centralizado na altura.
 - `item/raw_iron` · 29/11 · silhueta do ouro bruto (pedra grande + pedrinha) nas cores do ferro bruto anterior; sem o pixel escuro de baixo; centralizado na altura.
+- `item/chorus_fruit` · 29-11 · botão da flor de coro: 4 pétalas da flor (pérola do Ender) juntas em volta do miolo violeta (íris do olho do Ender), corpo em losango #5F516A aparecendo entre as pétalas; 12x12.
+- `item/popped_chorus_fruit` · 29-11 · a flor estourada: pétalas e botões soltos, tamanhos e posições irregulares, no malva do purpur (#6D5567 a #AC94A6), miolo claro (#AC94A6 → pérola #DDDBE0).

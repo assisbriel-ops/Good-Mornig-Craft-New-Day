@@ -61,6 +61,7 @@
 - 28/11: lhama do mercador com cabeçada ligada à focinheira + rédeas no pescoço. Aprovado.
 - 28/11: cristal do End (entidade e ícone): núcleo com o desenho do beacon em roxo, vidro lilás sem brilho, base da própria rocha-matriz; ícone deixou de ser estrela. Aprovado; falta ver no jogo.
 - 29/11: obsidiana chorona (4 pedras acesas no miolo), letras p/q, broto do Nether (bloco e item), lâmpada de cobre acesa sem sinal só no centro, minério bruto de ferro (forma do ouro bruto). Aprovado.
+- 29/11: coro: flor em xis com 2 px de borda + murcha no mesmo desenho; fruta = botão com corpo em losango; fruta estourada = pétalas soltas irregulares em malva do purpur. Rocha-matriz sem rotação aleatória. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 26/11: **revisão do bambu.** Feito: rampas, tronco, folhas, blocos, tábua, broto, mosaico, porta e alçapão (verdes), andaimes (verdes), jangada, cerca/portão, placas, ícones do bambu e da porta. Falta: ícones da placa, placa pendurada, jangada e jangada com baú; grão/veio da tábua no bloco descascado. Alternativas para testar no jogo em `inbox/`.
