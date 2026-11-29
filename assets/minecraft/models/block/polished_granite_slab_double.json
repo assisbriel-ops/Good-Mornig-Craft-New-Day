@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:block/cube_column",
   "textures": {
-    "end": "minecraft:block/polished_granite",
+    "end": "minecraft:block/polished_granite_slab_top",
     "side": "minecraft:block/polished_granite_slab_side"
   }
 }
