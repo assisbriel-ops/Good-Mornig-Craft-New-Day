@@ -62,6 +62,8 @@
 - 28/11: cristal do End (entidade e ícone): núcleo com o desenho do beacon em roxo, vidro lilás sem brilho, base da própria rocha-matriz; ícone deixou de ser estrela. Aprovado; falta ver no jogo.
 - 29/11: obsidiana chorona (4 pedras acesas no miolo), letras p/q, broto do Nether (bloco e item), lâmpada de cobre acesa sem sinal só no centro, minério bruto de ferro (forma do ouro bruto). Aprovado.
 - 29/11: coro: flor em xis com 2 px de borda + murcha no mesmo desenho; fruta = botão com corpo em losango; fruta estourada = pétalas soltas irregulares em malva do purpur. Rocha-matriz sem rotação aleatória. Aprovado; falta ver no jogo.
+- 29/11: bloco de mel (`honey_block_*`) novo a partir da lava, girado 180°, parado. Aprovado; falta ver no jogo.
+- 29/11: planta plataforma grande (`big_dripleaf_top`) sem o talinho, 1 px para trás, folha esquerda 1 px abaixo. Aprovado.
 
 ## 🔨 Em andamento
 - 26/11: **revisão do bambu.** Feito: rampas, tronco, folhas, blocos, tábua, broto, mosaico, porta e alçapão (verdes), andaimes (verdes), jangada, cerca/portão, placas, ícones do bambu e da porta. Falta: ícones da placa, placa pendurada, jangada e jangada com baú; grão/veio da tábua no bloco descascado. Alternativas para testar no jogo em `inbox/`.
@@ -71,6 +73,7 @@
 - 26/11: tijolo do nether rachado (`block/cracked_nether_bricks`): desenho do Gabriel; só as 25 px abaixo de L 0,15 subiram para 0,15 (mesmo matiz e saturação). Falta testar no jogo e o "ficou pronto".
 
 ## 📋 Próximo
+- Rodada 29/11 em espera (opções já mostradas): placa de bambu (veio), raízes do mangue retas, para-raios simplificado, cobre cortado com menos grão.
 - Ícones de slot vazio da armadura (`empty_armor_slot_*`, também no inventário) em contorno marrom, diferente dos outros cinza pintados: Gabriel decide depois.
 - Piglin bruto "sem uma orelha" no jogo: a textura tem as duas orelhas (iguais às do piglin); falta print para achar a causa.
 - Zoglin: ainda é o desenho antigo do hoglin em marrom (sem crina, mancha borrada no dorso, disco de nariz, presas mais brancas que o osso GM). Decidir se segue o hoglin novo.
