@@ -73,6 +73,9 @@
 - 29/11: família do quartzo refeita a partir do canônico GM (bloco, liso, pilar, cinzelado, tijolo, laje dupla), cor marfim com brancos contidos. Aprovado; falta testar no jogo.
 
 - 29/11: tela da bancada de poções refeita (papel quente, slots escuros, frascos redondos, linhas do desenho do Gabriel). Aprovado; falta ver no jogo.
+- 29/11: pé de mirtilo (4 estágios) com folhas mais perto do pinheiro e mirtilos com metade do contraste. Aprovado.
+- 29/11: cobre encerado (4 blocos inteiros) mais saturado e com brilho mais forte, em diagonal macia. Aprovado. Cortado encerado não acompanhou (perguntar).
+- 29/11: mosaico de bambu com 4 tocos no centro (furinho no meio). Aprovado.
 
 ## 🔨 Em andamento
 - 29/11: **lajes duplas no jeito da pedra lisa**, uma por vez: falta tufo polido (opções mostradas) e pedra negra polida. Granito, diorito e andesito polidos já têm o risco no desenho.
