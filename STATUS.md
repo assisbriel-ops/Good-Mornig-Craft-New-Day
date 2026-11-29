@@ -72,7 +72,7 @@
 - 29/11: lajes duplas com risco no meio (modelo próprio `*_slab_double` + textura `*_slab_side`; a laje sozinha não muda): quartzo, arenito e arenito vermelho lisos com risco −12% e filete +6% logo abaixo (aprovado); ardósia polida no jeito da pedra lisa (aba clara, sulco, miolo em degradê, 70% da força), mancha da metade de baixo suavizada. Falta testar no jogo.
 - 29/11: família do quartzo refeita a partir do canônico GM (bloco, liso, pilar, cinzelado, tijolo, laje dupla), cor marfim com brancos contidos. Aprovado; falta testar no jogo.
 
-- 29/11: tela da bancada de poções refeita (papel quente, slots escuros, frascos redondos, linhas do desenho do Gabriel). Aprovado; falta ver no jogo.
+- 29/11: bancada de poções refeita (tela, espirais no lugar das bolhas, gota no lugar da seta, barra do pó de blaze). Aprovado; falta ver no jogo.
 - 29/11: pé de mirtilo (4 estágios) com folhas mais perto do pinheiro e mirtilos com metade do contraste. Aprovado.
 - 29/11: cobre encerado (4 blocos inteiros) mais saturado e com brilho mais forte, em diagonal macia. Aprovado. Cortado encerado não acompanhou (perguntar).
 - 29/11: mosaico de bambu com 4 tocos no centro (furinho no meio). Aprovado.
