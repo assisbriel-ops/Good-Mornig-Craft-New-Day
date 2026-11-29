@@ -69,10 +69,10 @@
 
 - 29/11: rebolo (`gui/container/grindstone`): base da fornalha; espada de ouro GM (cabo escuro do cabo da espada de ferro) no tamanho do martelo da bigorna; painel rebaixado simétrico aos 2 slots; slots fundos; resultado em slot quadrado grande. Falta o X de "não dá", testar no jogo e o "ficou pronto".- 29/11: raízes do mangue retas com a casca do tronco, topo casado com as laterais. Aprovado.
 
-- 29/11: lajes duplas com risco no meio (modelo próprio `*_slab_double` + textura `*_slab_side`; a laje sozinha não muda): quartzo, arenito e arenito vermelho lisos com risco −12% e filete +6% logo abaixo (aprovado); ardósia polida no jeito da pedra lisa (aba clara, sulco, miolo em degradê, 70% da força), mancha da metade de baixo suavizada. Falta testar no jogo.
+- 29/11: lajes duplas com risco no meio (modelo próprio `*_slab_double` + textura `*_slab_side`; a laje sozinha não muda): quartzo, arenito e arenito vermelho lisos com risco −12% e filete +6% logo abaixo (aprovado); ardósia polida no jeito da pedra lisa (aba clara, sulco, miolo em degradê, 70% da força), mancha da metade de baixo suavizada; tufo polido igual (sem o filete claro dos lados), sulco e base da metade de baixo espelhados para não formar coluna clara. Falta testar no jogo.
 
 ## 🔨 Em andamento
-- 29/11: **lajes duplas no jeito da pedra lisa**, uma por vez: falta tufo polido (opções mostradas) e pedra negra polida. Granito, diorito e andesito polidos já têm o risco no desenho.
+- 29/11: **lajes duplas no jeito da pedra lisa**, uma por vez: falta pedra negra polida (opções mostradas); depois granito, diorito e andesito polidos com a divisão em quatro do talhado.
 - 26/11: **revisão do bambu.** Feito: rampas, tronco, folhas, blocos, tábua, broto, mosaico, porta e alçapão (verdes), andaimes (verdes), jangada, cerca/portão, placas, ícones do bambu e da porta. Falta: ícones da placa, placa pendurada, jangada e jangada com baú; grão/veio da tábua no bloco descascado. Alternativas para testar no jogo em `inbox/`.
 - 26/11: menu do beacon (`gui/container/beacon` + `sprites/container/beacon/*`): papel do baú duplo, painéis rebaixados, pirâmides de blocos de minério, botões de madeira, escolhido = face do beacon, visto/X das lãs. Falta testar no jogo e o "ficou pronto".
 
