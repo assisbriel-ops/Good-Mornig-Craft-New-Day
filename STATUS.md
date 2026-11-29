@@ -29,7 +29,6 @@
 - 27/11: arenitos: cinzelados (normal refeito a partir do vermelho, encaixe com o tijolo, topo com moldura), bases de peças grandes (`sandstone_bottom`, `red_sandstone_bottom`) e modelos novos `cut_sandstone`, `cut_sandstone_slab(_top)`, `chiseled_*`. Falta testar no jogo e o "ficou pronto".
 - 27/11: ninho de abelha (`bee_nest_top`): topo novo em domo, claro no centro, emendando com a lateral.
 - 27/11: cobre encerado (4 blocos inteiros) refeito: brilho metálico leve e largo, sem embranquecer; cada estágio sobre o seu cobre normal. Cortado, cinzelado, grade, lâmpada, porta e alçapão encerados ficaram como estavam.
-- 27/11: obsidiana chorona (`block/crying_obsidian`) sem animação: ficou parada no quadro 1 (o mais brilhante); `.mcmeta` removido. Falta o "ficou pronto".
 - 27/11: tear: topo girado (pano encaixa no pano da frente); atrás nova `block/loom_back` (prateleiras vazias, fundo com a madeira da bancada de cartografia) via modelo próprio `models/block/loom.json`; novelos só nas laterais. Falta testar no jogo e o "ficou pronto".
 - 27/11: pepino-do-mar (`block/sea_pickle`) refeito no clima dos corais: verde-oliva +18%, poros suaves, fio de luz amarelo claro conectado (pedra luminosa + leque de coral-de-chifre). Ícone `item/sea_pickle` ainda o antigo. Falta testar no jogo e o "ficou pronto".
 - 27/11: brilho de encantamento dos itens (`misc/enchanted_glint_item`, 128x128): 10 faixas verticais que passam da esquerda para a direita, rampa inteira do olho do Ender (#331C47 → #B49DC8), item sempre banhado (piso 25%) com frestas finas sem cor. Alternativa com o olho só até #9367BC em `inbox/`. Falta testar no jogo e o "ficou pronto".
@@ -61,6 +60,7 @@
 - 28/11: feixe que energiza o dragão (`end_crystal_beam`) virou uma mola branca com sombra cinza. Aprovado; falta ver no jogo.
 - 28/11: lhama do mercador com cabeçada ligada à focinheira + rédeas no pescoço. Aprovado.
 - 28/11: cristal do End (entidade e ícone): núcleo com o desenho do beacon em roxo, vidro lilás sem brilho, base da própria rocha-matriz; ícone deixou de ser estrela. Aprovado; falta ver no jogo.
+- 29/11: obsidiana chorona (4 pedras acesas no miolo), letras p/q, broto do Nether (bloco e item), lâmpada de cobre acesa sem sinal só no centro, minério bruto de ferro (forma do ouro bruto). Aprovado.
 
 ## 🔨 Em andamento
 - 26/11: **revisão do bambu.** Feito: rampas, tronco, folhas, blocos, tábua, broto, mosaico, porta e alçapão (verdes), andaimes (verdes), jangada, cerca/portão, placas, ícones do bambu e da porta. Falta: ícones da placa, placa pendurada, jangada e jangada com baú; grão/veio da tábua no bloco descascado. Alternativas para testar no jogo em `inbox/`.

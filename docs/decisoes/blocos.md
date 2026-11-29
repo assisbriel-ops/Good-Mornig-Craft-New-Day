@@ -61,3 +61,6 @@ Regra das variações (25-11): toda variação = bloco principal intacto por bai
 - `block/turtle_egg`, `_slightly_cracked`, `_very_cracked` · 28/11 · 4% mais escuros, desenho igual (casam com o item).
 - `block/frogspawn` · 28/11 · 6 ovinhos separados (1 px de água entre eles): célula 5x5 de cantos cortados = ovo #3A3028 + halo claro 3x3 + gosma (#C4BDBB/#BFB7B5/#BAB2B0, luz do alto à esquerda).
 - `block/bamboo_block`, `stripped_bamboo_block` (laterais) · 28/11 · nós reorganizados, mesmo desenho e cor: vara 1 em 2/9, vara 2 com 1 nó em 12, vara 3 em 5/11, vara 4 em 0/8 (linha clara + sombra embaixo); emenda vertical mantida.
+- `block/crying_obsidian` · 29/11 · sobre a obsidiana GM, acesas só as 4 pedras que não tocam a borda (emenda limpa com a obsidiana comum), violeta da obsidiana chorona anterior, mais claro no meio de cada pedra; sem animação.
+- `block/nether_sprouts` · 29/11 · desenho igual, 2 colunas a menos, 1 px livre de cada lado.
+- `block/*copper_bulb_lit` (4 estágios, com e sem cera) · 29/11 · acesa sem sinal: só o centro aceso, os 4 vidros dos cantos apagados (vidro da lâmpada apagada). Com sinal (`_lit_powered`) segue toda acesa.

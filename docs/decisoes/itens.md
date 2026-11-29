@@ -12,3 +12,5 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `item/armadillo_scute` · 28/11 · mesmo desenho, repintado na rampa do casco do tatu (#854F2B a #B1774F).
 - `item/turtle_egg` · 28/11 · bola 10x10 centralizada (margem de 3 px), luz do alto, grão no nível do bloco; cores do ovo (bloco + item anterior), 4% mais escuro.
 - `item/end_crystal` · 28-11 · deixa de ser estrela: moldura de vidro lilás (cores da entidade) com o núcleo do beacon roxo 6x6 centralizado (2 px de folga em volta) sobre base com o desenho da rocha-matriz clareado até L 0,30 (cinza puro).
+- `item/nether_sprouts` · 29/11 · desenho do bloco apertado em 10 colunas, 3 px livres de cada lado, centralizado na altura.
+- `item/raw_iron` · 29/11 · silhueta do ouro bruto (pedra grande + pedrinha) nas cores do ferro bruto anterior; sem o pixel escuro de baixo; centralizado na altura.
