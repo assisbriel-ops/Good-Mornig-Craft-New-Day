@@ -67,7 +67,8 @@
 - 29/11: placas de bambu (pendurada na tela de escrever e em pé) com veio leve + granulado ±1%, nenhum vizinho igual. Aprovado.
 - 29/11: raízes do mangue retas com casca do tronco (4 raízes, 3 vãos) + topo casado com as laterais. Aprovado.
 
-- 29/11: rebolo (`gui/container/grindstone`): base da fornalha; espada de ouro GM (cabo escuro do cabo da espada de ferro) no tamanho do martelo da bigorna; painel rebaixado simétrico aos 2 slots; slots fundos; resultado em slot quadrado grande. Falta o X de "não dá", testar no jogo e o "ficou pronto".
+- 29/11: rebolo (`gui/container/grindstone`): base da fornalha; espada de ouro GM (cabo escuro do cabo da espada de ferro) no tamanho do martelo da bigorna; painel rebaixado simétrico aos 2 slots; slots fundos; resultado em slot quadrado grande. Falta o X de "não dá", testar no jogo e o "ficou pronto".- 29/11: raízes do mangue retas com a casca do tronco, topo casado com as laterais. Aprovado.
+
 ## 🔨 Em andamento
 - 26/11: **revisão do bambu.** Feito: rampas, tronco, folhas, blocos, tábua, broto, mosaico, porta e alçapão (verdes), andaimes (verdes), jangada, cerca/portão, placas, ícones do bambu e da porta. Falta: ícones da placa, placa pendurada, jangada e jangada com baú; grão/veio da tábua no bloco descascado. Alternativas para testar no jogo em `inbox/`.
 - 26/11: menu do beacon (`gui/container/beacon` + `sprites/container/beacon/*`): papel do baú duplo, painéis rebaixados, pirâmides de blocos de minério, botões de madeira, escolhido = face do beacon, visto/X das lãs. Falta testar no jogo e o "ficou pronto".
