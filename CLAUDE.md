@@ -1,4 +1,6 @@
-# Textura GM (GoodMorning Craft) — Minecraft Java 1.21.1, pack_format 34
+# Good Morning Craft: New Day (GM) — Minecraft Java 1.21.1, pack_format 34
+
+Nome oficial do pacote (30/11): **Good Morning Craft: New Day**. Usar essa grafia em tudo (o repo tem "Mornig" no endereço).
 
 Este arquivo é o único que se lê sempre. **Todo o resto é consulta sob demanda:** abra só o arquivo (e a seção) do pedido. Não leia pastas inteiras, não liste `assets/` inteira, não baixe o zip do projeto (o pacote inteiro já está aqui no repo).
 
