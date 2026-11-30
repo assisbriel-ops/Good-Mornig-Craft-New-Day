@@ -85,3 +85,17 @@ class Tela:
     def img(s):
         out = np.concatenate([rgb(s.lab), np.full((s.h, s.w, 1), 255.)], -1)
         return out
+
+
+def grade15(mapa, pal, fundo='', seed=3, grao_fundo=.012, grao_motivo=.004):
+    """Quadro 1x1 (32x32): mapa de 15 linhas x 15 letras, cada letra = celula de 2x2 px dentro da moldura.
+    pal = {letra: hex da GM}. Letras em `fundo` levam o grao normal; o motivo so um grao bem leve."""
+    g = [r.replace(' ', '') for r in mapa]
+    assert len(g) == 15 and all(len(r) == 15 for r in g), [len(r) for r in g]
+    t = Tela(32, 32, seed); bg = np.zeros((32, 32), bool)
+    for y, row in enumerate(g):
+        for x, ch in enumerate(row):
+            t.lab[1+2*y:3+2*y, 1+2*x:3+2*x] = H(pal[ch])
+            if ch in fundo: bg[1+2*y:3+2*y, 1+2*x:3+2*x] = True
+    t.grao(grao_fundo, bg.astype(float)); t.grao(grao_motivo, (~bg).astype(float))
+    t.moldura(); return t.img()
