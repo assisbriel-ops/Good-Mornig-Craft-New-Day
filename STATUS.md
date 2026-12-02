@@ -103,6 +103,7 @@
 - 02/12: barra de fome virou biscoito (`hud/food_*`): biscoito 7x7 nas cores do `item/cookie` GM (massa #7D5635 a #B78457, gotas #372413); meio = mordida redonda + 2 farelos; vazio = cinza liso #282828 sem borda (igual nas duas versões); com fome = biscoito repintado nos verdes da carne podre GM. Aprovado; falta testar no jogo.
 - 02/12: corações de absorção e wither (`hud/heart/absorbing_*`, `withered_*`, 16 arquivos): coração GM repintado (forma, meio, hardcore e piscar iguais); absorção no ouro da barrinha GM (#BE8300 a #EAD182); wither nos cinzas claros do esqueleto wither GM (#302C33 a #766B7A), +26% de claridade. Aprovado; falta testar no jogo.
 - 02/12: slot genérico (`container/slot`) saiu do vanilla: forma dos slots do cavalo (cantos arredondados) na sombra marrom do livro de receitas (#3D2A21 a 36%). Aprovado; falta ver no jogo.
+- 02/12: grade de metal (`block/iron_bars`) refeita: ornamental em arcos, simétrica, barras iguais de 2 px, travessa de 1 px na base, cor da grade original GM +8% com grão, arcos e travessa −8%. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
