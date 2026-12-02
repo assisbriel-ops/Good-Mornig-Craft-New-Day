@@ -97,6 +97,7 @@
 - 02/12: lista de servidores: ping e carregando em barras largas de 2 px (verde, azul e cinza das lãs GM), sem conexão com X (`server_list/ping_1-5`, `pinging_1-5`, `unreachable`). Aprovado; falta ver no jogo.
 - 02/12: seta de entrar da lista de mundos em papel e ícones de estado do Realms (aberto, expira, fechado) em círculo pintado: aprovados, em `inbox/` até confirmar o nome do arquivo no jogo.
 - 02/12: melancia (`melon_side`, `melon_top`) com 2 faixas largas onduladas e miolo claro; topo emenda com a lateral. Aprovado; falta ver no jogo.
+- 02/12: melancia (`melon_side`, `melon_top`) com listras largas (opção 1 de 4; as outras em `experimentos/melancia/`). Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
