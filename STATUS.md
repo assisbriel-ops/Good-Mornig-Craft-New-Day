@@ -89,6 +89,7 @@
 - 02/12: caixinha de marcar (`widget/checkbox*`): campo de pesquisa GM (normal e destacado) reduzido a 20 px tirando colunas, sem esticar; marcada = visto padrão redesenhado em 13 px. Aprovado; falta testar no jogo.
 - 02/12: botão de fechar (`widget/cross_button*`): tábua do botão GM 14x14 (linhas repetidas tiradas, sem esticar; normal = madeira, mouse = madeira clara) + X oficial redesenhado em 6 px (cor #A33636, traço macio, sombra do X até 46%). Aprovado; falta testar no jogo.
 - 02/12: abas (`widget/tab*`): tábuas do botão GM inteiras, sem esticar; escolhida 24 px (3 tábuas), as outras 20 px como no vanilla; normal = madeira, mouse = madeira clara; cravos só no alto. Aprovado; falta testar no jogo.
+- 02/12: élitro nas costas (`entity/elytra`) refeito como asa de anjo plana (formato do vanilla, sem buracos nas laterais), penas em 3 camadas com barbas, creme da pena GM sem branco puro. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
