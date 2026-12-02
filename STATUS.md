@@ -81,6 +81,7 @@
 
 - 02/12: cortador de pedra (`gui/container/stonecutter` + `sprites/container/stonecutter/recipe*`): metal da fornalha; receitas e rolagem num painel rebaixado (receita do rebolo); entrada = slot da fornalha; saída = slot grande quadrado do rebolo; botões no metal da fornalha (relevo +8%/−12%, corpo −5%; mouse +4%; escolhido afundado como slot). Aprovado; falta testar no jogo.
 - 02/12: citrino (bloco de ametista, 4 cristais e fragmento) refeito como vidro colorido: rampa da pedra luminosa até âmbar esfumaçado, bloco sobre as lascas da obsidiana com veladura âmbar, base dos cristais fundindo no bloco. Aprovado; falta ver no jogo.
+- 02/12: crafter: slot travado = célula do papel −16% (`container/crafter/disabled_slot`); sinal = pó de redstone GM (`item/redstone`), desligado na rampa da tocha apagada. Cadeado da dificuldade (`widget/locked_button*`, `unlocked_button*`): botão de madeira GM 20x20 + cadeado da cartografia; aberto com a alça 3 px acima e 4 px à direita. Aprovado; falta testar no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
@@ -94,7 +95,7 @@
 
 ## 📋 Próximo
 - Citrino: bloco que brota cristais (`budding_amethyst`) ainda no laranja antigo; variações sorteadas do bloco (macro entre blocos); derivada de matiz fixa para comparar.
-- **Interface ainda vanilla (02/12):** sprites do encantamento (`level_1-3`), X de erro do rebolo e do tear, slot travado do crafter + redstone, bolsa (`bundle/*`), janelinha das variações (`recipe_book/*overlay*`), widgets (`checkbox`, `tab`, `cross_button`, `locked/unlocked_button`, `slot_frame`), molduras e fundos das conquistas, barra de chefe dividida (`notched_*`), indicador de ataque, seletor de modo de jogo (F3+F4), avisos do tutorial (`toast/*`), espectador, listas de mundos/servidores, ícones de ping e social, títulos/logo e Realms.
+- **Interface ainda vanilla (02/12):** sprites do encantamento (`level_1-3`), X de erro do rebolo e do tear, janelinha das variações (`recipe_book/*overlay*`), widgets (`checkbox`, `tab`, `cross_button`, `slot_frame`), molduras e fundos das conquistas, barra de chefe dividida (`notched_*`), indicador de ataque, seletor de modo de jogo (F3+F4), avisos do tutorial (`toast/*`), espectador, listas de mundos/servidores, ícones de ping e social, títulos/logo e Realms.
 - Tufo cinzelado: topo idêntico à lateral.
 - Tijolo de tufo cinzelado: pensar em topo novo mais coerente e conferir o grão do detalhe.
 - Ardósia abissal: travar o topo para não girar.
