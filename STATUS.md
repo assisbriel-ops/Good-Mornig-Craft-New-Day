@@ -94,6 +94,8 @@
 - 02/12: barra de chefe dividida (`boss_bar/notched_6/10/12/20_*`): junta de 1 px preta a 45% nas posições do vanilla (parte vazia a 60% disso), vale para todas as cores. Aprovado; falta testar no jogo (invasão de saqueadores).
 - 02/12: enxofre (`block/sulfur`): rampa em duas camadas (concentração × luz, base na calcita) + estampas compridas deitadas. Aprovado; ainda sem bloco para ligar no 1.21.1.
 - 02/12: concreto (16 cores) refeito do zero: liso com nuvens macias e grão de 2 px no mínimo da régua (vizinhos 0,009); cores da lã GM, neutros iguais à lã, coloridos escurecidos (frios −10%, quentes escuros −7%, claros −6%) com saturação caindo junto (6 a 10%; vermelho e roxo −5% a mais). Pó de concreto (16) com grão fino inclinado, +8% de claridade e −15% de saturação sobre o concreto (branco só +1%, teto L 0,93). Aprovado; falta ver no jogo.
+- 02/12: lista de servidores: ping e carregando em barras largas de 2 px (verde, azul e cinza das lãs GM), sem conexão com X (`server_list/ping_1-5`, `pinging_1-5`, `unreachable`). Aprovado; falta ver no jogo.
+- 02/12: seta de entrar da lista de mundos em papel e ícones de estado do Realms (aberto, expira, fechado) em círculo pintado: aprovados, em `inbox/` até confirmar o nome do arquivo no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
@@ -108,7 +110,7 @@
 ## 📋 Próximo
 - Família do enxofre: cinábrio (rampa e textura); depois polido, tijolos e demais peças do conjunto.
 - Citrino: bloco que brota cristais (`budding_amethyst`) ainda no laranja antigo; variações sorteadas do bloco (macro entre blocos); derivada de matiz fixa para comparar.
-- **Interface ainda vanilla (02/12):** widget `slot_frame` (uso não encontrado), molduras e fundos das conquistas, indicador de ataque, seletor de modo de jogo (F3+F4), avisos do tutorial (`toast/*`), espectador, listas de mundos/servidores, ícones de ping e social, títulos/logo e Realms.
+- **Interface ainda vanilla (02/12):** widget `slot_frame` (uso não encontrado), molduras e fundos das conquistas, indicador de ataque, seletor de modo de jogo (F3+F4), avisos do tutorial (`toast/*`), espectador, ícones sociais, títulos/logo e telas do Realms (só os ícones de estado estão prontos).
 - Tufo cinzelado: topo idêntico à lateral.
 - Tijolo de tufo cinzelado: pensar em topo novo mais coerente e conferir o grão do detalhe.
 - Ardósia abissal: travar o topo para não girar.
@@ -131,3 +133,4 @@
 - `spawner_alt1`: alternativa do gerador de montras (cinza puro, sem o cáqui) para testar no jogo (trocar por `block/spawner`).
 - `advancement_toast_alt1`: alternativa do aviso de conquista (sombra do item mais leve: claridade −30%, saturação −22%) para testar no jogo (trocar por `gui/sprites/toast/advancement`).
 - `experience_orb_alt1`: alternativa da moeda de experiência (cinza pintado, anel em relevo; o jogo pinta por cima) para testar no jogo (trocar por `entity/experience_orb`).
+- `lista_de_mundos_seta_entrar_papel`, `realms_status_aberto/expira/fechado`: aprovados, falta o nome certo do arquivo no 1.21.1 para colocar no pacote.
