@@ -31,7 +31,7 @@
 - 27/11: cobre encerado (4 blocos inteiros) refeito: brilho metálico leve e largo, sem embranquecer; cada estágio sobre o seu cobre normal. Cortado, cinzelado, grade, lâmpada, porta e alçapão encerados ficaram como estavam.
 - 27/11: tear: topo girado (pano encaixa no pano da frente); atrás nova `block/loom_back` (prateleiras vazias, fundo com a madeira da bancada de cartografia) via modelo próprio `models/block/loom.json`; novelos só nas laterais. Falta testar no jogo e o "ficou pronto".
 - 27/11: pepino-do-mar (`block/sea_pickle`) refeito no clima dos corais: verde-oliva +18%, poros suaves, fio de luz amarelo claro conectado (pedra luminosa + leque de coral-de-chifre). Ícone `item/sea_pickle` ainda o antigo. Falta testar no jogo e o "ficou pronto".
-- 02/12: brilho de encantamento dos itens (`misc/enchanted_glint_item`, 128x128) refeito: o lilás antigo sumia no jogo (o jogo eleva a cor ao quadrado × 75%). Agora 3 faixas verticais largas, escuras entre elas, com cor que muda ao passar: ouro (barra de ouro) → coral (pétalas rosas) → roxo (corante roxo) → turquesa (diamante) → ouro. Aprovado; falta testar no jogo.
+- 27/11: brilho de encantamento dos itens (`misc/enchanted_glint_item`, 128x128): 10 faixas verticais que passam da esquerda para a direita, rampa inteira do olho do Ender (#331C47 → #B49DC8), item sempre banhado (piso 25%) com frestas finas sem cor. Alternativa com o olho só até #9367BC em `inbox/`. Falta testar no jogo e o "ficou pronto".
 - 27/11: cobre cortado (4 estágios) com grão no padrão GM + 4 variações sorteadas cada (normal e exposto ±3%; desgastado e oxidado só escurecem 3%). Aprovado. Cortados encerados com o grão novo + brilho, sem variação (de propósito).
 - 27/11: portas e alçapões de cobre (4 estágios + encerados): grão bem leve, no nível da porta de ferro GM (fino ±0,6% + pintinhas raras ±2%), desenho igual; encerados com o mesmo brilho de antes. Lâmpada não mexida. Falta o "ficou pronto".
 - 27/11: lava parada (`block/lava_still`) mais calma (frametime 12, 4x mais lenta) e lava parada + escorrendo (`lava_flow`) sem o salto para o lado: só escorre para baixo. Falta o "ficou pronto".
@@ -81,7 +81,7 @@
 
 - 02/12: cortador de pedra (`gui/container/stonecutter` + `sprites/container/stonecutter/recipe*`): metal da fornalha; receitas e rolagem num painel rebaixado (receita do rebolo); entrada = slot da fornalha; saída = slot grande quadrado do rebolo; botões no metal da fornalha (relevo +8%/−12%, corpo −5%; mouse +4%; escolhido afundado como slot). Aprovado; falta testar no jogo.
 - 02/12: citrino (bloco de ametista, 4 cristais e fragmento) refeito como vidro colorido: rampa da pedra luminosa até âmbar esfumaçado, bloco sobre as lascas da obsidiana com veladura âmbar, base dos cristais fundindo no bloco. Aprovado; falta ver no jogo.
-- 02/12: crafter: slot travado = célula do papel −16% (`container/crafter/disabled_slot`); sinal = pó de redstone GM (`item/redstone`), desligado na rampa da tocha apagada. Cadeado da dificuldade (`widget/locked_button*`, `unlocked_button*`): botão de madeira GM 20x20 + cadeado da cartografia; aberto com a alça 3 px acima e 4 px à direita. Aprovado; falta testar no jogo.
+- 02/12: farejador com as 4 patas preenchidas no molde do jogo (estavam quebradas); branco dos cachorros −10% (cinza puro) em todas as variantes; beagle (`wolf_woods`) em marrom escuro do castanho do lobo. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
@@ -95,7 +95,7 @@
 
 ## 📋 Próximo
 - Citrino: bloco que brota cristais (`budding_amethyst`) ainda no laranja antigo; variações sorteadas do bloco (macro entre blocos); derivada de matiz fixa para comparar.
-- **Interface ainda vanilla (02/12):** sprites do encantamento (`level_1-3`), X de erro do rebolo e do tear, janelinha das variações (`recipe_book/*overlay*`), widgets (`checkbox`, `tab`, `cross_button`, `slot_frame`), molduras e fundos das conquistas, barra de chefe dividida (`notched_*`), indicador de ataque, seletor de modo de jogo (F3+F4), avisos do tutorial (`toast/*`), espectador, listas de mundos/servidores, ícones de ping e social, títulos/logo e Realms.
+- **Interface ainda vanilla (02/12):** sprites do encantamento (`level_1-3`), X de erro do rebolo e do tear, slot travado do crafter + redstone, bolsa (`bundle/*`), janelinha das variações (`recipe_book/*overlay*`), widgets (`checkbox`, `tab`, `cross_button`, `locked/unlocked_button`, `slot_frame`), molduras e fundos das conquistas, barra de chefe dividida (`notched_*`), indicador de ataque, seletor de modo de jogo (F3+F4), avisos do tutorial (`toast/*`), espectador, listas de mundos/servidores, ícones de ping e social, títulos/logo e Realms.
 - Tufo cinzelado: topo idêntico à lateral.
 - Tijolo de tufo cinzelado: pensar em topo novo mais coerente e conferir o grão do detalhe.
 - Ardósia abissal: travar o topo para não girar.
