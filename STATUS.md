@@ -104,6 +104,10 @@
 - 02/12: corações de absorção e wither (`hud/heart/absorbing_*`, `withered_*`, 16 arquivos): coração GM repintado (forma, meio, hardcore e piscar iguais); absorção no ouro da barrinha GM (#BE8300 a #EAD182); wither nos cinzas claros do esqueleto wither GM (#302C33 a #766B7A), +26% de claridade. Aprovado; falta testar no jogo.
 - 02/12: slot genérico (`container/slot`) saiu do vanilla: forma dos slots do cavalo (cantos arredondados) na sombra marrom do livro de receitas (#3D2A21 a 36%). Aprovado; falta ver no jogo.
 - 02/12: fogo (`fire_0/1`) mais baixo e mais fluido (26 quadros, sem gotas); fogo das almas (`soul_fire_0/1`) virou gás de forma fixa, balançando aos poucos (40 quadros, frametime 2). Aprovado; falta ver no jogo.
+- 02/12: caminho (`dirt_path_side`) com a faixa de terra batida da altura e do recorte da grama. Aprovado; falta ver no jogo.
+- 02/12: lajes polidas (granito, diorito, andesito, ardósia, tufo, pedra negra): laje sozinha com o acabamento de laje (`*_slab_side`), não mais metade do bloco. Aprovado; falta ver no jogo.
+- 02/12: cortador de pedra (bloco): tampa de pedra com quina clara, base 15% mais escura com sombra sutil, chapa de metal simétrica em volta da serra. Aprovado; falta ver no jogo.
+- 02/12: observador conferido: seta aponta do olho para a saída, como no vanilla. Sem mudança.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
