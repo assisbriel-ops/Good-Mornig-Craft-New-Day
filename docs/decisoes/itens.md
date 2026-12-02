@@ -19,3 +19,4 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `item/chorus_fruit` · 29-11 · botão da flor de coro: 4 pétalas da flor (pérola do Ender) juntas em volta do miolo violeta (íris do olho do Ender), corpo em losango #5F516A aparecendo entre as pétalas; 12x12.
 - `item/popped_chorus_fruit` · 29-11 · a flor estourada: pétalas e botões soltos, tamanhos e posições irregulares, no malva do purpur (#6D5567 a #AC94A6), miolo claro (#AC94A6 → pérola #DDDBE0).
 - `item/amethyst_shard` (citrino) · 02-12 · desenho e claridade mantidos; só a matiz transportada do cacho aprovado (por faixa de claridade), saturação original; fileira de baixo subida na rampa (+13% de claridade, cor do âmbar da lateral direita), sem contraste na borda.
+- `item/fishing_rod`, `fishing_rod_cast` · 02-12 · parada = vara com linha e boia (desenho da antiga lançada); lançada = só a vara, sem a ponta branca (o jogo desenha a linha).
