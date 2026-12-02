@@ -93,6 +93,7 @@
 - 02/12: janelinha das variações do livro (`recipe_book/overlay_recipe`, `crafting_overlay*`, `furnace_overlay*`): balão = folha do aviso de receita (cantos reais, miolo repetido); botões = slot do livro (#3D2A21 a 36%; falta ingrediente 58%; mouse +4%) com grade na própria sombra, nas posições do vanilla. Aprovado; Gabriel vai testar no jogo.
 - 02/12: barra de chefe dividida (`boss_bar/notched_6/10/12/20_*`): junta de 1 px preta a 45% nas posições do vanilla (parte vazia a 60% disso), vale para todas as cores. Aprovado; falta testar no jogo (invasão de saqueadores).
 - 02/12: enxofre (`block/sulfur`): rampa em duas camadas (concentração × luz, base na calcita) + estampas compridas deitadas. Aprovado; ainda sem bloco para ligar no 1.21.1.
+- 02/12: concreto (16 cores) refeito do zero: liso com nuvens macias e grão de 2 px no mínimo da régua (vizinhos 0,009); cores da lã GM, neutros iguais à lã, coloridos escurecidos (frios −10%, quentes escuros −7%, claros −6%) com saturação caindo junto (6 a 10%; vermelho e roxo −5% a mais). Pó de concreto (16) com grão fino inclinado, +8% de claridade e −15% de saturação sobre o concreto (branco só +1%, teto L 0,93). Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
