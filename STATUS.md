@@ -96,6 +96,7 @@
 - 02/12: concreto (16 cores) refeito do zero: liso com nuvens macias e grão de 2 px no mínimo da régua (vizinhos 0,009); cores da lã GM, neutros iguais à lã, coloridos escurecidos (frios −10%, quentes escuros −7%, claros −6%) com saturação caindo junto (6 a 10%; vermelho e roxo −5% a mais). Pó de concreto (16) com grão fino inclinado, +8% de claridade e −15% de saturação sobre o concreto (branco só +1%, teto L 0,93). Aprovado; falta ver no jogo.
 - 02/12: lista de servidores: ping e carregando em barras largas de 2 px (verde, azul e cinza das lãs GM), sem conexão com X (`server_list/ping_1-5`, `pinging_1-5`, `unreachable`). Aprovado; falta ver no jogo.
 - 02/12: seta de entrar da lista de mundos em papel e ícones de estado do Realms (aberto, expira, fechado) em círculo pintado: aprovados, em `inbox/` até confirmar o nome do arquivo no jogo.
+- 02/12: melancia (`melon_side`, `melon_top`) com 2 faixas largas onduladas e miolo claro; topo emenda com a lateral. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
