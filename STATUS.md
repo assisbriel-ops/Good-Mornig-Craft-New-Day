@@ -85,6 +85,7 @@
 - 02/12: crafter: slot travado = célula do papel −16% (`container/crafter/disabled_slot`); sinal = pó de redstone GM (`item/redstone`), desligado na rampa da tocha apagada. Cadeado da dificuldade (`widget/locked_button*`, `unlocked_button*`): botão de madeira GM 20x20 + cadeado da cartografia; aberto com a alça 3 px acima e 4 px à direita. Aprovado; falta testar no jogo.
 - 02/12: mesa de encantamento, níveis (`container/enchanting_table/level_1-3` + `_disabled`): moeda de experiência GM em ouro da barrinha (`item/gold_ingot`) com o número gravado no ouro mais escuro dela (#BE8300); apagada = prata da moeda GM −12%. Aprovado; falta testar no jogo.
 - 02/12: X de "não dá" padronizado = X da bigorna (`anvil/error`) em ferraria, cartografia, rebolo (28x21, cópia exata), tear (26x26) e cancelar do beacon (18x18), centralizado. Aprovado; falta testar no jogo.
+- 02/12: visto padrão (`container/beacon/confirm`): irmão do X da bigorna, traço macio de 3 px com borda suavizada, verde do meio da lã verde GM (#497A1A, mesma claridade do vermelho do X), sombra do X (preta translúcida até 46%, 1 px abaixo à direita). Aprovado; falta testar no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
