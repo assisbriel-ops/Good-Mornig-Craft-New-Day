@@ -84,6 +84,7 @@
 - 02/12: farejador com as 4 patas preenchidas no molde do jogo (estavam quebradas); branco dos cachorros −10% (cinza puro) em todas as variantes; beagle (`wolf_woods`) em marrom escuro do castanho do lobo. Aprovado; falta ver no jogo.
 - 02/12: crafter: slot travado = célula do papel −16% (`container/crafter/disabled_slot`); sinal = pó de redstone GM (`item/redstone`), desligado na rampa da tocha apagada. Cadeado da dificuldade (`widget/locked_button*`, `unlocked_button*`): botão de madeira GM 20x20 + cadeado da cartografia; aberto com a alça 3 px acima e 4 px à direita. Aprovado; falta testar no jogo.
 - 02/12: mesa de encantamento, níveis (`container/enchanting_table/level_1-3` + `_disabled`): moeda de experiência GM em ouro da barrinha (`item/gold_ingot`) com o número gravado no ouro mais escuro dela (#BE8300); apagada = prata da moeda GM −12%. Aprovado; falta testar no jogo.
+- 02/12: X de "não dá" padronizado = X da bigorna (`anvil/error`) em ferraria, cartografia, rebolo (28x21, cópia exata), tear (26x26) e cancelar do beacon (18x18), centralizado. Aprovado; falta testar no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
@@ -97,7 +98,7 @@
 
 ## 📋 Próximo
 - Citrino: bloco que brota cristais (`budding_amethyst`) ainda no laranja antigo; variações sorteadas do bloco (macro entre blocos); derivada de matiz fixa para comparar.
-- **Interface ainda vanilla (02/12):** X de erro do rebolo e do tear, janelinha das variações (`recipe_book/*overlay*`), widgets (`checkbox`, `tab`, `cross_button`, `slot_frame`), molduras e fundos das conquistas, barra de chefe dividida (`notched_*`), indicador de ataque, seletor de modo de jogo (F3+F4), avisos do tutorial (`toast/*`), espectador, listas de mundos/servidores, ícones de ping e social, títulos/logo e Realms.
+- **Interface ainda vanilla (02/12):** janelinha das variações (`recipe_book/*overlay*`), widgets (`checkbox`, `tab`, `cross_button`, `slot_frame`), molduras e fundos das conquistas, barra de chefe dividida (`notched_*`), indicador de ataque, seletor de modo de jogo (F3+F4), avisos do tutorial (`toast/*`), espectador, listas de mundos/servidores, ícones de ping e social, títulos/logo e Realms.
 - Tufo cinzelado: topo idêntico à lateral.
 - Tijolo de tufo cinzelado: pensar em topo novo mais coerente e conferir o grão do detalhe.
 - Ardósia abissal: travar o topo para não girar.
