@@ -103,6 +103,9 @@
 - 02/12: barra de fome virou biscoito (`hud/food_*`): biscoito 7x7 nas cores do `item/cookie` GM (massa #7D5635 a #B78457, gotas #372413); meio = mordida redonda + 2 farelos; vazio = cinza liso #282828 sem borda (igual nas duas versões); com fome = biscoito repintado nos verdes da carne podre GM. Aprovado; falta testar no jogo.
 - 02/12: corações de absorção e wither (`hud/heart/absorbing_*`, `withered_*`, 16 arquivos): coração GM repintado (forma, meio, hardcore e piscar iguais); absorção no ouro da barrinha GM (#BE8300 a #EAD182); wither nos cinzas claros do esqueleto wither GM (#302C33 a #766B7A), +26% de claridade. Aprovado; falta testar no jogo.
 - 02/12: slot genérico (`container/slot`) saiu do vanilla: forma dos slots do cavalo (cantos arredondados) na sombra marrom do livro de receitas (#3D2A21 a 36%). Aprovado; falta ver no jogo.
+- 02/12: caminho (`dirt_path_side`) com a faixa de terra batida da altura e do recorte da grama. Aprovado; falta ver no jogo.
+- 02/12: lajes polidas (granito, diorito, andesito, ardósia, tufo, pedra negra): laje sozinha com o acabamento de laje (`*_slab_side`), não mais metade do bloco. Aprovado; falta ver no jogo.
+- 02/12: observador conferido: seta aponta do olho para a saída, como no vanilla. Sem mudança.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
@@ -115,6 +118,7 @@
 - 26/11: tijolo do nether rachado (`block/cracked_nether_bricks`): desenho do Gabriel; só as 25 px abaixo de L 0,15 subiram para 0,15 (mesmo matiz e saturação). Falta testar no jogo e o "ficou pronto".
 
 ## 📋 Próximo
+- Cortador de pedra (bloco): refazer mais rico; rodada 2 a partir da opção 3 (tampa de pedra, base mais escura).
 - Família do enxofre: cinábrio (rampa e textura); depois polido, tijolos e demais peças do conjunto.
 - Citrino: bloco que brota cristais (`budding_amethyst`) ainda no laranja antigo; variações sorteadas do bloco (macro entre blocos); derivada de matiz fixa para comparar.
 - **Interface ainda vanilla (02/12):** widget `slot_frame` (uso não encontrado), molduras e fundos das conquistas, seletor de modo de jogo (F3+F4), avisos do tutorial (`toast/*`), espectador, ícones sociais, títulos/logo e telas do Realms (só os ícones de estado estão prontos).
