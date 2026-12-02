@@ -91,6 +91,7 @@
 - 02/12: abas (`widget/tab*`): tábuas do botão GM inteiras, sem esticar; escolhida 24 px (3 tábuas), as outras 20 px como no vanilla; normal = madeira, mouse = madeira clara; cravos só no alto. Aprovado; falta testar no jogo.
 - 02/12: élitro nas costas (`entity/elytra`) refeito como asa de anjo plana (formato do vanilla, sem buracos nas laterais), penas em 3 camadas com barbas, creme da pena GM sem branco puro. Aprovado; falta ver no jogo.
 - 02/12: janelinha das variações do livro (`recipe_book/overlay_recipe`, `crafting_overlay*`, `furnace_overlay*`): balão = folha do aviso de receita (cantos reais, miolo repetido); botões = slot do livro (#3D2A21 a 36%; falta ingrediente 58%; mouse +4%) com grade na própria sombra, nas posições do vanilla. Aprovado; Gabriel vai testar no jogo.
+- 02/12: barra de chefe dividida (`boss_bar/notched_6/10/12/20_*`): junta de 1 px preta a 45% nas posições do vanilla (parte vazia a 60% disso), vale para todas as cores. Aprovado; falta testar no jogo (invasão de saqueadores).
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
@@ -104,7 +105,7 @@
 
 ## 📋 Próximo
 - Citrino: bloco que brota cristais (`budding_amethyst`) ainda no laranja antigo; variações sorteadas do bloco (macro entre blocos); derivada de matiz fixa para comparar.
-- **Interface ainda vanilla (02/12):** widget `slot_frame` (uso não encontrado), molduras e fundos das conquistas, barra de chefe dividida (`notched_*`), indicador de ataque, seletor de modo de jogo (F3+F4), avisos do tutorial (`toast/*`), espectador, listas de mundos/servidores, ícones de ping e social, títulos/logo e Realms.
+- **Interface ainda vanilla (02/12):** widget `slot_frame` (uso não encontrado), molduras e fundos das conquistas, indicador de ataque, seletor de modo de jogo (F3+F4), avisos do tutorial (`toast/*`), espectador, listas de mundos/servidores, ícones de ping e social, títulos/logo e Realms.
 - Tufo cinzelado: topo idêntico à lateral.
 - Tijolo de tufo cinzelado: pensar em topo novo mais coerente e conferir o grão do detalhe.
 - Ardósia abissal: travar o topo para não girar.
