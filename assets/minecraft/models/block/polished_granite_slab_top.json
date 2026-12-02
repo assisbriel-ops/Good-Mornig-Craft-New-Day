@@ -3,6 +3,6 @@
   "textures": {
     "bottom": "minecraft:block/polished_granite_slab_top",
     "top": "minecraft:block/polished_granite_slab_top",
-    "side": "minecraft:block/polished_granite"
+    "side": "minecraft:block/polished_granite_slab_side"
   }
 }
