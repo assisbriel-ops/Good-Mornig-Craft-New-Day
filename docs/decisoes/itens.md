@@ -18,3 +18,4 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `item/netherite_scrap` · 29/11 · 3 lascas pontudas na diagonal, face clara e face na sombra, rampa de 7 cores do fragmento anterior (#761B22 → #EB5256); +1 px #B7353C na base da lasca da esquerda (pedido do Gabriel).
 - `item/chorus_fruit` · 29-11 · botão da flor de coro: 4 pétalas da flor (pérola do Ender) juntas em volta do miolo violeta (íris do olho do Ender), corpo em losango #5F516A aparecendo entre as pétalas; 12x12.
 - `item/popped_chorus_fruit` · 29-11 · a flor estourada: pétalas e botões soltos, tamanhos e posições irregulares, no malva do purpur (#6D5567 a #AC94A6), miolo claro (#AC94A6 → pérola #DDDBE0).
+- `item/amethyst_shard` (citrino) · 02-12 · desenho e claridade mantidos; só a matiz transportada do cacho aprovado (por faixa de claridade), saturação original; fileira de baixo subida na rampa (+13% de claridade, cor do âmbar da lateral direita), sem contraste na borda.
