@@ -103,6 +103,7 @@
 - 02/12: barra de fome virou biscoito (`hud/food_*`): biscoito 7x7 nas cores do `item/cookie` GM (massa #7D5635 a #B78457, gotas #372413); meio = mordida redonda + 2 farelos; vazio = cinza liso #282828 sem borda (igual nas duas versões); com fome = biscoito repintado nos verdes da carne podre GM. Aprovado; falta testar no jogo.
 - 02/12: corações de absorção e wither (`hud/heart/absorbing_*`, `withered_*`, 16 arquivos): coração GM repintado (forma, meio, hardcore e piscar iguais); absorção no ouro da barrinha GM (#BE8300 a #EAD182); wither nos cinzas claros do esqueleto wither GM (#302C33 a #766B7A), +26% de claridade. Aprovado; falta testar no jogo.
 - 02/12: slot genérico (`container/slot`) saiu do vanilla: forma dos slots do cavalo (cantos arredondados) na sombra marrom do livro de receitas (#3D2A21 a 36%). Aprovado; falta ver no jogo.
+- 02/12: luneta na mão (`item/spyglass_model`) saiu do vanilla: cobre e citrino do item GM, suave. Vidro fumé no âmbar do citrino com moldura âmbar escura. Lâmpada de cobre: centro aceso sem sinal com o brilho da energizada; encerada com o brilho diagonal do bloco encerado só no cobre. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
@@ -122,7 +123,6 @@
 - Tijolo de tufo cinzelado: pensar em topo novo mais coerente e conferir o grão do detalhe.
 - Ardósia abissal: travar o topo para não girar.
 - Tijolo de ardósia cinzelado: conferir se não está escuro demais.
-- Lâmpada de cobre acesa sem sinal: centro igual ao da energizada.
 - Raiz do mangue exposta (`mangrove_roots_side`): corte entre os dois troncos da esquerda, na linha mais escura.
 - Rodada 29/11 em espera (opções já mostradas): para-raios simplificado, cobre cortado com menos grão.
 - Ícones de slot vazio da armadura (`empty_armor_slot_*`, também no inventário) em contorno marrom, diferente dos outros cinza pintados: Gabriel decide depois.
