@@ -92,6 +92,7 @@
 - 02/12: élitro nas costas (`entity/elytra`) refeito como asa de anjo plana (formato do vanilla, sem buracos nas laterais), penas em 3 camadas com barbas, creme da pena GM sem branco puro. Aprovado; falta ver no jogo.
 - 02/12: janelinha das variações do livro (`recipe_book/overlay_recipe`, `crafting_overlay*`, `furnace_overlay*`): balão = folha do aviso de receita (cantos reais, miolo repetido); botões = slot do livro (#3D2A21 a 36%; falta ingrediente 58%; mouse +4%) com grade na própria sombra, nas posições do vanilla. Aprovado; Gabriel vai testar no jogo.
 - 02/12: barra de chefe dividida (`boss_bar/notched_6/10/12/20_*`): junta de 1 px preta a 45% nas posições do vanilla (parte vazia a 60% disso), vale para todas as cores. Aprovado; falta testar no jogo (invasão de saqueadores).
+- 02/12: enxofre (`block/sulfur`): rampa em duas camadas (concentração × luz, base na calcita) + estampas compridas deitadas. Aprovado; ainda sem bloco para ligar no 1.21.1.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
@@ -104,6 +105,7 @@
 - 26/11: tijolo do nether rachado (`block/cracked_nether_bricks`): desenho do Gabriel; só as 25 px abaixo de L 0,15 subiram para 0,15 (mesmo matiz e saturação). Falta testar no jogo e o "ficou pronto".
 
 ## 📋 Próximo
+- Família do enxofre: cinábrio (rampa e textura); depois polido, tijolos e demais peças do conjunto.
 - Citrino: bloco que brota cristais (`budding_amethyst`) ainda no laranja antigo; variações sorteadas do bloco (macro entre blocos); derivada de matiz fixa para comparar.
 - **Interface ainda vanilla (02/12):** widget `slot_frame` (uso não encontrado), molduras e fundos das conquistas, indicador de ataque, seletor de modo de jogo (F3+F4), avisos do tutorial (`toast/*`), espectador, listas de mundos/servidores, ícones de ping e social, títulos/logo e Realms.
 - Tufo cinzelado: topo idêntico à lateral.
