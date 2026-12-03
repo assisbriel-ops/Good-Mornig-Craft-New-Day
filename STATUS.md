@@ -135,6 +135,7 @@
 - 03/12: minério de ouro com 3 variações novas (pedaços exatos da original em outras disposições), original em 70%. Aprovado; falta ver no jogo.
 
 - 03/12: bloco de favo de mel refeito: 4 favos grandes (3 de mel brilhante, 1 tampado com cera) + pincelada de luz grossa, cores do favo anterior. Aprovado; falta ver no jogo.
+- 03/12: minérios de ardósia (8) com topo próprio sobre o topo da ardósia, sem variação. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
