@@ -188,3 +188,4 @@
 - Roseira em rodada (3 opções na pasta do projeto, `plantas/roseira-rodada1.png`).
 - Depois: laboratório de plantas novas de 2 blocos (formatos em `plantas/laboratorio-formatos-rodada1.png`).
 - 03/12: cobre encerado padronizado: tijolo, cinzelado, grade, alçapão, porta (blocos e ícone) com o véu suave do bloco encerado (40% no normal, 70% nos outros); grão desbotado do tijolo corrigido nos 4 estágios. Aprovado.
+- 03/12: voltas aprovadas: melancia (`melon_side`, `melon_top`) de volta à canônica da GM; caule do fungo distorcido (`warped_stem`) de volta ao antigo; quadros feitos de prints (`lowmist`, `baroque`) removidos e `skeleton` de volta ao moinho 4x3.
