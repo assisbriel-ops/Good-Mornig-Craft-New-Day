@@ -136,6 +136,7 @@
 
 - 03/12: bloco de favo de mel refeito: 4 favos grandes (3 de mel brilhante, 1 tampado com cera) + pincelada de luz grossa, cores do favo anterior. Aprovado; falta ver no jogo.
 - 03/12: minérios de ardósia (8) com topo próprio sobre o topo da ardósia, sem variação. Aprovado; falta ver no jogo.
+- 03/12: alma do sculk (`sculk_soul_0-10`): espiral branca que cresce até ocupar o quadro, gira 2 quadros e se abre para os 4 lados. Vibração (`vibration`, 18x126, 7 quadros) = onda contínua branca correndo de lado; a antiga em `alternativos/`. Estouro da carga de vento (`gust_0-11`, vanilla até então) = espiral dupla no branco frio da carga de vento GM, se desfaz enfraquecendo em traços (sem farelo). Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
@@ -173,3 +174,4 @@
 - `advancement_toast_alt1`: alternativa do aviso de conquista (sombra do item mais leve: claridade −30%, saturação −22%) para testar no jogo (trocar por `gui/sprites/toast/advancement`).
 - `experience_orb_alt1`: alternativa da moeda de experiência (cinza pintado, anel em relevo; o jogo pinta por cima) para testar no jogo (trocar por `entity/experience_orb`).
 - `lista_de_mundos_seta_entrar_papel`, `realms_status_aberto/expira/fechado`: aprovados, falta o nome certo do arquivo no 1.21.1 para colocar no pacote.
+- `gust_alt1_estoura_primeiro/`, `gust_alt2_ja_nasce_grande/`, `gust_alt3_quatro_redemoinhos/`: alternativas do estouro da carga de vento (12 quadros cada) para testar no jogo (copiar os `gust_*.png` por cima dos de `particle/`).
