@@ -122,6 +122,9 @@
 - 03/12: variações do minério de ferro refeitas a partir da pepita grande original (deformada e recortada), original em 70%. Aprovado; falta ver no jogo.
 
 - 03/12: phantom: asa sem os pixels soltos na lateral; membrana (`item/phantom_membrane`) do zero = pedaço de asa (bege da asa + osso roxo). Tatu: orelhas quadradinhas 2x2, só um lado desenhado (sem piscar). Antigos em `alternativos/`. Aprovado; falta ver no jogo.- 03/12: cachorros sem coleira: o corante pinta a toquinha (`entity/wolf/wolf_collar`, canônica). Aprovado.
+- 03/12: pétalas da cerejeira (`pink_petals` + 3 variações): 8 flores, uma sobre cada caule, miolo rosa escuro em cima da haste; 2 flores grandes 6x6 com miolo 2x2. Aprovado; falta ver no jogo.
+- 03/12: linha (`block/tripwire`) visível: cordinha torcida nas cores do item linha GM, grão leve, 90% opaca. Aprovado; falta ver no jogo.
+- 03/12: remendo das camas: a linha vermelha da cama lima em todas as 15 outras. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
@@ -135,6 +138,8 @@
 - 26/11: tijolo do nether rachado (`block/cracked_nether_bricks`): desenho do Gabriel; só as 25 px abaixo de L 0,15 subiram para 0,15 (mesmo matiz e saturação). Falta testar no jogo e o "ficou pronto".
 
 ## 📋 Próximo
+- Tronco do fungo distorcido: manchas azuis redondas (rodada 2 mostrada).
+- Bloco de favo de mel com favos cheios: opções mostradas, fica para depois.
 - Família do enxofre: cinábrio (rampa e textura); depois polido, tijolos e demais peças do conjunto.
 - Citrino: bloco que brota cristais (`budding_amethyst`) ainda no laranja antigo; variações sorteadas do bloco (macro entre blocos); derivada de matiz fixa para comparar.
 - **Interface ainda vanilla (02/12):** widget `slot_frame` (uso não encontrado), seletor de modo de jogo (F3+F4), avisos do tutorial (`toast/*`), espectador, ícones sociais, títulos/logo e telas do Realms (só os ícones de estado estão prontos).
@@ -149,7 +154,6 @@
 - Zoglin: ainda é o desenho antigo do hoglin em marrom (sem crina, mancha borrada no dorso, disco de nariz, presas mais brancas que o osso GM). Decidir se segue o hoglin novo.
 - Brilho de encantamento de armadura vestida, tridente e élitro (`misc/enchanted_glint_entity`) ainda é o vanilla: decidir se segue o dos itens.
 - Conferir `colormap()` do `gm_tools`: para planície devolve #F5C300 (amarelo).
-- Cerejeira: conferir as flores, a parte de cima não casa com as hastes que a sustentam.
 
 ## 📥 Inbox (imagens soltas para organizar)
 - `polished_deepslate/tuff/blackstone_slab_side_alt1`: laje dupla com a moldura recortada em cada metade (versão mecânica, alternativa).
