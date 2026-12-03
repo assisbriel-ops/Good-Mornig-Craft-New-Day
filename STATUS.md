@@ -115,6 +115,7 @@
 - 03/12: saco cheio (`item/bundle_filled`) saiu do vanilla: saco de papel GM com o peso embaixo + fita adesiva translúcida (papel GM) na dobra. Aprovado; falta ver no jogo.
 - 03/12: flechas (entidade) desenhadas do zero: comum e com efeito (penas cinza do ícone, ponta triangular), espectral (pena creme em leque, dourada). Antiga em `alternativos/`. Aprovado; falta ver no jogo.
 - 03/12: carga de vento (entidade) desenhada do zero em espiral, cores do ícone GM. Aprovado; falta ver no jogo.
+- 03/12: tridente girando (`entity/trident_riptide`) desenhado do zero: fitas de vento nas cores da carga de vento. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
