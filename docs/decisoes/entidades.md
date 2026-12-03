@@ -30,3 +30,4 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `entity/phantom` · 03/12 · asa: a beirada de 1 px (borda de trás e lateral da ponta) só fica onde ainda há dente na asa; tirados os 10 px que sobravam soltos. Desenho e cores iguais.
 - `entity/armadillo` · 03/12 · orelhas quadradinhas 2x2 (1 px acima da base antiga), coluna de fora clara #ECC6B4/#E6B8A3 e de dentro rosa #D88478/#D4776A (cores da orelha anterior); verso transparente (só um lado desenhado, sem piscar).
 - `entity/bed/*` · 03-12 · remendo dos pés: linha vermelha da cama lima (#CA4B4B, #D45656, #D95A5A) nas 16 camas.
+- `trims/models/armor/spire`, `spire_leggings` · 03-12 · espiral virou roupa: braçadeiras de fita enrolada com punho, duas faixas horizontais no peito, perneiras enroladas até a bota, testeira fina com espiral de fita em cada orelha (espiral do ícone do molde). Tons de cinza da paleta do jogo; cor ainda das paletas vanilla.
