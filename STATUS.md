@@ -141,6 +141,7 @@
 - 03/12: nuvens (`environment/clouds`) mais limpas a partir da GM anterior, com 5 caracóis em espiral. Aprovado; falta ver no jogo.
 - 03/12: presságio de invasão (`particle/raid_omen`) = caveira no osso GM (#E7E3E2 a #AEA5A3, grão leve), olho cinza escuro do esqueleto (#343434); presságio da provação (`trial_omen`) = estrela no cobre claro da barra de cobre GM (#F8DAD1 a #D98C7A). Eram vanilla. Aprovado; falta ver no jogo.
 - 03/12: aldeão bravo (`gm_bravo`) com contraste 75% menor (mesmo desenho e passagem; antigo em `alternativos/`). Infestado (`particles/infested.json`, era vanilla) = pontinho e cruzinha do phantom nos cinzas do esqueleto GM (#C5C5C5/#B3B3B3/#A6A6A6). Aprovado; falta ver no jogo.
+- 03/12: chaminhas do gerador da provação (`trial_spawner_detection_0-4`, eram vanilla) = brilho grosso nascendo pequeno e crescendo, branco; sinistro (`_ominous_0-4`) no cobre claro do presságio da provação. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
@@ -154,6 +155,7 @@
 - 26/11: tijolo do nether rachado (`block/cracked_nether_bricks`): desenho do Gabriel; só as 25 px abaixo de L 0,15 subiram para 0,15 (mesmo matiz e saturação). Falta testar no jogo e o "ficou pronto".
 
 ## 📋 Próximo
+- **Partículas que faltam (03/12):** vanilla: surgimento sinistro (`ominous_spawning`), ligação do cofre (`vault_connection`). GM em 16x16 (pixel menor que o resto, refazer em 8x8): dano, nota, chama, fagulha de lava, chama das almas, alma, fumaça (`generic`), efeito no ar (`effect`), feitiço (`spell`), fogos (`spark`), ovo chocando (`glint`), letras do encantamento (`sga_*`). Princípios em `docs/regras/07-itens-interface.md`; mostrar duas por vez, com contexto e GIF quando animada.
 - Família do enxofre: cinábrio (rampa e textura); depois polido, tijolos e demais peças do conjunto.
 - Citrino: bloco que brota cristais (`budding_amethyst`) ainda no laranja antigo; variações sorteadas do bloco (macro entre blocos); derivada de matiz fixa para comparar.
 - **Interface ainda vanilla (02/12):** widget `slot_frame` (uso não encontrado), seletor de modo de jogo (F3+F4), avisos do tutorial (`toast/*`), espectador, ícones sociais, títulos/logo e telas do Realms (só os ícones de estado estão prontos).
