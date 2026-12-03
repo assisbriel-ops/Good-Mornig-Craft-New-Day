@@ -128,6 +128,7 @@
 - 03/12: grito do sculk (`particle/shriek`, 13x13) e rajada do warden (`sonic_boom_0-15`, 32x32, 16 quadros) refeitos em branco GM no pixel do vanilla; anéis que crescem e se partem. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 
 - 03/12: tronco do fungo distorcido (`block/warped_stem`): azul só em manchas redondas médias, espalhadas sem grade, sobre a casca cinza (croma e matiz da própria textura). Aprovado; falta ver no jogo.
+- 03/12: coração (`particle/heart`) mantido, uma linha mais baixo (sem a linha 5). Conduíte (`particles/nautilus.json`) = 3 brilhinhos brancos sorteados (`gm_conduite_0-2`: losango, losango menor, cruz vazada). Antigo coração em `alternativos/`. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).

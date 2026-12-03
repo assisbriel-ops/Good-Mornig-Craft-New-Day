@@ -19,6 +19,7 @@ block 1145 · item 593 · entity 408 · particle 293 · gui 236 · mob_effect 35
 - `gm_cruz` (+ `gm_cruz_aberta`): glow, scrape, happy_villager, wax_off (com `gm_cera_x`)
 - `gm_redstone` (12 quadros): dust, dust_color_transition · `gm_vaso`: dust_plume · `gm_po_caindo`: falling_dust
 - `gm_fogueira`: campfire_cosy_smoke · `gm_sinal`: campfire_signal_smoke · `gm_sopro`: dragon_breath · `gm_puf`: poof
+- `gm_conduite_0-2`: nautilus (conduíte; o jogo sorteia)
 - `gm_portal`: portal, reverse_portal · `gm_pocao`: effect, entity_effect · `gm_magico`: enchanted_hit · `gm_critico`: crit · `gm_brilho_x`: electric_spark · `gm_bravo`: angry_villager
 - `gm_bolha_p` / `gm_bolha_m`: bubble_column_up, current_down · `gm_estouro`: bubble_pop · `gm_ink`: squid_ink, glow_squid_ink · `gm_neve`: snowflake · `gm_pesca`: fishing · `gm_chuva`: rain · `gm_cuspe`: spit, wax_on (com `gm_mel`), nectar e esporo (com `gm_polen_x`)
 - pingos `gm_pingo_{agua,lava,mel}_{pendurado,caindo,chao}` e `gm_gosma_{pendurada,caindo,chao}` (lágrima da obsidiana)
