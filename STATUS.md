@@ -119,6 +119,7 @@
 - 03/12: tridente girando (`entity/trident_riptide`) desenhado do zero: fitas de vento nas cores da carga de vento. Aprovado; falta ver no jogo.
 - 03/12: laço da guia (`entity/lead_knot`) desenhado do zero em voltas de corda laranja do ícone. Aprovado; falta ver no jogo.
 - 03/12: ícones do mapa (`map/decorations`, 36) desenhados do zero em nanquim com a sombra do X padrão, cores das lãs e dos blocos GM. Aprovado; falta ver no jogo.
+- 03/12: variações do minério de ferro refeitas a partir da pepita grande original (deformada e recortada), original em 70%. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
