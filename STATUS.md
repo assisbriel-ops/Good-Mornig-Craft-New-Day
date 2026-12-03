@@ -154,6 +154,8 @@
 - 26/11: gerador de montras (`block/spawner`): principal = opção com detalhes em cáqui nos cantos e no aro; alternativa cinza puro em `inbox/spawner_alt1.png`. Falta testar no jogo e o "ficou pronto".
 - 26/11: tijolo do nether rachado (`block/cracked_nether_bricks`): desenho do Gabriel; só as 25 px abaixo de L 0,15 subiram para 0,15 (mesmo matiz e saturação). Falta testar no jogo e o "ficou pronto".
 
+- 03/12: raízes do mangue com corte entre as duas da esquerda; raiz com lama refeita (lateral e topo) a partir delas; propágulo pendurado sem folhinhas. Aprovado.
+
 ## 📋 Próximo
 - **Partículas que faltam (03/12):** vanilla: surgimento sinistro (`ominous_spawning`), ligação do cofre (`vault_connection`). GM em 16x16 (pixel menor que o resto, refazer em 8x8): dano, nota, chama, fagulha de lava, chama das almas, alma, fumaça (`generic`), efeito no ar (`effect`), feitiço (`spell`), fogos (`spark`), ovo chocando (`glint`), letras do encantamento (`sga_*`). Princípios em `docs/regras/07-itens-interface.md`; mostrar duas por vez, com contexto e GIF quando animada.
 - Família do enxofre: cinábrio (rampa e textura); depois polido, tijolos e demais peças do conjunto.
@@ -163,7 +165,6 @@
 - Tijolo de tufo cinzelado: pensar em topo novo mais coerente e conferir o grão do detalhe.
 - Ardósia abissal: travar o topo para não girar.
 - Tijolo de ardósia cinzelado: conferir se não está escuro demais.
-- Raiz do mangue exposta (`mangrove_roots_side`): corte entre os dois troncos da esquerda, na linha mais escura.
 - Rodada 29/11 em espera (opções já mostradas): para-raios simplificado, cobre cortado com menos grão.
 - Ícones de slot vazio da armadura (`empty_armor_slot_*`, também no inventário) em contorno marrom, diferente dos outros cinza pintados: Gabriel decide depois.
 - Piglin bruto "sem uma orelha" no jogo: a textura tem as duas orelhas (iguais às do piglin); falta print para achar a causa.
