@@ -29,3 +29,4 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `entity/lead_knot` · 03/12 · desenho próprio: voltas de corda de 3 px (claro, médio, escuro) com fio torcido em diagonal, sem nó na frente; topo com aro de corda e miolo escuro; laranja da corda do `item/lead` GM (#8C5F34 a #CA945D). Antiga em `alternativos/`.
 - `entity/phantom` · 03/12 · asa: a beirada de 1 px (borda de trás e lateral da ponta) só fica onde ainda há dente na asa; tirados os 10 px que sobravam soltos. Desenho e cores iguais.
 - `entity/armadillo` · 03/12 · orelhas quadradinhas 2x2 (1 px acima da base antiga), coluna de fora clara #ECC6B4/#E6B8A3 e de dentro rosa #D88478/#D4776A (cores da orelha anterior); verso transparente (só um lado desenhado, sem piscar).
+- `entity/bed/*` · 03-12 · remendo dos pés: linha vermelha da cama lima (#CA4B4B, #D45656, #D95A5A) nas 16 camas.

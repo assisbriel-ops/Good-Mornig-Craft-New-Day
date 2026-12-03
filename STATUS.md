@@ -134,6 +134,8 @@
 - 03/12: carga do sculk (`sculk_charge_0-6`) + estouro (`sculk_charge_pop_0-3`) numa continuidade só: espiral redonda branca que nasce de um ponto e cresce; no estouro achata e perde pixels até sumir, sem espalhar. Aprovado; falta ver no jogo.
 - 03/12: minério de ouro com 3 variações novas (pedaços exatos da original em outras disposições), original em 70%. Aprovado; falta ver no jogo.
 
+- 03/12: bloco de favo de mel refeito: 4 favos grandes (3 de mel brilhante, 1 tampado com cera) + pincelada de luz grossa, cores do favo anterior. Aprovado; falta ver no jogo.
+
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
 - 03/12: **quadros feitos de prints do jogo** (teste): montanha ao sol em 4x2 (`lowmist`), 4x3 (`skeleton`, o moinho foi para `alternativos/`) e 2x2 (`baroque`); cópias em `prototipos/pinturas/`.
@@ -146,7 +148,6 @@
 - 26/11: tijolo do nether rachado (`block/cracked_nether_bricks`): desenho do Gabriel; só as 25 px abaixo de L 0,15 subiram para 0,15 (mesmo matiz e saturação). Falta testar no jogo e o "ficou pronto".
 
 ## 📋 Próximo
-- Bloco de favo de mel: 8+ favos cheios no mel do próprio bloco + pincelada de luz (rodada mostrada).
 - Família do enxofre: cinábrio (rampa e textura); depois polido, tijolos e demais peças do conjunto.
 - Citrino: bloco que brota cristais (`budding_amethyst`) ainda no laranja antigo; variações sorteadas do bloco (macro entre blocos); derivada de matiz fixa para comparar.
 - **Interface ainda vanilla (02/12):** widget `slot_frame` (uso não encontrado), seletor de modo de jogo (F3+F4), avisos do tutorial (`toast/*`), espectador, ícones sociais, títulos/logo e telas do Realms (só os ícones de estado estão prontos).
