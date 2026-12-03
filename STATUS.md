@@ -140,6 +140,7 @@
 - 03/12: rajadinha do vento (`small_gust_0-6`, vanilla até então) = cachinho GM (arco com nózinho) no branco frio da carga de vento; nasce do nó, se enrola e some em traços. Aprovado; falta ver no jogo.
 - 03/12: nuvens (`environment/clouds`) mais limpas a partir da GM anterior, com 5 caracóis em espiral. Aprovado; falta ver no jogo.
 - 03/12: presságio de invasão (`particle/raid_omen`) = caveira no osso GM (#E7E3E2 a #AEA5A3, grão leve), olho cinza escuro do esqueleto (#343434); presságio da provação (`trial_omen`) = estrela no cobre claro da barra de cobre GM (#F8DAD1 a #D98C7A). Eram vanilla. Aprovado; falta ver no jogo.
+- 03/12: aldeão bravo (`gm_bravo`) com contraste 75% menor (mesmo desenho e passagem; antigo em `alternativos/`). Infestado (`particles/infested.json`, era vanilla) = pontinho e cruzinha do phantom nos cinzas do esqueleto GM (#C5C5C5/#B3B3B3/#A6A6A6). Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
