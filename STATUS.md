@@ -138,6 +138,7 @@
 - 03/12: minérios de ardósia (8) com topo próprio sobre o topo da ardósia, sem variação. Aprovado; falta ver no jogo.
 - 03/12: alma do sculk (`sculk_soul_0-10`): espiral branca que cresce até ocupar o quadro, gira 2 quadros e se abre para os 4 lados. Vibração (`vibration`, 18x126, 7 quadros) = onda contínua branca correndo de lado; a antiga em `alternativos/`. Estouro da carga de vento (`gust_0-11`, vanilla até então) = espiral dupla no branco frio da carga de vento GM, se desfaz enfraquecendo em traços (sem farelo). Aprovado; falta ver no jogo.
 - 03/12: rajadinha do vento (`small_gust_0-6`, vanilla até então) = cachinho GM (arco com nózinho) no branco frio da carga de vento; nasce do nó, se enrola e some em traços. Aprovado; falta ver no jogo.
+- 03/12: nuvens (`environment/clouds`) mais limpas a partir da GM anterior, com 5 caracóis em espiral. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
