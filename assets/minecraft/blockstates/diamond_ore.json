@@ -3,7 +3,7 @@
     "": [
       {
         "model": "minecraft:block/diamond_ore",
-        "weight": 1
+        "weight": 7
       },
       {
         "model": "minecraft:block/diamond_ore1",

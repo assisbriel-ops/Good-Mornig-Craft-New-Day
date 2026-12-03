@@ -130,6 +130,7 @@
 - 03/12: tronco do fungo distorcido (`block/warped_stem`): azul só em manchas redondas médias, espalhadas sem grade, sobre a casca cinza (croma e matiz da própria textura). Aprovado; falta ver no jogo.
 - 03/12: coração (`particle/heart`) mantido, uma linha mais baixo (sem a linha 5). Conduíte (`particles/nautilus.json`) = 3 brilhinhos brancos sorteados (`gm_conduite_0-2`: losango, losango menor, cruz vazada). Antigo coração em `alternativos/`. Aprovado; falta ver no jogo.
 - 03/12: minério de carvão com 6 variações (pedaços exatos da original em outras disposições), original em 70%. Aprovado; falta ver no jogo.
+- 03/12: minério de diamante com 3 variações novas (pedaços exatos da original em outras disposições), original em 70%. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
