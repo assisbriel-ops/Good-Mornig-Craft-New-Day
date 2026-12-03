@@ -110,6 +110,7 @@
 - 02/12: cortador de pedra (bloco): tampa de pedra com quina clara, base 15% mais escura com sombra sutil, chapa de metal simétrica em volta da serra. Aprovado; falta ver no jogo.
 - 02/12: observador conferido: seta aponta do olho para a saída, como no vanilla. Sem mudança.
 - 02/12: chuva com gotinhas finas no lugar das bolinhas (`particle/gm_chuva_0-3`, só a chuva); vara de pesca desinvertida (parada com linha e boia, lançada só a vara); boia (`entity/fishing_hook`) = boia da GM original em 16x16. Aprovado; falta ver no jogo.
+- 02/12: luneta na mão (`item/spyglass_model`) saiu do vanilla: cobre e citrino do item GM, suave. Vidro fumé no âmbar do citrino com moldura âmbar escura. Lâmpada de cobre: centro aceso sem sinal com o brilho da energizada; encerada com o brilho diagonal do bloco encerado só no cobre. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
@@ -129,7 +130,6 @@
 - Tijolo de tufo cinzelado: pensar em topo novo mais coerente e conferir o grão do detalhe.
 - Ardósia abissal: travar o topo para não girar.
 - Tijolo de ardósia cinzelado: conferir se não está escuro demais.
-- Lâmpada de cobre acesa sem sinal: centro igual ao da energizada.
 - Raiz do mangue exposta (`mangrove_roots_side`): corte entre os dois troncos da esquerda, na linha mais escura.
 - Rodada 29/11 em espera (opções já mostradas): para-raios simplificado, cobre cortado com menos grão.
 - Ícones de slot vazio da armadura (`empty_armor_slot_*`, também no inventário) em contorno marrom, diferente dos outros cinza pintados: Gabriel decide depois.
