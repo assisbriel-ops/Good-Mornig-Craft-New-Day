@@ -26,10 +26,7 @@ block 1145 · item 593 · entity 408 · particle 293 · gui 236 · mob_effect 35
 ## Ainda vanilla (o jogo usa o padrão)
 Lista de 25-11; o pacote de 26-11 já cobriu parte (empty_slot, light, water_overlay, estandartes e escudos, shulker, colete do lobo). Confirmar com `git ls-files` antes de afirmar que falta.
 - **Blocos:** bell_side, bell_top, calibrated_sculk_sensor (3), campfire_fire, soul_campfire_fire, cracked_nether_bricks, redstone_dust_overlay, spawner
-- **Itens:** bundle_filled, spyglass_model
 - **Entidades:** os gatos domésticos (all_black, british_shorthair, calico, jellie, persian, ragdoll, tabby, white, cat_collar), zombie_villager inteiro, `wolf_collar`, os skins de jogador, guardian_beam, end_gateway_beam, evoker_fangs, llama/spit, conduit/wind, trident_riptide, as flechas espectral e com efeito e wind_charge
-- **Itens:** bundle_filled
-- **Entidades:** os gatos domésticos (all_black, british_shorthair, calico, jellie, persian, ragdoll, tabby, white, cat_collar), zombie_villager inteiro, `wolf_collar`, os skins de jogador, fishing_hook, guardian_beam, end_gateway_beam, evoker_fangs, llama/spit, conduit/wind, trident_riptide, as flechas espectral e com efeito e wind_charge
 - **Outros:** pinturas (51), acabamentos de armadura (`trims`, 55), ícones do mapa (36), parte das partículas vanilla, parte dos sprites de interface
 
 **Alternativa x variação** (não confundir):

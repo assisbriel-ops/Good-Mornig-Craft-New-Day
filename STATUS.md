@@ -1,6 +1,6 @@
 # STATUS: Good Morning Craft: New Day (Minecraft Java 1.21.1)
 
-**Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → MinhaTextura-1.21.1.zip
+**Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
 - Estrutura do pacote criada
