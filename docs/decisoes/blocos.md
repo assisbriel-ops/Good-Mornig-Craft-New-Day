@@ -95,3 +95,6 @@ Regra das variações (25-11): toda variação = bloco principal intacto por bai
 - `block/pumpkin_stem`, `attached_pumpkin_stem` · 03-12 · +6% claridade, matiz e saturação puxadas para a samambaia (`block/fern`, −4°, +12%), para separar do caule da melancia. Desenho igual.
 - `block/wheat_stage6` · 03-12 · penúltimo estágio puxado para a matiz do estágio 5 (+8°, +5% saturação), para separar do último. Desenho igual.
 - `block/pitcher_crop_bottom_stage_2` · 03-12 · ponta do caule com brotinho inclinado (2 px, cores da folha do próprio estágio) no lugar do corte reto.
+- `block/glow_lichen` · 03-12 · novo principal "gota esparramada": mancha cheia no centro com respingos e gotinhas soltas, sem encostar na borda; mesmos 7 amarelos do líquen anterior (#FFC100 no centro → #C08900 nas pontas). Antigo em `alternativos/`. Espiral com peso 8 (principal 62).
+- `block/bamboo_stage0` · 03-12 · broto simétrico: casca em cone escalonado (bege da casca anterior) com ponta verde de 5 px saindo do meio (verdes de `bamboo_singleleaf`).
+- `block/mangrove_propagule_hanging` · 03-12 · sem o marrom: verde contínuo, escuro na base clareando até a ponta (verdes do próprio propágulo). `mangrove_propagule` sem mudança.
