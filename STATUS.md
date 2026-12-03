@@ -132,6 +132,7 @@
 - 03/12: minério de carvão com 6 variações (pedaços exatos da original em outras disposições), original em 70%. Aprovado; falta ver no jogo.
 - 03/12: minério de diamante com 3 variações novas (pedaços exatos da original em outras disposições), original em 70%. Aprovado; falta ver no jogo.
 - 03/12: carga do sculk (`sculk_charge_0-6`) + estouro (`sculk_charge_pop_0-3`) numa continuidade só: espiral redonda branca que nasce de um ponto e cresce; no estouro achata e perde pixels até sumir, sem espalhar. Aprovado; falta ver no jogo.
+- 03/12: minério de ouro com 3 variações novas (pedaços exatos da original em outras disposições), original em 70%. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
