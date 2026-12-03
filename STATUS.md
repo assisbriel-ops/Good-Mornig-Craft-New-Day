@@ -186,3 +186,4 @@
 - Estilo: caricato sutil e pitoresco, não realista; 2 blocos tocando o chão, pensado no modelo cruzado (conferir em vista 3D).
 - Roseira em rodada (3 opções na pasta do projeto, `plantas/roseira-rodada1.png`).
 - Depois: laboratório de plantas novas de 2 blocos (formatos em `plantas/laboratorio-formatos-rodada1.png`).
+- 03/12: cobre encerado padronizado: tijolo, cinzelado, grade, alçapão, porta (blocos e ícone) com o véu suave do bloco encerado (40% no normal, 70% nos outros); grão desbotado do tijolo corrigido nos 4 estágios. Aprovado.
