@@ -146,6 +146,7 @@
 - 03/12: grama da planície (`colormap/grass`) no verde das folhas da planície GM (#A6AD30), sem o amarelo; praia, rio, bétulas, prado, cerejeiral e caverna exuberante mudam junto. Magnetita: lateral com anéis + ponto vermelho, topo com ímã de ferradura. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 
 - 03/12: verso do escudo com a borda de metal da frente (emenda com as laterais) + cravos com sombra sutil; pepino-do-mar (item) do zero, em pé; molde espiral com espiral redonda; molde focinho com duas bolinhas; para-raios com cabeça nova (atingido nas cores claras de antes). Antigos em `alternativos/`. Aprovado; falta ver no jogo.
+- 03/12: quartzo: liso sem rejunte (laje dupla igual ao bloco); laje do normal com junta no meio; talhado com borda do bloco e meandro grego entre filetes. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
