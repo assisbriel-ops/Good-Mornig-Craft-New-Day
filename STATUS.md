@@ -197,4 +197,4 @@
 - Depois: laboratório de plantas novas de 2 blocos (formatos em `plantas/laboratorio-formatos-rodada1.png`).
 - 03/12: cobre encerado padronizado: tijolo, cinzelado, grade, alçapão, porta (blocos e ícone) com o véu suave do bloco encerado (40% no normal, 70% nos outros); grão desbotado do tijolo corrigido nos 4 estágios. Aprovado.
 - 03/12: voltas aprovadas: melancia (`melon_side`, `melon_top`) de volta à canônica da GM; caule do fungo distorcido (`warped_stem`) de volta ao antigo; quadros feitos de prints (`lowmist`, `baroque`) removidos e `skeleton` de volta ao moinho 4x3.
-- 03/12: acabamentos de armadura viram peças de roupa (1 molde = 1 figurino). Espiral pronto (braçadeiras, faixas no peito, perneiras, espirais nas orelhas). Em andamento: focinho e sentinela; depois os outros 15 e as cores GM dos 10 materiais. Aprovado; falta ver no jogo.
+- 03/12: acabamentos de armadura viram peças de roupa (1 molde = 1 figurino). Prontos: espiral, sentinela (tabardo). Em andamento: focinho, duna, costa; depois os outros 15 e as cores GM dos 10 materiais. Aprovado; falta ver no jogo.
