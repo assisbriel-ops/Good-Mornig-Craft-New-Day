@@ -20,14 +20,14 @@ block 1145 · item 593 · entity 408 · particle 293 · gui 236 · mob_effect 35
 - `gm_redstone` (12 quadros): dust, dust_color_transition · `gm_vaso`: dust_plume · `gm_po_caindo`: falling_dust
 - `gm_fogueira`: campfire_cosy_smoke · `gm_sinal`: campfire_signal_smoke · `gm_sopro`: dragon_breath · `gm_puf`: poof
 - `gm_portal`: portal, reverse_portal · `gm_pocao`: effect, entity_effect · `gm_magico`: enchanted_hit · `gm_critico`: crit · `gm_brilho_x`: electric_spark · `gm_bravo`: angry_villager
-- `gm_bolha_p` / `gm_bolha_m`: bubble_column_up, current_down · `gm_estouro`: bubble_pop · `gm_ink`: squid_ink, glow_squid_ink · `gm_neve`: snowflake · `gm_pesca`: fishing · `gm_cuspe`: spit, wax_on (com `gm_mel`), nectar e esporo (com `gm_polen_x`)
+- `gm_bolha_p` / `gm_bolha_m`: bubble_column_up, current_down · `gm_estouro`: bubble_pop · `gm_ink`: squid_ink, glow_squid_ink · `gm_neve`: snowflake · `gm_pesca`: fishing · `gm_chuva`: rain · `gm_cuspe`: spit, wax_on (com `gm_mel`), nectar e esporo (com `gm_polen_x`)
 - pingos `gm_pingo_{agua,lava,mel}_{pendurado,caindo,chao}` e `gm_gosma_{pendurada,caindo,chao}` (lágrima da obsidiana)
 
 ## Ainda vanilla (o jogo usa o padrão)
 Lista de 25-11; o pacote de 26-11 já cobriu parte (empty_slot, light, water_overlay, estandartes e escudos, shulker, colete do lobo). Confirmar com `git ls-files` antes de afirmar que falta.
 - **Blocos:** bell_side, bell_top, calibrated_sculk_sensor (3), campfire_fire, soul_campfire_fire, cracked_nether_bricks, redstone_dust_overlay, spawner
 - **Itens:** bundle_filled, spyglass_model
-- **Entidades:** os gatos domésticos (all_black, british_shorthair, calico, jellie, persian, ragdoll, tabby, white, cat_collar), zombie_villager inteiro, `wolf_collar`, os skins de jogador, fishing_hook, guardian_beam, end_gateway_beam, evoker_fangs, llama/spit, conduit/wind, trident_riptide, as flechas espectral e com efeito e wind_charge
+- **Entidades:** os gatos domésticos (all_black, british_shorthair, calico, jellie, persian, ragdoll, tabby, white, cat_collar), zombie_villager inteiro, `wolf_collar`, os skins de jogador, guardian_beam, end_gateway_beam, evoker_fangs, llama/spit, conduit/wind, trident_riptide, as flechas espectral e com efeito e wind_charge
 - **Outros:** pinturas (51), acabamentos de armadura (`trims`, 55), ícones do mapa (36), parte das partículas vanilla, parte dos sprites de interface
 
 **Alternativa x variação** (não confundir):

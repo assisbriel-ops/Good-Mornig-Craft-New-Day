@@ -109,6 +109,7 @@
 - 02/12: lajes polidas (granito, diorito, andesito, ardósia, tufo, pedra negra): laje sozinha com o acabamento de laje (`*_slab_side`), não mais metade do bloco. Aprovado; falta ver no jogo.
 - 02/12: cortador de pedra (bloco): tampa de pedra com quina clara, base 15% mais escura com sombra sutil, chapa de metal simétrica em volta da serra. Aprovado; falta ver no jogo.
 - 02/12: observador conferido: seta aponta do olho para a saída, como no vanilla. Sem mudança.
+- 02/12: chuva com gotinhas finas no lugar das bolinhas (`particle/gm_chuva_0-3`, só a chuva); vara de pesca desinvertida (parada com linha e boia, lançada só a vara); boia (`entity/fishing_hook`) = boia da GM original em 16x16. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
