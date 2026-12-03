@@ -108,6 +108,7 @@
 - 02/12: lajes polidas (granito, diorito, andesito, ardósia, tufo, pedra negra): laje sozinha com o acabamento de laje (`*_slab_side`), não mais metade do bloco. Aprovado; falta ver no jogo.
 - 02/12: cortador de pedra (bloco): tampa de pedra com quina clara, base 15% mais escura com sombra sutil, chapa de metal simétrica em volta da serra. Aprovado; falta ver no jogo.
 - 02/12: observador conferido: seta aponta do olho para a saída, como no vanilla. Sem mudança.
+- 03/12: brilho de encantamento no corpo (`misc/enchanted_glint_entity`: armadura vestida, tridente, élitro) idêntico ao dos itens. Pedido do Gabriel; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
@@ -133,7 +134,6 @@
 - Ícones de slot vazio da armadura (`empty_armor_slot_*`, também no inventário) em contorno marrom, diferente dos outros cinza pintados: Gabriel decide depois.
 - Piglin bruto "sem uma orelha" no jogo: a textura tem as duas orelhas (iguais às do piglin); falta print para achar a causa.
 - Zoglin: ainda é o desenho antigo do hoglin em marrom (sem crina, mancha borrada no dorso, disco de nariz, presas mais brancas que o osso GM). Decidir se segue o hoglin novo.
-- Brilho de encantamento de armadura vestida, tridente e élitro (`misc/enchanted_glint_entity`) ainda é o vanilla: decidir se segue o dos itens.
 - Conferir `colormap()` do `gm_tools`: para planície devolve #F5C300 (amarelo).
 - Cerejeira: conferir as flores, a parte de cima não casa com as hastes que a sustentam.
 
