@@ -178,4 +178,10 @@
 - `experience_orb_alt1`: alternativa da moeda de experiência (cinza pintado, anel em relevo; o jogo pinta por cima) para testar no jogo (trocar por `entity/experience_orb`).
 - `lista_de_mundos_seta_entrar_papel`, `realms_status_aberto/expira/fechado`: aprovados, falta o nome certo do arquivo no 1.21.1 para colocar no pacote.
 - `gust_alt1_estoura_primeiro/`, `gust_alt2_ja_nasce_grande/`: alternativas do estouro da carga de vento (12 quadros cada) para testar no jogo (copiar os `gust_*.png` por cima dos de `particle/`).
-- 03-12: plantas: caule da abóbora mais claro no tom da samambaia; penúltimo trigo mais verde; planta-jarro estágio 2 com ponta de brotinho. Aprovado. Líquen: espiral com mais chance (peso 2 → 8, principal 68 → 62). Líquen principal novo (gota esparramada), broto de bambu simétrico e propágulo pendurado sem marrom: aprovados. Variações do líquen novo aprovadas (3, espiral = easter egg). Próximo: laboratório de plantas de 2 blocos.
+- 03-12: plantas revisadas e aprovadas: caule da abóbora (tom da samambaia), penúltimo trigo mais verde, planta-jarro estágio 2 com ponta de brotinho, broto de bambu simétrico, propágulo pendurado sem marrom, líquen novo "gota esparramada" + 3 variações (espiral = easter egg, pesos 62/10/10/10/8). Antigos em `alternativos/`.
+
+## 🌱 Plantas a refazer (decidido 03-12)
+- `blue_orchid` (orquídea azul), `cornflower` (centáurea), `sunflower_*` (girassol: caule, frente e costas), `rose_bush_*` (roseira), `peony_*` (peônia).
+- Estilo: caricato sutil e pitoresco, não realista; 2 blocos tocando o chão, pensado no modelo cruzado (conferir em vista 3D).
+- Roseira em rodada (3 opções na pasta do projeto, `plantas/roseira-rodada1.png`).
+- Depois: laboratório de plantas novas de 2 blocos (formatos em `plantas/laboratorio-formatos-rodada1.png`).
