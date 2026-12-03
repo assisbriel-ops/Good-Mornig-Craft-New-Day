@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/coal_ore",
+        "weight": 14
+      },
+      {
+        "model": "minecraft:block/coal_ore1",
+        "weight": 1
+      },
+      {
+        "model": "minecraft:block/coal_ore2",
+        "weight": 1
+      },
+      {
+        "model": "minecraft:block/coal_ore3",
+        "weight": 1
+      },
+      {
+        "model": "minecraft:block/coal_ore4",
+        "weight": 1
+      },
+      {
+        "model": "minecraft:block/coal_ore5",
+        "weight": 1
+      },
+      {
+        "model": "minecraft:block/coal_ore6",
+        "weight": 1
+      }
+    ]
+  }
+}
