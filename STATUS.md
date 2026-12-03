@@ -150,6 +150,8 @@
 
 - 03/12: partículas fechadas: surgimento sinistro (cruzinha) e ligação do cofre (brilho grosso, branco da fechadura); fagulha de lava e chama das almas remodeladas (ponta de 1 px); letras do encantamento da fonte GM em 8x8; fogos em estrela de 4 pontas grande; ovo chocando = farelos de casca; haste do End = losango branco; totem com partícula própria (estrelinha de 8 pontas). Dano, nota, chama, alma, fumaça, effect e spell ficam como estão. Antigas em `alternativos/`. Aprovado; falta ver no jogo.
 
+- 03/12: topos do tufo cinzelado (= lateral) e do tijolo de tufo cinzelado (anéis da própria lateral em quadrado). Antigos em `alternativos/`. Aprovado; falta ver no jogo.
+
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
 - 03/12: **quadros feitos de prints do jogo** (teste): montanha ao sol em 4x2 (`lowmist`), 4x3 (`skeleton`, o moinho foi para `alternativos/`) e 2x2 (`baroque`); cópias em `prototipos/pinturas/`.
@@ -167,8 +169,6 @@
 - Família do enxofre: cinábrio (rampa e textura); depois polido, tijolos e demais peças do conjunto.
 - Citrino: bloco que brota cristais (`budding_amethyst`) ainda no laranja antigo; variações sorteadas do bloco (macro entre blocos); derivada de matiz fixa para comparar.
 - **Interface ainda vanilla (02/12):** widget `slot_frame` (uso não encontrado), seletor de modo de jogo (F3+F4), avisos do tutorial (`toast/*`), espectador, ícones sociais, títulos/logo e telas do Realms (só os ícones de estado estão prontos).
-- Tufo cinzelado: topo idêntico à lateral.
-- Tijolo de tufo cinzelado: pensar em topo novo mais coerente e conferir o grão do detalhe.
 - Ardósia abissal: travar o topo para não girar.
 - Tijolo de ardósia cinzelado: conferir se não está escuro demais.
 - Rodada 29/11 em espera (opções já mostradas): para-raios simplificado, cobre cortado com menos grão.
