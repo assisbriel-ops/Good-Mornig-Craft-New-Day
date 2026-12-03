@@ -113,6 +113,7 @@
 - 02/12: luneta na mão (`item/spyglass_model`) saiu do vanilla: cobre e citrino do item GM, suave. Vidro fumé no âmbar do citrino com moldura âmbar escura. Lâmpada de cobre: centro aceso sem sinal com o brilho da energizada; encerada com o brilho diagonal do bloco encerado só no cobre. Aprovado; falta ver no jogo.
 - 02/12: jangada de bambu (e baú-jangada) com a corda dando a volta inteira; cerca e portão de bambu com amarrações de corda em volta das 4 faces (modelos próprios só reorientam a textura), centro do portão limpo, nó do poste abaixo das cordas, grão de fibras; detritos ancestrais no molde do minério de quartzo, veios de netherita com halo leve. Aprovado; falta ver no jogo.
 - 03/12: saco cheio (`item/bundle_filled`) saiu do vanilla: saco de papel GM com o peso embaixo + fita adesiva translúcida (papel GM) na dobra. Aprovado; falta ver no jogo.
+- 03/12: flechas (entidade) desenhadas do zero: comum e com efeito (penas cinza do ícone, ponta triangular), espectral (pena creme em leque, dourada). Antiga em `alternativos/`. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
