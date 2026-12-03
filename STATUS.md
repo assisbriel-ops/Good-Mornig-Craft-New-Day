@@ -113,6 +113,7 @@
 - 02/12: luneta na mão (`item/spyglass_model`) saiu do vanilla: cobre e citrino do item GM, suave. Vidro fumé no âmbar do citrino com moldura âmbar escura. Lâmpada de cobre: centro aceso sem sinal com o brilho da energizada; encerada com o brilho diagonal do bloco encerado só no cobre. Aprovado; falta ver no jogo.
 - 02/12: jangada de bambu (e baú-jangada) com a corda dando a volta inteira; cerca e portão de bambu com amarrações de corda em volta das 4 faces (modelos próprios só reorientam a textura), centro do portão limpo, nó do poste abaixo das cordas, grão de fibras; detritos ancestrais no molde do minério de quartzo, veios de netherita com halo leve. Aprovado; falta ver no jogo.
 - 03/12: saco cheio (`item/bundle_filled`) saiu do vanilla: saco de papel GM com o peso embaixo + fita adesiva translúcida (papel GM) na dobra. Aprovado; falta ver no jogo.
+- 03/12: brilho de encantamento no corpo (`misc/enchanted_glint_entity`: armadura vestida, tridente, élitro) idêntico ao dos itens. Pedido do Gabriel; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
@@ -137,7 +138,6 @@
 - Ícones de slot vazio da armadura (`empty_armor_slot_*`, também no inventário) em contorno marrom, diferente dos outros cinza pintados: Gabriel decide depois.
 - Piglin bruto "sem uma orelha" no jogo: a textura tem as duas orelhas (iguais às do piglin); falta print para achar a causa.
 - Zoglin: ainda é o desenho antigo do hoglin em marrom (sem crina, mancha borrada no dorso, disco de nariz, presas mais brancas que o osso GM). Decidir se segue o hoglin novo.
-- Brilho de encantamento de armadura vestida, tridente e élitro (`misc/enchanted_glint_entity`) ainda é o vanilla: decidir se segue o dos itens.
 - Conferir `colormap()` do `gm_tools`: para planície devolve #F5C300 (amarelo).
 - Cerejeira: conferir as flores, a parte de cima não casa com as hastes que a sustentam.
 
