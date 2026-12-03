@@ -37,6 +37,8 @@ Este arquivo é o único que se lê sempre. **Todo o resto é consulta sob deman
 - Medir em OKLCH, nunca HSL.
 
 ## Ao terminar / quando o Gabriel aprovar
+- **Um pacote só, no `main`.** Aprovado entra direto no `main` (sem PR esperando). Se já havia uma textura no lugar, a antiga vai para `alternativos/` no mesmo caminho (ex.: `alternativos/assets/minecraft/textures/block/x.png`).
+- O download (Releases → "Versão mais nova" → `GoodMorningCraft-NewDay-1.21.1.zip`) é montado sozinho a cada push no `main` e leva só os oficiais: `pack.mcmeta`, `pack.png`, `assets/`.
 - Salvar a textura final no caminho certo em `assets/minecraft/textures/` (16x16 salvo outro tamanho combinado). Imagem sem lugar → `inbox/`.
 - Aprovado ("ficou pronto"): **uma linha** em `docs/decisoes/<categoria>.md` (formato no topo do arquivo). Não registrar rodadas.
 - Atualizar `STATUS.md` (curto: só mudar as listas, sem histórico longo) e fazer commit + push.

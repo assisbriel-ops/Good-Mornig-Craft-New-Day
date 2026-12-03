@@ -1,6 +1,6 @@
 # STATUS: Good Morning Craft: New Day (Minecraft Java 1.21.1)
 
-**Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → MinhaTextura-1.21.1.zip
+**Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
 - Estrutura do pacote criada
@@ -103,11 +103,16 @@
 - 02/12: barra de fome virou biscoito (`hud/food_*`): biscoito 7x7 nas cores do `item/cookie` GM (massa #7D5635 a #B78457, gotas #372413); meio = mordida redonda + 2 farelos; vazio = cinza liso #282828 sem borda (igual nas duas versões); com fome = biscoito repintado nos verdes da carne podre GM. Aprovado; falta testar no jogo.
 - 02/12: corações de absorção e wither (`hud/heart/absorbing_*`, `withered_*`, 16 arquivos): coração GM repintado (forma, meio, hardcore e piscar iguais); absorção no ouro da barrinha GM (#BE8300 a #EAD182); wither nos cinzas claros do esqueleto wither GM (#302C33 a #766B7A), +26% de claridade. Aprovado; falta testar no jogo.
 - 02/12: slot genérico (`container/slot`) saiu do vanilla: forma dos slots do cavalo (cantos arredondados) na sombra marrom do livro de receitas (#3D2A21 a 36%). Aprovado; falta ver no jogo.
+- 02/12: grade de metal (`block/iron_bars`) refeita: ornamental em arcos, simétrica, barras iguais de 2 px, travessa de 1 px na base, cor da grade original GM +8% com grão, arcos e travessa −8%. Aprovado; falta ver no jogo.
 - 02/12: fogo (`fire_0/1`) mais baixo e mais fluido (26 quadros, sem gotas); fogo das almas (`soul_fire_0/1`) virou gás de forma fixa, balançando aos poucos (40 quadros, frametime 2). Aprovado; falta ver no jogo.
 - 02/12: caminho (`dirt_path_side`) com a faixa de terra batida da altura e do recorte da grama. Aprovado; falta ver no jogo.
 - 02/12: lajes polidas (granito, diorito, andesito, ardósia, tufo, pedra negra): laje sozinha com o acabamento de laje (`*_slab_side`), não mais metade do bloco. Aprovado; falta ver no jogo.
 - 02/12: cortador de pedra (bloco): tampa de pedra com quina clara, base 15% mais escura com sombra sutil, chapa de metal simétrica em volta da serra. Aprovado; falta ver no jogo.
 - 02/12: observador conferido: seta aponta do olho para a saída, como no vanilla. Sem mudança.
+- 02/12: chuva com gotinhas finas no lugar das bolinhas (`particle/gm_chuva_0-3`, só a chuva); vara de pesca desinvertida (parada com linha e boia, lançada só a vara); boia (`entity/fishing_hook`) = boia da GM original em 16x16. Aprovado; falta ver no jogo.
+- 02/12: luneta na mão (`item/spyglass_model`) saiu do vanilla: cobre e citrino do item GM, suave. Vidro fumé no âmbar do citrino com moldura âmbar escura. Lâmpada de cobre: centro aceso sem sinal com o brilho da energizada; encerada com o brilho diagonal do bloco encerado só no cobre. Aprovado; falta ver no jogo.
+- 02/12: jangada de bambu (e baú-jangada) com a corda dando a volta inteira; cerca e portão de bambu com amarrações de corda em volta das 4 faces (modelos próprios só reorientam a textura), centro do portão limpo, nó do poste abaixo das cordas, grão de fibras; detritos ancestrais no molde do minério de quartzo, veios de netherita com halo leve. Aprovado; falta ver no jogo.
+- 03/12: saco cheio (`item/bundle_filled`) saiu do vanilla: saco de papel GM com o peso embaixo + fita adesiva translúcida (papel GM) na dobra. Aprovado; falta ver no jogo.
 - 03/12: brilho de encantamento no corpo (`misc/enchanted_glint_entity`: armadura vestida, tridente, élitro) idêntico ao dos itens. Pedido do Gabriel; falta ver no jogo.
 
 ## 🔨 Em andamento
@@ -128,7 +133,6 @@
 - Tijolo de tufo cinzelado: pensar em topo novo mais coerente e conferir o grão do detalhe.
 - Ardósia abissal: travar o topo para não girar.
 - Tijolo de ardósia cinzelado: conferir se não está escuro demais.
-- Lâmpada de cobre acesa sem sinal: centro igual ao da energizada.
 - Raiz do mangue exposta (`mangrove_roots_side`): corte entre os dois troncos da esquerda, na linha mais escura.
 - Rodada 29/11 em espera (opções já mostradas): para-raios simplificado, cobre cortado com menos grão.
 - Ícones de slot vazio da armadura (`empty_armor_slot_*`, também no inventário) em contorno marrom, diferente dos outros cinza pintados: Gabriel decide depois.
