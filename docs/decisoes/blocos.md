@@ -92,3 +92,6 @@ Regra das variações (25-11): toda variação = bloco principal intacto por bai
 - `block/warped_stem` · 03-12 · casca cinza da própria textura com croma baixo; azul (mesma matiz) só em 4 manchas redondas médias espalhadas sem grade, borda suave.
 - `block/honeycomb_block` · 03-12 · favo de perto: 4 favos grandes por bloco com parede chanfrada; 3 cheios de mel (#915416 → #C77D00, brilho #F4D489) e 1 tampado com cera em almofada; cera e mel do favo anterior; pincelada de luz grossa e transparente (+7,5%) na diagonal.
 - `block/deepslate_*_ore_top` (8: carvão, cobre, diamante, esmeralda, ouro, ferro, lápis, redstone) · 03-12 · topo próprio = pedaços do minério (e a sombra) da lateral pintados sobre `deepslate_top`; modelos `deepslate_*_ore` viraram `cube_column`. Sem variação.
+- `block/pumpkin_stem`, `attached_pumpkin_stem` · 03-12 · +6% claridade, matiz e saturação puxadas para a samambaia (`block/fern`, −4°, +12%), para separar do caule da melancia. Desenho igual.
+- `block/wheat_stage6` · 03-12 · penúltimo estágio puxado para a matiz do estágio 5 (+8°, +5% saturação), para separar do último. Desenho igual.
+- `block/pitcher_crop_bottom_stage_2` · 03-12 · ponta do caule com brotinho inclinado (2 px, cores da folha do próprio estágio) no lugar do corte reto.
