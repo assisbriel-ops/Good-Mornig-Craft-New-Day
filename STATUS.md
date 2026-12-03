@@ -152,6 +152,7 @@
 
 - 03/12: avisos do tutorial (7 ícones), seletor de modo de jogo (`slot`, `selected_slot`) e ícones do espectador desenhados do zero no estilo GM. Aprovado; falta ver no jogo.
 - 03/12: topos do tufo cinzelado (= lateral) e do tijolo de tufo cinzelado (anéis da própria lateral em quadrado). Antigos em `alternativos/`. Aprovado; falta ver no jogo.
+- 03/12: ícones sociais (silenciar, reativar, denunciar + fundo da lista) em botões redondos escuros, ícones centralizados. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
@@ -169,7 +170,7 @@
 ## 📋 Próximo
 - Família do enxofre: cinábrio (rampa e textura); depois polido, tijolos e demais peças do conjunto.
 - Citrino: bloco que brota cristais (`budding_amethyst`) ainda no laranja antigo; variações sorteadas do bloco (macro entre blocos); derivada de matiz fixa para comparar.
-- **Interface ainda vanilla (02/12):** widget `slot_frame` (uso não encontrado), ícones sociais, títulos/logo e telas do Realms (só os ícones de estado estão prontos).
+- **Interface ainda vanilla (02/12):** widget `slot_frame` (uso não encontrado), títulos/logo e telas do Realms (só os ícones de estado estão prontos).
 - Ardósia abissal: travar o topo para não girar.
 - Tijolo de ardósia cinzelado: conferir se não está escuro demais.
 - Rodada 29/11 em espera (opções já mostradas): para-raios simplificado, cobre cortado com menos grão.
