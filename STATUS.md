@@ -143,6 +143,8 @@
 - 03/12: aldeão bravo (`gm_bravo`) com contraste 75% menor (mesmo desenho e passagem; antigo em `alternativos/`). Infestado (`particles/infested.json`, era vanilla) = pontinho e cruzinha do phantom nos cinzas do esqueleto GM (#C5C5C5/#B3B3B3/#A6A6A6). Aprovado; falta ver no jogo.
 - 03/12: chaminhas do gerador da provação (`trial_spawner_detection_0-4`, eram vanilla) = brilho grosso nascendo pequeno e crescendo, branco; sinistro (`_ominous_0-4`) no cobre claro do presságio da provação. Aprovado; falta ver no jogo.
 
+- 03/12: grama da planície (`colormap/grass`) no verde das folhas da planície GM (#A6AD30), sem o amarelo; praia, rio, bétulas, prado, cerejeiral e caverna exuberante mudam junto. Magnetita: lateral com anéis + ponto vermelho, topo com ímã de ferradura. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
+
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
 - 03/12: **quadros feitos de prints do jogo** (teste): montanha ao sol em 4x2 (`lowmist`), 4x3 (`skeleton`, o moinho foi para `alternativos/`) e 2x2 (`baroque`); cópias em `prototipos/pinturas/`.
@@ -169,7 +171,6 @@
 - Ícones de slot vazio da armadura (`empty_armor_slot_*`, também no inventário) em contorno marrom, diferente dos outros cinza pintados: Gabriel decide depois.
 - Piglin bruto "sem uma orelha" no jogo: a textura tem as duas orelhas (iguais às do piglin); falta print para achar a causa.
 - Zoglin: ainda é o desenho antigo do hoglin em marrom (sem crina, mancha borrada no dorso, disco de nariz, presas mais brancas que o osso GM). Decidir se segue o hoglin novo.
-- Conferir `colormap()` do `gm_tools`: para planície devolve #F5C300 (amarelo).
 
 ## 📥 Inbox (imagens soltas para organizar)
 - `polished_deepslate/tuff/blackstone_slab_side_alt1`: laje dupla com a moldura recortada em cada metade (versão mecânica, alternativa).
