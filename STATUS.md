@@ -121,7 +121,8 @@
 - 03/12: ícones do mapa (`map/decorations`, 36) desenhados do zero em nanquim com a sombra do X padrão, cores das lãs e dos blocos GM. Aprovado; falta ver no jogo.
 - 03/12: variações do minério de ferro refeitas a partir da pepita grande original (deformada e recortada), original em 70%. Aprovado; falta ver no jogo.
 
-- 03/12: phantom: asa sem os pixels soltos na lateral; membrana (`item/phantom_membrane`) do zero = pedaço de asa (bege da asa + osso roxo). Tatu: orelhas quadradinhas 2x2, só um lado desenhado (sem piscar). Antigos em `alternativos/`. Aprovado; falta ver no jogo.
+- 03/12: phantom: asa sem os pixels soltos na lateral; membrana (`item/phantom_membrane`) do zero = pedaço de asa (bege da asa + osso roxo). Tatu: orelhas quadradinhas 2x2, só um lado desenhado (sem piscar). Antigos em `alternativos/`. Aprovado; falta ver no jogo.- 03/12: cachorros sem coleira: o corante pinta a toquinha (`entity/wolf/wolf_collar`, canônica). Aprovado.
+
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
 - 03/12: **quadros feitos de prints do jogo** (teste): montanha ao sol em 4x2 (`lowmist`), 4x3 (`skeleton`, o moinho foi para `alternativos/`) e 2x2 (`baroque`); cópias em `prototipos/pinturas/`.
