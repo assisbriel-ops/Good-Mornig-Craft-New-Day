@@ -31,7 +31,7 @@
 - 27/11: cobre encerado (4 blocos inteiros) refeito: brilho metálico leve e largo, sem embranquecer; cada estágio sobre o seu cobre normal. Cortado, cinzelado, grade, lâmpada, porta e alçapão encerados ficaram como estavam.
 - 27/11: tear: topo girado (pano encaixa no pano da frente); atrás nova `block/loom_back` (prateleiras vazias, fundo com a madeira da bancada de cartografia) via modelo próprio `models/block/loom.json`; novelos só nas laterais. Falta testar no jogo e o "ficou pronto".
 - 27/11: pepino-do-mar (`block/sea_pickle`) refeito no clima dos corais: verde-oliva +18%, poros suaves, fio de luz amarelo claro conectado (pedra luminosa + leque de coral-de-chifre). Ícone `item/sea_pickle` ainda o antigo. Falta testar no jogo e o "ficou pronto".
-- 27/11: brilho de encantamento dos itens (`misc/enchanted_glint_item`, 128x128): 10 faixas verticais que passam da esquerda para a direita, rampa inteira do olho do Ender (#331C47 → #B49DC8), item sempre banhado (piso 25%) com frestas finas sem cor. Alternativa com o olho só até #9367BC em `inbox/`. Falta testar no jogo e o "ficou pronto".
+- 03/12: brilho de encantamento refeito como releitura do vanilla, o mesmo nos itens e no corpo (`misc/enchanted_glint_item` + `enchanted_glint_entity`, 128x128): 6 faixas em pé e 6 inclinadas, alternando larga e média, cor correndo pelas faixas do brilho GM anterior (sem os tons quase brancos), cruzamentos misturam a cor sem clarear, véu de cor sempre por baixo. Aprovado; falta ver no jogo.
 - 27/11: cobre cortado (4 estágios) com grão no padrão GM + 4 variações sorteadas cada (normal e exposto ±3%; desgastado e oxidado só escurecem 3%). Aprovado. Cortados encerados com o grão novo + brilho, sem variação (de propósito).
 - 27/11: portas e alçapões de cobre (4 estágios + encerados): grão bem leve, no nível da porta de ferro GM (fino ±0,6% + pintinhas raras ±2%), desenho igual; encerados com o mesmo brilho de antes. Lâmpada não mexida. Falta o "ficou pronto".
 - 27/11: lava parada (`block/lava_still`) mais calma (frametime 12, 4x mais lenta) e lava parada + escorrendo (`lava_flow`) sem o salto para o lado: só escorre para baixo. Falta o "ficou pronto".
@@ -166,14 +166,12 @@
 - Ícones de slot vazio da armadura (`empty_armor_slot_*`, também no inventário) em contorno marrom, diferente dos outros cinza pintados: Gabriel decide depois.
 - Piglin bruto "sem uma orelha" no jogo: a textura tem as duas orelhas (iguais às do piglin); falta print para achar a causa.
 - Zoglin: ainda é o desenho antigo do hoglin em marrom (sem crina, mancha borrada no dorso, disco de nariz, presas mais brancas que o osso GM). Decidir se segue o hoglin novo.
-- Brilho de encantamento de armadura vestida, tridente e élitro (`misc/enchanted_glint_entity`) ainda é o vanilla: decidir se segue o dos itens.
 - Conferir `colormap()` do `gm_tools`: para planície devolve #F5C300 (amarelo).
 
 ## 📥 Inbox (imagens soltas para organizar)
 - `polished_deepslate/tuff/blackstone_slab_side_alt1`: laje dupla com a moldura recortada em cada metade (versão mecânica, alternativa).
 - `bamboo_block(_top)_alt2`, `stripped_bamboo_block(_top)_alt1`, `_alt2`: alternativas do bambu para testar no jogo (trocar pelos de `block/`).
 - `kelp_alt1` + `kelp_plant_alt1` (kelp redesenhado) e `seagrass_alt1` (seagrass antiga ajustada), com `.mcmeta`: alternativas das algas para testar no jogo.
-- `enchanted_glint_item_alt1`: alternativa do brilho de encantamento (olho do Ender só até o médio, mais perto do roxo conhecido) para testar no jogo (trocar por `misc/enchanted_glint_item`).
 - `spawner_alt1`: alternativa do gerador de montras (cinza puro, sem o cáqui) para testar no jogo (trocar por `block/spawner`).
 - `advancement_toast_alt1`: alternativa do aviso de conquista (sombra do item mais leve: claridade −30%, saturação −22%) para testar no jogo (trocar por `gui/sprites/toast/advancement`).
 - `experience_orb_alt1`: alternativa da moeda de experiência (cinza pintado, anel em relevo; o jogo pinta por cima) para testar no jogo (trocar por `entity/experience_orb`).
