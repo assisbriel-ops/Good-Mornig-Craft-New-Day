@@ -6,3 +6,9 @@
 - Os corantes são frascos de nanquim. Os monstros viram pedaços em caricatura (carne podre = pedaço de rosto).
 - **Interface = o caderno do explorador:** papel envelhecido (L 0,54, h 60), polaroide, desenho à mão em nanquim. A hotbar é feita de círculos escuros com anel dourado. Botões: pedra = desativado, madeira = normal, madeira clara = sob o mouse.
 - O "contorno preto de 1 px" dos ícones antigos é do vanilla. **O idioma da GM nos ícones é o dos itens:** sem contorno, pintado.
+
+## Partículas (tiradas das `gm_*` já aprovadas; 03/12)
+- **Brancas, com sombra cinza puro:** #FFFFFF / #E8E8E8 / #D2D2D2. O jogo pinta por cima quando a partícula tem cor própria (poção, pó, fogos, nota).
+- Cor própria só quando o jogo não pinta e a cor conta a história (água #93BDDC–#B8D5FF, bravo #892222–#C64343).
+- Pixel da mesma escala das vanilla: 8x8 nas pequenas; grandes no tamanho vanilla (grito 13, rajada 32). Nunca o dobro (16x16 com desenho miúdo).
+- Formas simples, poucos quadros, sem contorno escuro.

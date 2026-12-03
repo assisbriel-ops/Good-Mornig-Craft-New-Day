@@ -125,6 +125,7 @@
 - 03/12: pétalas da cerejeira (`pink_petals` + 3 variações): 8 flores, uma sobre cada caule, miolo rosa escuro em cima da haste; 2 flores grandes 6x6 com miolo 2x2. Aprovado; falta ver no jogo.
 - 03/12: linha (`block/tripwire`) visível: cordinha torcida nas cores do item linha GM, grão leve, 90% opaca. Aprovado; falta ver no jogo.
 - 03/12: remendo das camas: a linha vermelha da cama lima em todas as 15 outras. Aprovado; falta ver no jogo.
+- 03/12: grito do sculk (`particle/shriek`, 13x13) e rajada do warden (`sonic_boom_0-15`, 32x32, 16 quadros) refeitos em branco GM no pixel do vanilla; anéis que crescem e se partem. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
