@@ -39,7 +39,7 @@
 - 28/11: família do sculk completa (bloco, vein, sensor, shrieker, catalisador) como sistema de segurança retrofuturista, com animações de luz. Aprovado.
 - 27/11: moldura do portal do End: lateral (`end_portal_frame_side`) com gosma violeta do olho do Ender subindo da base, mesma altura nas bordas (emenda com a vizinha), 2 gotas soltas e grão leve; fundo novo `end_portal_frame_bottom` todo de gosma via modelo próprio `models/block/end_portal_frame.json`. Falta testar no jogo e o "ficou pronto".
 - 27/11: trio granito, diorito e andesito: diorito com manchas mais quadradas (ajuste de 1 px); granito sem variações; lisos refeitos a partir do bruto + corte, com polimento leve. Aprovado.
-- 27/11: conquistas: abas (`gui/sprites/advancements/tab_*`, 24 sprites) na madeira da moldura da janela, cantos arredondados, escolhida +4% e as outras −8%; aviso de conquista (`gui/sprites/toast/advancement`) em casca do carvalho deitada, cantos arredondados, com sombra redonda atrás do item seguindo a rampa da casca (claridade −37%, saturação −25%, piso L 0,24). Alternativa com sombra mais leve em `inbox/`. Falta testar no jogo e o "ficou pronto".
+- 27/11: conquistas: aviso de conquista (`gui/sprites/toast/advancement`) em casca do carvalho deitada, cantos arredondados, com sombra redonda atrás do item seguindo a rampa da casca (claridade −37%, saturação −25%, piso L 0,24). Alternativa com sombra mais leve em `inbox/`. Falta testar no jogo e o "ficou pronto".
 - 27/11: variações de pedra e terra (`stone1-6`, `stone_fossil`, `dirt1-6`, `dirt_worm1-2`) desligadas para teste: blockstates `stone`/`dirt` só com o bloco base. Modelos e texturas das variações guardados; para religar, voltar os blockstates.
 - 28/11: aviso de receita nova (`gui/sprites/toast/recipe`) em folha de papel com cantos arredondados e sombra redonda suave atrás do item. Aprovado. Falta testar no jogo (folga da bancada no canto).
 - 28/11: água integrada ao azul que o jogo dá à água (água GM cinza × #3F76E4, matiz azul-royal, claridade e saturação mantidas): respingos (`splash_0-3`), esteira da pesca (`gm_pesca_0-3`), visão debaixo d'água (`misc/underwater`), chuva (`environment/rain`), água do balde e dos 6 baldes com bicho (só os pixels de água; o bacalhau azul ficou). Bolhas e estouro sem mudança. Falta testar no jogo e o "ficou pronto".
@@ -102,7 +102,8 @@
 - 02/12: indicador de ataque (`hud/crosshair_attack_indicator_*`, `hotbar_attack_indicator_*`): carregando = 5 pontinhos 2x2 centrados no anel da mira (branco/cinzas da mira e do `gm_cruz`); pronto = brilhinho `gm_cruz` de miolo 2x2; na barra de itens = círculo da mão secundária GM + espada de ferro GM acendendo de baixo para cima. Aprovado; falta testar no jogo.
 - 02/12: barra de fome virou biscoito (`hud/food_*`): biscoito 7x7 nas cores do `item/cookie` GM (massa #7D5635 a #B78457, gotas #372413); meio = mordida redonda + 2 farelos; vazio = cinza liso #282828 sem borda (igual nas duas versões); com fome = biscoito repintado nos verdes da carne podre GM. Aprovado; falta testar no jogo.
 - 02/12: corações de absorção e wither (`hud/heart/absorbing_*`, `withered_*`, 16 arquivos): coração GM repintado (forma, meio, hardcore e piscar iguais); absorção no ouro da barrinha GM (#BE8300 a #EAD182); wither nos cinzas claros do esqueleto wither GM (#302C33 a #766B7A), +26% de claridade. Aprovado; falta testar no jogo.
-- 02/12: slot genérico (`container/slot`) saiu do vanilla: forma dos slots do cavalo (cantos arredondados) na sombra marrom do livro de receitas (#3D2A21 a 36%). Aprovado; falta ver no jogo.
+- 03/12: slot genérico (`container/slot`) = só a sombra translúcida do slot do inventário GM. Aprovado; falta ver no jogo.
+- 03/12: tela de conquistas completa: molduras em retalhos do mapa da cartografia (tarefa, meta, rosa-dos-ventos), título na madeira do aviso, 5 fundos com blocos GM suavizados (aventura = areia), abas do inventário criativo. Aprovado; falta testar no jogo.
 - 02/12: grade de metal (`block/iron_bars`) refeita: ornamental em arcos, simétrica, barras iguais de 2 px, travessa de 1 px na base, cor da grade original GM +8% com grão, arcos e travessa −8%. Aprovado; falta ver no jogo.
 - 02/12: fogo (`fire_0/1`) mais baixo e mais fluido (26 quadros, sem gotas); fogo das almas (`soul_fire_0/1`) virou gás de forma fixa, balançando aos poucos (40 quadros, frametime 2). Aprovado; falta ver no jogo.
 - 02/12: caminho (`dirt_path_side`) com a faixa de terra batida da altura e do recorte da grama. Aprovado; falta ver no jogo.
@@ -132,7 +133,7 @@
 ## 📋 Próximo
 - Família do enxofre: cinábrio (rampa e textura); depois polido, tijolos e demais peças do conjunto.
 - Citrino: bloco que brota cristais (`budding_amethyst`) ainda no laranja antigo; variações sorteadas do bloco (macro entre blocos); derivada de matiz fixa para comparar.
-- **Interface ainda vanilla (02/12):** widget `slot_frame` (uso não encontrado), molduras e fundos das conquistas, seletor de modo de jogo (F3+F4), avisos do tutorial (`toast/*`), espectador, ícones sociais, títulos/logo e telas do Realms (só os ícones de estado estão prontos).
+- **Interface ainda vanilla (02/12):** widget `slot_frame` (uso não encontrado), seletor de modo de jogo (F3+F4), avisos do tutorial (`toast/*`), espectador, ícones sociais, títulos/logo e telas do Realms (só os ícones de estado estão prontos).
 - Tufo cinzelado: topo idêntico à lateral.
 - Tijolo de tufo cinzelado: pensar em topo novo mais coerente e conferir o grão do detalhe.
 - Ardósia abissal: travar o topo para não girar.
