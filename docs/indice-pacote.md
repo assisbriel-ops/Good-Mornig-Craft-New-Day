@@ -27,7 +27,7 @@ block 1145 · item 593 · entity 408 · particle 293 · gui 236 · mob_effect 35
 Lista de 25-11; o pacote de 26-11 já cobriu parte (empty_slot, light, water_overlay, estandartes e escudos, shulker, colete do lobo). Confirmar com `git ls-files` antes de afirmar que falta.
 - **Blocos:** bell_side, bell_top, calibrated_sculk_sensor (3), campfire_fire, soul_campfire_fire, cracked_nether_bricks, redstone_dust_overlay, spawner
 - **Entidades:** os gatos domésticos (all_black, british_shorthair, calico, jellie, persian, ragdoll, tabby, white, cat_collar), zombie_villager inteiro, `wolf_collar`, os skins de jogador, guardian_beam, end_gateway_beam, evoker_fangs, llama/spit, conduit/wind
-- **Outros:** pinturas (51), acabamentos de armadura (`trims`, 55), ícones do mapa (36), parte das partículas vanilla, parte dos sprites de interface
+- **Outros:** pinturas (51), acabamentos de armadura (`trims`, 55), parte das partículas vanilla, parte dos sprites de interface
 
 **Alternativa x variação** (não confundir):
 - **Alternativa**: outra versão inteira da mesma textura, para o Gabriel testar no jogo e escolher a principal. Fica em `inbox/` como `<nome>_altN.png` (+ `.mcmeta` se animada); para testar, renomear e copiar por cima da principal. Não entra no blockstate.
