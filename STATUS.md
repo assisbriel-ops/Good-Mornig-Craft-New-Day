@@ -148,6 +148,8 @@
 - 03/12: verso do escudo com a borda de metal da frente (emenda com as laterais) + cravos com sombra sutil; pepino-do-mar (item) do zero, em pé; molde espiral com espiral redonda; molde focinho com duas bolinhas; para-raios com cabeça nova (atingido nas cores claras de antes). Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 03/12: quartzo: liso sem rejunte (laje dupla igual ao bloco); laje do normal com junta no meio; talhado com borda do bloco e meandro grego entre filetes. Aprovado; falta ver no jogo.
 
+- 03/12: partículas fechadas: surgimento sinistro (cruzinha) e ligação do cofre (brilho grosso, branco da fechadura); fagulha de lava e chama das almas remodeladas (ponta de 1 px); letras do encantamento da fonte GM em 8x8; fogos em estrela de 4 pontas grande; ovo chocando = farelos de casca; haste do End = losango branco; totem com partícula própria (estrelinha de 8 pontas). Dano, nota, chama, alma, fumaça, effect e spell ficam como estão. Antigas em `alternativos/`. Aprovado; falta ver no jogo.
+
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
 - 03/12: **quadros feitos de prints do jogo** (teste): montanha ao sol em 4x2 (`lowmist`), 4x3 (`skeleton`, o moinho foi para `alternativos/`) e 2x2 (`baroque`); cópias em `prototipos/pinturas/`.
@@ -162,7 +164,6 @@
 - 03/12: raízes do mangue com corte entre as duas da esquerda; raiz com lama refeita (lateral e topo) a partir delas; propágulo pendurado sem folhinhas. Aprovado.
 
 ## 📋 Próximo
-- **Partículas que faltam (03/12):** vanilla: surgimento sinistro (`ominous_spawning`), ligação do cofre (`vault_connection`). GM em 16x16 (pixel menor que o resto, refazer em 8x8): dano, nota, chama, fagulha de lava, chama das almas, alma, fumaça (`generic`), efeito no ar (`effect`), feitiço (`spell`), fogos (`spark`), ovo chocando (`glint`), letras do encantamento (`sga_*`). Princípios em `docs/regras/07-itens-interface.md`; mostrar duas por vez, com contexto e GIF quando animada.
 - Família do enxofre: cinábrio (rampa e textura); depois polido, tijolos e demais peças do conjunto.
 - Citrino: bloco que brota cristais (`budding_amethyst`) ainda no laranja antigo; variações sorteadas do bloco (macro entre blocos); derivada de matiz fixa para comparar.
 - **Interface ainda vanilla (02/12):** widget `slot_frame` (uso não encontrado), seletor de modo de jogo (F3+F4), avisos do tutorial (`toast/*`), espectador, ícones sociais, títulos/logo e telas do Realms (só os ícones de estado estão prontos).
