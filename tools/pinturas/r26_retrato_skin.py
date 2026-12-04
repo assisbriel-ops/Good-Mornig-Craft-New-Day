@@ -35,7 +35,18 @@ def colar(t, px, x, y, k, alvo):
             alvo[max(y0, 0):y0 + k, max(x0, 0):x0 + k] = True
 
 
-def retrato(skin, W, H, k, cab_xy, fundo, seed=261, mostrar_bracos=True):
+def moldura_limpa(t, sombra=0.0):
+    """so o anel de 1 px de madeira GM (mesma sequencia do kit); sombra opcional so no anel de dentro, sem misturar madeira"""
+    w, h = t.w, t.h; seq = oklab(FRAME_SEQ)
+    def faixa(n, k): return seq[(np.arange(n) + k) % len(seq)]
+    if sombra:
+        for (ys, xs) in [((1,), slice(1, w-1)), ((h-2,), slice(1, w-1)), (slice(2, h-2), (1,)), (slice(2, h-2), (w-2,))]:
+            t.lab[ys, xs] = t.lab[ys, xs] - np.array([sombra, 0, 0])
+    t.lab[0, :] = faixa(w, 0); t.lab[h-1, :] = faixa(w, 40)[::-1]
+    t.lab[:, 0] = faixa(h, 17); t.lab[:, w-1] = faixa(h, 29)[::-1]
+
+
+def retrato(skin, W, H, k, cab_xy, fundo, seed=261, mostrar_bracos=True, moldura=None):
     cab, corpo, bd, be = partes(skin)
     t = Tela(W, H, seed)
     t.lab[:] = t.rampa_campo(fundo, t.yy / H)
@@ -53,17 +64,24 @@ def retrato(skin, W, H, k, cab_xy, fundo, seed=261, mostrar_bracos=True):
     luz = ((W - t.xx) / W * .5 + (H - t.yy) / H * .5 - .5) * .08
     t.lab[..., 0] += luz * fig
     t.grao(0.012, (~fig).astype(float)); t.grao(0.004, fig.astype(float))
-    t.moldura(); return t.img()
+    if moldura is None: t.moldura()
+    else: moldura_limpa(t, moldura)
+    return t.img()
 
 
 CEU = ['#99CCEB', '#90C5E4', '#8BB3CD']          # ceu do polvo na praia
 MADEIRA = ['#695539', '#634831', '#553C2C']      # parede do bicho da praia
 GRAMA = ['#8EA637', '#759F33', '#6E982C']        # casa no morro / floresta clara
+CREME = ['#E2D8BF', '#D9C6B6', '#BDB6A4']        # areia do polvo na praia + chao do bicho
+NEVOA = ['#CCDEE9', '#B5CFDE', '#A5BBC8']        # ceu da casa no morro
+OCRE = ['#F8C67F', '#F6B455', '#E2A349']         # block/hay_block_side
 
 if __name__ == '__main__':
-    s = ler_skin(sys.argv[1]); out = sys.argv[2]
-    ops = {'1_busto_1x1': retrato(s, 32, 32, 2, (8, 4), CEU),
-           '2_busto_2x2': retrato(s, 64, 64, 3, (20, 9), MADEIRA),
-           '3_rosto_2x2': retrato(s, 64, 64, 6, (8, 6), GRAMA, mostrar_bracos=False)}
-    for n, a in ops.items():
-        Image.fromarray(a.astype(np.uint8)).save(f'{out}/retrato_{n}.png')
+    out = sys.argv[1]
+    skins = dict(zip(['louis', 'charlie', 'talbot', 'whiskers'], sys.argv[2:6]))
+    fundos = {'louis': CEU, 'charlie': CREME, 'talbot': NEVOA, 'whiskers': OCRE}
+    for n, p in skins.items():
+        a = retrato(ler_skin(p), 32, 32, 2, (8, 4), fundos[n], moldura=0.0)
+        Image.fromarray(a.astype(np.uint8)).save(f'{out}/retrato_1x1_{n}.png')
+    a = retrato(ler_skin(skins['louis']), 32, 32, 2, (8, 4), CEU, moldura=0.03)
+    Image.fromarray(a.astype(np.uint8)).save(f'{out}/retrato_1x1_louis_sombra_leve.png')
