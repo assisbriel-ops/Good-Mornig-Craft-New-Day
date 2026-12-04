@@ -15,10 +15,6 @@
           "weight": 10
         },
         {
-          "model": "minecraft:block/glow_lichen_var3",
-          "weight": 10
-        },
-        {
           "model": "minecraft:block/glow_lichen_espiral",
           "weight": 8
         }
@@ -39,10 +35,6 @@
         },
         {
           "model": "minecraft:block/glow_lichen_var2",
-          "weight": 10
-        },
-        {
-          "model": "minecraft:block/glow_lichen_var3",
           "weight": 10
         },
         {
@@ -75,12 +67,6 @@
         },
         {
           "model": "minecraft:block/glow_lichen_var2",
-          "uvlock": true,
-          "y": 90,
-          "weight": 10
-        },
-        {
-          "model": "minecraft:block/glow_lichen_var3",
           "uvlock": true,
           "y": 90,
           "weight": 10
@@ -117,12 +103,6 @@
           "weight": 10
         },
         {
-          "model": "minecraft:block/glow_lichen_var3",
-          "uvlock": true,
-          "y": 90,
-          "weight": 10
-        },
-        {
           "model": "minecraft:block/glow_lichen_espiral",
           "uvlock": true,
           "y": 90,
@@ -154,12 +134,6 @@
         },
         {
           "model": "minecraft:block/glow_lichen_var2",
-          "uvlock": true,
-          "y": 180,
-          "weight": 10
-        },
-        {
-          "model": "minecraft:block/glow_lichen_var3",
           "uvlock": true,
           "y": 180,
           "weight": 10
@@ -196,12 +170,6 @@
           "weight": 10
         },
         {
-          "model": "minecraft:block/glow_lichen_var3",
-          "uvlock": true,
-          "y": 180,
-          "weight": 10
-        },
-        {
           "model": "minecraft:block/glow_lichen_espiral",
           "uvlock": true,
           "y": 180,
@@ -233,12 +201,6 @@
         },
         {
           "model": "minecraft:block/glow_lichen_var2",
-          "uvlock": true,
-          "y": 270,
-          "weight": 10
-        },
-        {
-          "model": "minecraft:block/glow_lichen_var3",
           "uvlock": true,
           "y": 270,
           "weight": 10
@@ -275,12 +237,6 @@
           "weight": 10
         },
         {
-          "model": "minecraft:block/glow_lichen_var3",
-          "uvlock": true,
-          "y": 270,
-          "weight": 10
-        },
-        {
           "model": "minecraft:block/glow_lichen_espiral",
           "uvlock": true,
           "y": 270,
@@ -312,12 +268,6 @@
         },
         {
           "model": "minecraft:block/glow_lichen_var2",
-          "uvlock": true,
-          "x": 270,
-          "weight": 10
-        },
-        {
-          "model": "minecraft:block/glow_lichen_var3",
           "uvlock": true,
           "x": 270,
           "weight": 10
@@ -354,12 +304,6 @@
           "weight": 10
         },
         {
-          "model": "minecraft:block/glow_lichen_var3",
-          "uvlock": true,
-          "x": 270,
-          "weight": 10
-        },
-        {
           "model": "minecraft:block/glow_lichen_espiral",
           "uvlock": true,
           "x": 270,
@@ -396,12 +340,6 @@
           "weight": 10
         },
         {
-          "model": "minecraft:block/glow_lichen_var3",
-          "uvlock": true,
-          "x": 90,
-          "weight": 10
-        },
-        {
           "model": "minecraft:block/glow_lichen_espiral",
           "uvlock": true,
           "x": 90,
@@ -428,12 +366,6 @@
         },
         {
           "model": "minecraft:block/glow_lichen_var2",
-          "uvlock": true,
-          "x": 90,
-          "weight": 10
-        },
-        {
-          "model": "minecraft:block/glow_lichen_var3",
           "uvlock": true,
           "x": 90,
           "weight": 10
