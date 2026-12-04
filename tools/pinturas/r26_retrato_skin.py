@@ -76,12 +76,38 @@ CREME = ['#E2D8BF', '#D9C6B6', '#BDB6A4']        # areia do polvo na praia + cha
 NEVOA = ['#CCDEE9', '#B5CFDE', '#A5BBC8']        # ceu da casa no morro
 OCRE = ['#F8C67F', '#F6B455', '#E2A349']         # block/hay_block_side
 
+# fundos de mais contraste (rodada 3): rampas das las GM e madeira do bicho da praia
+FUNDOS3 = {
+    'louis':    [('azul profundo', ['#3E64B5', '#2C4A8E', '#213A71']),          # blue_wool
+                 ('madeira escura', ['#634831', '#553C2C', '#3E3026']),          # parede do bicho da praia
+                 ('verde musgo', ['#497A1A', '#35610F', '#284709'])],            # green_wool
+    'charlie':  [('ouro', ['#F8C67F', '#F6B455', '#E2A349']),                    # hay_block_side
+                 ('rosa', ['#F5B6B6', '#EEAAAA', '#EA8080']),                    # pink_wool
+                 ('azul claro', ['#99CCEB', '#90C5E4', '#78ABE9'])],             # praia GM + light_blue_wool
+    'talbot':   [('roxo', ['#8868DA', '#7E55D2', '#653CB9']),                    # purple_wool
+                 ('azul profundo', ['#3E64B5', '#2C4A8E', '#213A71']),
+                 ('creme', ['#E2D8BF', '#D9C6B6', '#BDB6A4'])],
+    'whiskers': [('vermelho', ['#AC2929', '#8D1F1F', '#691616']),                # red_wool
+                 ('azul noite', ['#2C4A8E', '#213A71', '#1D2227']),              # blue_wool + ceu do castelo
+                 ('madeira escura', ['#634831', '#553C2C', '#3E3026'])],
+}
+
 if __name__ == '__main__':
     out = sys.argv[1]
     skins = dict(zip(['louis', 'charlie', 'talbot', 'whiskers'], sys.argv[2:6]))
-    fundos = {'louis': CEU, 'charlie': CREME, 'talbot': NEVOA, 'whiskers': OCRE}
-    for n, p in skins.items():
-        a = retrato(ler_skin(p), 32, 32, 2, (8, 4), fundos[n], moldura=0.0)
-        Image.fromarray(a.astype(np.uint8)).save(f'{out}/retrato_1x1_{n}.png')
-    a = retrato(ler_skin(skins['louis']), 32, 32, 2, (8, 4), CEU, moldura=0.03)
-    Image.fromarray(a.astype(np.uint8)).save(f'{out}/retrato_1x1_louis_sombra_leve.png')
+    from PIL import ImageDraw
+    S = 6; Wc = 32 * S
+    prancha = Image.new('RGB', (20 + 4 * (Wc + 18), 4 * (Wc + 60) + 20), (90, 110, 80)); d = ImageDraw.Draw(prancha)
+    for r, (n, p) in enumerate(skins.items()):
+        sk = ler_skin(p)
+        y = 20 + r * (Wc + 60)
+        atual = Image.open(f'{out}/retrato_1x1_{n}.png')
+        cel = [('atual', atual)]
+        for i, (nome, f) in enumerate(FUNDOS3[n]):
+            a = Image.fromarray(retrato(sk, 32, 32, 2, (8, 4), f, moldura=0.0).astype(np.uint8))
+            a.save(f'{out}/retrato_1x1_{n}_{i + 1}.png'); cel.append((f'{i + 1} {nome}', a))
+        for c, (lab, a) in enumerate(cel):
+            x = 20 + c * (Wc + 18)
+            prancha.paste(a.resize((Wc, Wc), Image.NEAREST), (x, y + 30)); d.text((x, y), f'{n} {lab}' if c == 0 else lab, fill='white', font_size=22)
+            prancha.paste(a, (x + Wc - 32, y + 30 + Wc + 4))
+    prancha.save(f'{out}/rodada3.png')
