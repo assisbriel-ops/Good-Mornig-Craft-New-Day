@@ -156,6 +156,8 @@
 - 03/12: ícones sociais (silenciar, reativar, denunciar + fundo da lista) em botões redondos escuros, ícones centralizados. Aprovado; falta ver no jogo.
 - 04/12: areia e cascalho suspeitos com covinha que afunda (sem as rachaduras do vanilla); topo próprio do tijolo de arenito (`cut_sandstone_top`, 4 quadrados); seta do alto-forno (e defumador) = três ">" brancos com sombra 30%; seta da fornalha = reta arredondada nos laranjas da chama GM. Antigos em `alternativos/`. Aprovado; falta ver no jogo. Chamas da fornalha, defumador e alto-forno ficam para depois.
 
+- 04/12: flor de coro e murcha com borda de 1 px −5%; phantom com olho de 1 px; sapos com olho de 1 px e cor a meio caminho do bioma (pântano, mangue, neve); branco dos cães com tom próprio (castanho quente, beagle quente leve, dálmata creme leve, listrado frio leve; normal, manso e bravo). Caverna exuberante sem mudança. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
+
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
 - 03/12: **quadros feitos de prints do jogo** (teste): montanha ao sol em 4x2 (`lowmist`), 4x3 (`skeleton`, o moinho foi para `alternativos/`) e 2x2 (`baroque`); cópias em `prototipos/pinturas/`.
