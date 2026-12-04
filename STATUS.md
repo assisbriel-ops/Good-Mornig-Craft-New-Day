@@ -158,6 +158,8 @@
 
 - 04/12: flor de coro e murcha com borda de 1 px −5%; phantom com olho de 1 px; sapos com olho de 1 px e cor a meio caminho do bioma (pântano, mangue, neve); branco dos cães com tom próprio (castanho quente, beagle quente leve, dálmata creme leve, listrado frio leve; normal, manso e bravo). Caverna exuberante sem mudança. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 
+- 04/12: flores novas no pacote: centáurea (cata-vento azul), orquídea azul (bolhas azul-claras, hastes do pântano), peônia, lilás (arbusto florido), roseira e girassol. Antigas em `alternativos/`. 28 protótipos de flores e arbustos em `prototipos/plantas/` para usar depois. Aprovado; falta ver no jogo.
+
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
 - 03/12: **quadros feitos de prints do jogo** (teste): montanha ao sol em 4x2 (`lowmist`), 4x3 (`skeleton`, o moinho foi para `alternativos/`) e 2x2 (`baroque`); cópias em `prototipos/pinturas/`.
@@ -194,9 +196,7 @@
 - 03-12: plantas revisadas e aprovadas: caule da abóbora (tom da samambaia), penúltimo trigo mais verde, planta-jarro estágio 2 com ponta de brotinho, broto de bambu simétrico, propágulo pendurado sem marrom, líquen novo "gota esparramada" + 2 variações (a invertida saiu em 04-12; espiral = easter egg, pesos 62/10/10/8). Antigos em `alternativos/`.
 
 ## 🌱 Plantas a refazer (decidido 03-12)
-- `blue_orchid` (orquídea azul), `cornflower` (centáurea), `sunflower_*` (girassol: caule, frente e costas), `rose_bush_*` (roseira), `peony_*` (peônia).
-- Estilo: caricato sutil e pitoresco, não realista; 2 blocos tocando o chão, pensado no modelo cruzado (conferir em vista 3D).
-- Roseira em rodada (3 opções na pasta do projeto, `plantas/roseira-rodada1.png`).
+- Feito em 04-12 (ver linha abaixo em ✅). Nenhuma pendente da lista.
 - Depois: laboratório de plantas novas de 2 blocos (formatos em `plantas/laboratorio-formatos-rodada1.png`).
 - 03/12: cobre encerado padronizado: tijolo, cinzelado, grade, alçapão, porta (blocos e ícone) com o véu suave do bloco encerado (40% no normal, 70% nos outros); grão desbotado do tijolo corrigido nos 4 estágios. Aprovado.
 - 03/12: voltas aprovadas: melancia (`melon_side`, `melon_top`) de volta à canônica da GM; caule do fungo distorcido (`warped_stem`) de volta ao antigo; quadros feitos de prints (`lowmist`, `baroque`) removidos e `skeleton` de volta ao moinho 4x3.
