@@ -154,6 +154,7 @@
 - 03/12: avisos do tutorial (7 ícones), seletor de modo de jogo (`slot`, `selected_slot`) e ícones do espectador desenhados do zero no estilo GM. Aprovado; falta ver no jogo.
 - 03/12: topos do tufo cinzelado (= lateral) e do tijolo de tufo cinzelado (anéis da própria lateral em quadrado). Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 03/12: ícones sociais (silenciar, reativar, denunciar + fundo da lista) em botões redondos escuros, ícones centralizados. Aprovado; falta ver no jogo.
+- 04/12: areia e cascalho suspeitos com covinha que afunda (sem as rachaduras do vanilla); topo próprio do tijolo de arenito (`cut_sandstone_top`, 4 quadrados); seta das fornalhas = três ">" brancos com sombra 30%. Antigos em `alternativos/`. Aprovado; falta ver no jogo. Chamas da fornalha, defumador e alto-forno em andamento.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).

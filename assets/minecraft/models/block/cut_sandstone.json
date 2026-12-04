@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:block/cube_bottom_top",
   "textures": {
-    "top": "minecraft:block/cut_sandstone",
+    "top": "minecraft:block/cut_sandstone_top",
     "bottom": "minecraft:block/sandstone_bottom",
     "side": "minecraft:block/cut_sandstone"
   }
