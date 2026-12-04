@@ -92,22 +92,25 @@ FUNDOS3 = {
                  ('madeira escura', ['#634831', '#553C2C', '#3E3026'])],
 }
 
+def tom(hexes, L_alvo, C_fator):
+    """mesma matiz da la GM; claridade media levada a L_alvo e croma multiplicado (envelhecer = menos croma)."""
+    lab = oklab(de_hex(hexes)); lab[:, 0] += L_alvo - lab[:, 0].mean(); lab[:, 1:] *= C_fator
+    return ['#%02X%02X%02X' % tuple(int(round(v)) for v in c) for c in rgb(lab)]
+
+
+# rodada 4 (aprovada): fundos escolhidos pelo Gabriel, ajustados por valor contra a figura
+# (cabeca/corpo medidos: louis 0,91/0,64 · charlie 0,56/0,30 · talbot 0,56/0,37 · whiskers 0,88/0,51)
+FINAIS = {
+    'louis':    tom(['#78ABE9', '#669CDF', '#528DD7'], .66, .80),   # light_blue_wool, abaixo da camisa e do rosto
+    'charlie':  tom(['#AC2929', '#8D1F1F', '#691616'], .45, .55),   # red_wool envelhecido: entre o terno e o rosto
+    'talbot':   tom(['#E59052', '#D88242', '#C96D29'], .72, .55),   # orange_wool envelhecido: acima da pele verde e da roupa
+    'whiskers': tom(['#3E64B5', '#2C4A8E', '#213A71'], .38, .90),   # blue_wool, abaixo do casaco
+}
+
 if __name__ == '__main__':
     out = sys.argv[1]
     skins = dict(zip(['louis', 'charlie', 'talbot', 'whiskers'], sys.argv[2:6]))
-    from PIL import ImageDraw
-    S = 6; Wc = 32 * S
-    prancha = Image.new('RGB', (20 + 4 * (Wc + 18), 4 * (Wc + 60) + 20), (90, 110, 80)); d = ImageDraw.Draw(prancha)
-    for r, (n, p) in enumerate(skins.items()):
-        sk = ler_skin(p)
-        y = 20 + r * (Wc + 60)
-        atual = Image.open(f'{out}/retrato_1x1_{n}.png')
-        cel = [('atual', atual)]
-        for i, (nome, f) in enumerate(FUNDOS3[n]):
-            a = Image.fromarray(retrato(sk, 32, 32, 2, (8, 4), f, moldura=0.0).astype(np.uint8))
-            a.save(f'{out}/retrato_1x1_{n}_{i + 1}.png'); cel.append((f'{i + 1} {nome}', a))
-        for c, (lab, a) in enumerate(cel):
-            x = 20 + c * (Wc + 18)
-            prancha.paste(a.resize((Wc, Wc), Image.NEAREST), (x, y + 30)); d.text((x, y), f'{n} {lab}' if c == 0 else lab, fill='white', font_size=22)
-            prancha.paste(a, (x + Wc - 32, y + 30 + Wc + 4))
-    prancha.save(f'{out}/rodada3.png')
+    for n, p in skins.items():
+        a = retrato(ler_skin(p), 32, 32, 2, (8, 4), FINAIS[n], moldura=0.0)
+        Image.fromarray(a.astype(np.uint8)).save(f'{out}/1x1_retrato_{n}.png')
+        print(n, FINAIS[n])
