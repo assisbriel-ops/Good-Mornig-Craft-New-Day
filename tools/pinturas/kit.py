@@ -99,3 +99,17 @@ def grade15(mapa, pal, fundo='', seed=3, grao_fundo=.012, grao_motivo=.004):
             if ch in fundo: bg[1+2*y:3+2*y, 1+2*x:3+2*x] = True
     t.grao(grao_fundo, bg.astype(float)); t.grao(grao_motivo, (~bg).astype(float))
     t.moldura(); return t.img()
+
+
+def grade(mapa, pal, fundo='', seed=3, grao_fundo=.012, grao_motivo=.004):
+    """Qualquer tamanho (1x1, 2x1, 1x2...): mapa de L linhas x C letras, celula de 2x2 px, moldura de 1 px.
+    1x1 = 15x15 celulas, 2x1 = 31x15, 1x2 = 15x31."""
+    g = [r.replace(' ', '') for r in mapa]; h = len(g); w = len(g[0])
+    assert all(len(r) == w for r in g), [len(r) for r in g]
+    t = Tela(2*w+2, 2*h+2, seed); bg = np.zeros((2*h+2, 2*w+2), bool)
+    for y, row in enumerate(g):
+        for x, ch in enumerate(row):
+            t.lab[1+2*y:3+2*y, 1+2*x:3+2*x] = H(pal[ch])
+            if ch in fundo: bg[1+2*y:3+2*y, 1+2*x:3+2*x] = True
+    t.grao(grao_fundo, bg.astype(float)); t.grao(grao_motivo, (~bg).astype(float))
+    t.moldura(); return t.img()
