@@ -160,6 +160,9 @@
 
 - 04/12: flores novas no pacote: centáurea (cata-vento azul), orquídea azul (bolhas azul-claras, hastes do pântano), peônia, lilás (arbusto florido), roseira e girassol. Antigas em `alternativos/`. 28 protótipos de flores e arbustos em `prototipos/plantas/` para usar depois. Aprovado; falta ver no jogo.
 - 05/12: chaves do cofre: comum virou clipe de papel entortado (ferro GM, grão leve); sinistra em cobre escuro com fita azul. Antigas em `alternativos/`. Aprovado; falta ver no jogo.
+- 05/12: alçapão de pinheiro sem a listra escura e com a argola da porta. Aprovado; falta ver no jogo.
+- 05/12: bloco que brota citrino refeito sobre o bloco novo (fenda em X). Aprovado; falta ver no jogo.
+- 05/12: tela da luneta sem corte, com sombra suave no aro e fundo igual ao preto das laterais. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
@@ -176,7 +179,7 @@
 
 ## 📋 Próximo
 - Família do enxofre: cinábrio (rampa e textura); depois polido, tijolos e demais peças do conjunto.
-- Citrino: bloco que brota cristais (`budding_amethyst`) ainda no laranja antigo; variações sorteadas do bloco (macro entre blocos); derivada de matiz fixa para comparar.
+- Citrino: variações sorteadas do bloco (macro entre blocos); derivada de matiz fixa para comparar.
 - **Interface ainda vanilla (02/12):** widget `slot_frame` (uso não encontrado), títulos/logo e telas do Realms (só os ícones de estado estão prontos).
 - Ardósia abissal: travar o topo para não girar.
 - Tijolo de ardósia cinzelado: conferir se não está escuro demais.
