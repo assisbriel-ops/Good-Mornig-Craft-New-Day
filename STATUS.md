@@ -160,7 +160,7 @@
 
 - 04/12: flores novas no pacote: centáurea (cata-vento azul), orquídea azul (bolhas azul-claras, hastes do pântano), peônia, lilás (arbusto florido), roseira e girassol. Antigas em `alternativos/`. 28 protótipos de flores e arbustos em `prototipos/plantas/` para usar depois. Aprovado; falta ver no jogo.
 - 05/12: chaves do cofre: comum virou clipe de papel entortado (ferro GM, grão leve); sinistra em cobre escuro com fita azul. Antigas em `alternativos/`. Aprovado; falta ver no jogo.
-- 05/12: pétalas da cerejeira (item) = flores do chão com uma pequena a menos. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
+- 05/12: pétalas da cerejeira (item) = flores do chão com duas pequenas a menos. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 05/12: alçapão de pinheiro sem a listra escura e com a argola da porta. Aprovado; falta ver no jogo.
 - 05/12: bloco que brota citrino refeito sobre o bloco novo (fenda em X). Aprovado; falta ver no jogo.
 - 05/12: tela da luneta sem corte, com sombra suave no aro e fundo igual ao preto das laterais. Aprovado; falta ver no jogo.
