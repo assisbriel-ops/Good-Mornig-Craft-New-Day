@@ -4,7 +4,30 @@ from PIL import Image
 # Fontes: ceu = agua GM; neve e paredes = block/snow; abeto = block/spruce_leaves; tronco, porta e chamine = block/mud_bricks;
 # chapeu = block/bricks (+ rejunte); luz = block/lantern; grama = block/moss_block; caminho = block/oak_planks; flor = block/cherry_leaves.
 PAL = {
-    'h': '#8BC6E8',\n    'i': '#7FB8E0',\n    'j': '#6CA0E0',\n    'W': '#F5F5F5',\n    'w': '#E2E2E2',\n    'v': '#E9E9E9',\n    'a': '#6E894F',\n    'b': '#657E48',\n    'c': '#576D3F',\n    'd': '#475A36',\n    'P': '#F2B0B0',\n    'l': '#714F3F',\n    'm': '#553729',\n    'n': '#95A23C',\n    'o': '#8A9638',\n    'p': '#7D8834',\n    'x': '#7F6035',\n    'r': '#B66950',\n    's': '#9F5E49',\n    'F': '#C1C1C1',\n    'L': '#FFDE9F',\n    'O': '#FFA837',\n}\nPINHEIRO = [
+    'h': '#8BC6E8',
+    'i': '#7FB8E0',
+    'j': '#6CA0E0',
+    'W': '#F5F5F5',
+    'w': '#E2E2E2',
+    'v': '#E9E9E9',
+    'a': '#6E894F',
+    'b': '#657E48',
+    'c': '#576D3F',
+    'd': '#475A36',
+    'P': '#F2B0B0',
+    'l': '#714F3F',
+    'm': '#553729',
+    'n': '#95A23C',
+    'o': '#8A9638',
+    'p': '#7D8834',
+    'x': '#7F6035',
+    'r': '#B66950',
+    's': '#9F5E49',
+    'F': '#C1C1C1',
+    'L': '#FFDE9F',
+    'O': '#FFA837',
+}
+PINHEIRO = [
     "hhhhhhhhhhhhhhh",
     "hhhhhhhWhhhhhhh",
     "hhhhhhWwdhhWhhh",
