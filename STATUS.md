@@ -169,6 +169,7 @@
 - 05/12: lote de retoques 1: barreira sem fundo, escudo centralizado e reto, base do bolo, girassol sem as folhas do topo, pupila do sapo no meio, composteira com osso, topo do bloco de osso, estantes +10% nos livros e talhada com topo de tábua, micélio e ardósia abissal travados. Conferidos sem mudança: pescoço do esqueleto, tijolos rachados. Aprovado; falta ver no jogo.
 - 05/12: dragão do End: asas sem a piscadinha (verso transparente, como no tatu). Aprovado; falta ver no jogo.
 - 05/12: lote de retoques 2: slots do cavalo no marrom do pacote, barra de pulo com fundo da experiência, slots do livro de receitas com a sombra já misturada no papel (o jogo não mostra transparência ali). Fornalhas ficam para outro chat. Aprovado; falta ver no jogo.
+- 05/12: baús: do fim remontado no molde certo (abre para trás, ferrolho na frente); emenda tampa/corpo sem serrilhado nos 10 baús; sombra do ferrolho do baú normal na frente. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
