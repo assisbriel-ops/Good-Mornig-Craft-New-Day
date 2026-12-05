@@ -170,6 +170,7 @@
 - 05/12: dragão do End: asas sem a piscadinha (verso transparente, como no tatu). Aprovado; falta ver no jogo.
 - 05/12: lote de retoques 2: slots do cavalo no marrom do pacote, barra de pulo com fundo da experiência, slots do livro de receitas com a sombra já misturada no papel (o jogo não mostra transparência ali). Fornalhas ficam para outro chat. Aprovado; falta ver no jogo.
 - 05/12: baús: do fim remontado no molde certo (abre para trás, ferrolho na frente); emenda tampa/corpo sem serrilhado nos 10 baús; sombra do ferrolho do baú normal na frente. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
+- 05/12: lote de retoques 3: gotas e respingos acima do chão, chuva −20% riscos, faísca dos fogos que estoura, puf termina em estrelinhas, estouro da carga de vento com anel de choque. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
@@ -202,7 +203,6 @@
 - `advancement_toast_alt1`: alternativa do aviso de conquista (sombra do item mais leve: claridade −30%, saturação −22%) para testar no jogo (trocar por `gui/sprites/toast/advancement`).
 - `experience_orb_alt1`: alternativa da moeda de experiência (cinza pintado, anel em relevo; o jogo pinta por cima) para testar no jogo (trocar por `entity/experience_orb`).
 - `lista_de_mundos_seta_entrar_papel`, `realms_status_aberto/expira/fechado`: aprovados, falta o nome certo do arquivo no 1.21.1 para colocar no pacote.
-- `gust_alt1_estoura_primeiro/`, `gust_alt2_ja_nasce_grande/`: alternativas do estouro da carga de vento (12 quadros cada) para testar no jogo (copiar os `gust_*.png` por cima dos de `particle/`).
 - 03-12: plantas revisadas e aprovadas: caule da abóbora (tom da samambaia), penúltimo trigo mais verde, planta-jarro estágio 2 com ponta de brotinho, broto de bambu simétrico, propágulo pendurado sem marrom, líquen novo "gota esparramada" + 2 variações (a invertida saiu em 04-12; espiral = easter egg, pesos 62/10/10/8). Antigos em `alternativos/`.
 
 ## 🌱 Plantas a refazer (decidido 03-12)
