@@ -166,6 +166,7 @@
 - 05/12: tela da luneta sem corte, com sombra suave no aro e fundo igual ao preto das laterais. Aprovado; falta ver no jogo.
 - 05/12: concreto (16) mais liso: nuvens macias sem grão, na cor da lã GM; pó sem mudança. Fundo da tela inicial (`panorama_0-5`) sem emendas: costura de luz + desfoque médio (forte em `alternativos/`). Aprovado; falta ver no jogo.
 - 05/12: **quadros organizados do zero**: as 50 vagas do 1.21.1 preenchidas (11 canônicos GM nas vagas originais + 39 protótipos); desenho menor que a vaga fica sobre tábuas de carvalho GM; verso = tábuas de carvalho. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
+- 05/12: lote de retoques 1: barreira sem fundo, escudo centralizado e reto, base do bolo, girassol sem as folhas do topo, pupila do sapo no meio, composteira com osso, topo do bloco de osso, estantes +10% nos livros e talhada com topo de tábua, micélio e ardósia abissal travados. Conferidos sem mudança: pescoço do esqueleto, tijolos rachados. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
@@ -184,7 +185,6 @@
 - Família do enxofre: cinábrio (rampa e textura); depois polido, tijolos e demais peças do conjunto.
 - Citrino: variações sorteadas do bloco (macro entre blocos); derivada de matiz fixa para comparar.
 - **Interface ainda vanilla (02/12):** widget `slot_frame` (uso não encontrado), títulos/logo e telas do Realms (só os ícones de estado estão prontos).
-- Ardósia abissal: travar o topo para não girar.
 - Tijolo de ardósia cinzelado: conferir se não está escuro demais.
 - Rodada 29/11 em espera (opções já mostradas): para-raios simplificado, cobre cortado com menos grão.
 - Ícones de slot vazio da armadura (`empty_armor_slot_*`, também no inventário) em contorno marrom, diferente dos outros cinza pintados: Gabriel decide depois.

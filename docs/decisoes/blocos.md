@@ -113,3 +113,9 @@ Regra das variações (25-11): toda variação = bloco principal intacto por bai
 - `block/spruce_trapdoor` · 05-12 · listra escura de baixo trocada pela sombra da própria travessa (linha 5) + argola da `spruce_door_bottom` na lateral direita. Antigo em `alternativos/`.
 - `block/budding_amethyst` (citrino) · 05-12 · `amethyst_block` intacto + fenda em X marcada no centro, rampa do citrino (#E59F2A a #7A5629, brilhos #F4D489). Antigo em `alternativos/`.
 - `block/*_concrete` (16) · 05-12 · concreto liso: nuvens macias sem grão (do teste do Gabriel, prancha dos frios), cor = mediana da lã GM de cada cor (`block/*_wool`), matiz e saturação fixas. Pó de concreto ficou como estava (02-12). Anterior em `alternativos/`.
+- `block/cake_bottom` · 05-12 · base do bolo no pão de ló do recheio (`cake_inner`: #B6915F, #BD9A6B, #B19063, #AA8858) com grão, sem borda. Antigo em `alternativos/`.
+- `block/sunflower_top` · 05-12 · sem as duas folhas do topo, só o caule (não bate mais na flor). Roseta sem mudança. Antigo em `alternativos/`.
+- `block/composter_ready` · 05-12 · torrões claros em branco de osso (`item/bone` GM: #DCD7D6, sombra #B6AEAC) + topo dos torrões amarelos em #E8E4E3. Antigo em `alternativos/`.
+- `block/bone_block_top` · 05-12 · borda emendando com a lateral (fileira de cima de `bone_block_side`); centro bege de tutano envelhecido, até −6% de claridade no meio. Antigo em `alternativos/`.
+- `block/bookshelf*` (15) + `chiseled_bookshelf_occupied` · 05-12 · livros +10% de saturação (madeira igual). `chiseled_bookshelf_top` = `block/oak_planks` GM (topo e base). Antigos em `alternativos/`.
+- `blockstates/mycelium` · 05-12 · topo do micélio travado (sem giro). `models/block/deepslate_mirrored` · 05-12 · ardósia abissal com topo e base fixos (só as laterais espelham).
