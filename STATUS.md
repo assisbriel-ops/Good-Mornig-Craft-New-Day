@@ -159,6 +159,7 @@
 - 04/12: flor de coro e murcha com borda de 1 px −5%; phantom com olho de 1 px; sapos com olho de 1 px e cor a meio caminho do bioma (pântano, mangue, neve); branco dos cães com tom próprio (castanho quente, beagle quente leve, dálmata creme leve, listrado frio leve; normal, manso e bravo). Caverna exuberante sem mudança. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 
 - 04/12: flores novas no pacote: centáurea (cata-vento azul), orquídea azul (bolhas azul-claras, hastes do pântano), peônia, lilás (arbusto florido), roseira e girassol. Antigas em `alternativos/`. 28 protótipos de flores e arbustos em `prototipos/plantas/` para usar depois. Aprovado; falta ver no jogo.
+- 05/12: chaves do cofre: comum virou clipe de papel entortado (ferro GM, grão leve); sinistra em cobre escuro com fita azul. Antigas em `alternativos/`. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
