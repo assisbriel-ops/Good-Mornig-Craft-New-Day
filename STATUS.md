@@ -163,6 +163,7 @@
 - 05/12: alçapão de pinheiro sem a listra escura e com a argola da porta. Aprovado; falta ver no jogo.
 - 05/12: bloco que brota citrino refeito sobre o bloco novo (fenda em X). Aprovado; falta ver no jogo.
 - 05/12: tela da luneta sem corte, com sombra suave no aro e fundo igual ao preto das laterais. Aprovado; falta ver no jogo.
+- 05/12: concreto (16) mais liso: nuvens macias sem grão, na cor da lã GM; pó sem mudança. Fundo da tela inicial (`panorama_0-5`) sem emendas: costura de luz + desfoque médio (forte em `alternativos/`). Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
