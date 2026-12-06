@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 06/12: 1.21.2 em `proximas/`: caixinha de descrição dos itens (fundo dos efeitos GM, sem baixo relevo) + contêiner do saco (barra de chefe GM de 5 px, slots GM). Aprovado; falta ver no jogo.
 - 06/12: 1.21.5 em `proximas/`: ovos, arbusto de vaga-lumes (taboa) e porcos. Vacas e encaixe dos porcos no molde novo ficam para depois (nota no LEIA-ME de `proximas/`).
 - 06/12: galinhas do 1.21.5 (temperada branca, quente pato-real, fria pato-de-cauda-longa) em `proximas/1.21.5/`. Aprovado; falta ver no jogo.
 - 06/12: texturas vanilla no repo para consulta (`vanilla/`: 1.21.1 inteira + só o que mudou até a 26.3). Fora do download.
