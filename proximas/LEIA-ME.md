@@ -9,4 +9,5 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 
 ## 1.21.5
 - Galinhas (`entity/chicken/*`): temperada = pata branca (creme da lã da ovelha GM, olhos nos lados, sem a barbela vermelha, bico e pés do pato-real); quente = pato-real (o `entity/chicken` atual); fria = pato-de-cauda-longa (branco, faixa escura no peito, risca no dorso, escapulares brancas em diagonal nas asas, bochecha castanha, bico cinza com faixa rosa, rabo fino). Topete da fria transparente. Falta ver no jogo.
-- Pendente: ovos azul e marrom (`item/blue_egg`, `item/brown_egg`), em rodada.
+- Ovos (`item/blue_egg`, `item/brown_egg`): ovo GM com a cor mudada. Azul = matiz da lã azul-clara GM, saturação −55%, claridade −1%. Marrom = ovo tingido com a lã marrom GM (dose 0,25): claridade −14%, saturação +42%.
+- Pendente: arbusto de vaga-lumes (juncos), em rodada.
