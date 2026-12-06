@@ -174,6 +174,7 @@
 - 05/12: shrieker do sculk: alto-falante simétrico no recorte da caixa de som GM (`note_block`), grade dela no cinza do shrieker; aro escuro de 1 px no topo (cor da faixa da lateral); pretos (alto-falante, faixa, aro) +12%. Vale para o "pode invocar" (brilho vermelho e lâmpadas iguais). Antigos em `alternativos/`. Aprovado; falta ver no jogo. 
 - 05/12: sensor do sculk: topo virou tampa creme de rádio (creme da lateral) com 4 fendas de ventilação centralizadas; lâmpada vermelha sem a "sobrancelha"; faixa escura da base +12%. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 05/12: catalisador do sculk: topo virou tampa creme com medidor de agulha (moldura de latão dos botões do sensor, tela verde do sculk); florescendo = tela mais clara e agulha do outro lado. Pretos da lateral (normal e florescendo) +12%. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
+- 05/12: sensor calibrado (era vanilla): cristal lapidado em citrino (rampa do broto grande GM), base mais larga; topo = tampa do sensor sem fendas com encaixe de latão; lateral de entrada = lateral do sensor com 4 botões de citrino; sem microfones (modelo próprio `models/block/calibrated_sculk_sensor.json`). Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
