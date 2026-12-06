@@ -171,7 +171,8 @@
 - 05/12: lote de retoques 2: slots do cavalo no marrom do pacote, barra de pulo com fundo da experiência, slots do livro de receitas com a sombra já misturada no papel (o jogo não mostra transparência ali). Fornalhas ficam para outro chat. Aprovado; falta ver no jogo.
 - 05/12: baús: do fim remontado no molde certo (abre para trás, ferrolho na frente); emenda tampa/corpo sem serrilhado nos 10 baús; sombra do ferrolho do baú normal na frente. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 05/12: lote de retoques 3: gotas e respingos acima do chão, chuva −20% riscos, faísca dos fogos que estoura, puf termina em estrelinhas, estouro da carga de vento com anel de choque. Aprovado; falta ver no jogo.
-- 05/12: shrieker do sculk: alto-falante simétrico no recorte da caixa de som GM (`note_block`), grade dela no cinza do shrieker; aro escuro de 1 px no topo (cor da faixa da lateral); pretos (alto-falante, faixa, aro) +12%. Vale para o "pode invocar" (brilho vermelho e lâmpadas iguais). Antigos em `alternativos/`. Aprovado; falta ver no jogo. Sensor e catalisador em revisão (parecem plástico: virar móvel antigo).
+- 05/12: shrieker do sculk: alto-falante simétrico no recorte da caixa de som GM (`note_block`), grade dela no cinza do shrieker; aro escuro de 1 px no topo (cor da faixa da lateral); pretos (alto-falante, faixa, aro) +12%. Vale para o "pode invocar" (brilho vermelho e lâmpadas iguais). Antigos em `alternativos/`. Aprovado; falta ver no jogo. Catalisador em revisão (parece plástico: virar móvel antigo).
+- 05/12: sensor do sculk: topo virou tampa creme de rádio (creme da lateral) com 4 fendas de ventilação centralizadas; lâmpada vermelha sem a "sobrancelha"; faixa escura da base +12%. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
