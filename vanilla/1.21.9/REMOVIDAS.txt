@@ -1,0 +1,3 @@
+block/chain.png
+item/chain.png
+misc/white.png

@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 06/12: texturas vanilla no repo para consulta (`vanilla/`: 1.21.1 inteira + só o que mudou até a 26.3). Fora do download.
 - Estrutura do pacote criada
 - 26/11: pacote unificado GM_25-11 subido (3305 arquivos): base 25-11 + efeitos, receitas e interface, estandartes e escudos, shulker (cores e concha), colete do cão de resgate, pendências (empty_slot, light, water_overlay), variações de blocos (coarse_dirt, mud, nether_wart_block, minérios, dirt/stone/granite) e pé de mirtilo.
 - `entity/banner/base.png` ficou na versão antiga, de propósito.

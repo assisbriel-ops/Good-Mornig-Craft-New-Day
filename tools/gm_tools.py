@@ -188,3 +188,15 @@ def ver_rampa(rampas, nomes=None, lado=24):
         for i, c in enumerate(r): d.rectangle([170+i*lado, 6+j*(lado+6), 170+(i+1)*lado-2, 6+j*(lado+6)+lado], fill=tuple(int(v) for v in c[:3]))
         if nomes: d.text((6, 10 + j * (lado + 6)), nomes[j], fill='white', font=_f(14))
     return im
+
+# ---------- vanilla (pasta vanilla/: base 1.21.1 + so o que mudou em cada versao) ----------
+VERSOES = ['1.21.1', '1.21.2', '1.21.4', '1.21.5', '1.21.6', '1.21.7', '1.21.9', '1.21.11', '26.1', '26.2', '26.3']
+def _v(s): return tuple(int(x) for x in s.split('.'))
+def vanilla(nome, versao='1.21.1', quadro=True):
+    """Textura vanilla da versao pedida ('block/dirt', '1.21.5'). Procura da versao para tras."""
+    for v in sorted((v for v in VERSOES if _v(v) <= _v(versao)), key=_v, reverse=True):
+        rem = os.path.join(REPO, 'vanilla', v, 'REMOVIDAS.txt')
+        if os.path.exists(rem) and f'{nome}.png' in open(rem).read().split(): return None
+        p = os.path.join(REPO, 'vanilla', v, 'textures', f'{nome}.png')
+        if os.path.exists(p): return abrir(p, quadro)
+    return None

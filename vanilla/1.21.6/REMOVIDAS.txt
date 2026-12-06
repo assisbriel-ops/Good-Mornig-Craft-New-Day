@@ -1,0 +1,4 @@
+gui/title/edition.png.mcmeta
+gui/title/minceraft.png.mcmeta
+gui/title/minecraft.png.mcmeta
+gui/title/realms.png.mcmeta

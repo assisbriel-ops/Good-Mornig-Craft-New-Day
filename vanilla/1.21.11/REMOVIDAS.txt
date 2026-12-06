@@ -1,0 +1,5 @@
+environment/end_flash.png
+environment/moon_phases.png
+environment/sun.png
+gui/sprites/container/inventory/effect_background_large.png
+gui/sprites/container/inventory/effect_background_small.png

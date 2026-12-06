@@ -1,0 +1,12 @@
+block/creaking_heart_active.png
+block/creaking_heart_top_active.png
+entity/chicken.png
+entity/cow/cow.png
+entity/pig/pig.png
+entity/pig/pig_saddle.png
+entity/sheep/sheep_fur.png
+entity/strider/strider_saddle.png
+item/spawn_egg.png
+item/spawn_egg_overlay.png
+misc/enchanted_glint_entity.png
+misc/enchanted_glint_entity.png.mcmeta
