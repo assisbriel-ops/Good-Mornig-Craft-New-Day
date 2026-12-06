@@ -34,3 +34,4 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `item/pink_petals` · 05-12 · ícone = bloco `block/pink_petals` (flores do chão, mesmas cores) com 6 flores: saem a pequena de baixo à direita e a do meio que juntava as três de cima, para ficar mais organizado. Antigo em `alternativos/`.
 - `item/barrier` · 05-12 · 🚫 sem o fundo creme, só o anel e a faixa vermelhos. Antigo em `alternativos/`.
 - `models/item/shield` (gui) · 05-12 · escudo centralizado no slot e reto (rotação 15/−25/0, translação 2,93/2,66). Antigo em `alternativos/`.
+- `proximas/1.21.2 item/<cor>_bundle`, `bundle_open_back/front` (+16 cores) · 06-12 · sacos coloridos = saco GM tingido inteiro com a lã média (dose 0,5); aberto = saco GM esticado a 16 px, boca reta na linha 8, dentro −16%.
