@@ -191,6 +191,8 @@
 - 03/12: raízes do mangue com corte entre as duas da esquerda; raiz com lama refeita (lateral e topo) a partir delas; propágulo pendurado sem folhinhas. Aprovado.
 
 ## 📋 Próximo
+- **Retoques de 05/12 que faltam:** baús (normal, duplo e do Ender: base, topo e dentro; mancha virada para a fechadura); fornalhas (contêiner e chama, em outro chat); grama da planície parecida demais com a vegetação; item farinha de osso refeito; catavento mais cheio no meio; variação do Enderman (Gabriel manda a referência).
+- Cerejeiral: vegetação com cor própria travada no bioma (#B6DB61); só muda por datapack (junto com o bloco de grama de lá) ou repintando a vegetação para todos os biomas. Gabriel deixou para lá em 06/12.
 - Família do enxofre: cinábrio (rampa e textura); depois polido, tijolos e demais peças do conjunto.
 - Citrino: variações sorteadas do bloco (macro entre blocos); derivada de matiz fixa para comparar.
 - **Interface ainda vanilla (02/12):** widget `slot_frame` (uso não encontrado), títulos/logo e telas do Realms (só os ícones de estado estão prontos).
