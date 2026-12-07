@@ -119,3 +119,6 @@ Regra das variações (25-11): toda variação = bloco principal intacto por bai
 - `block/bone_block_top` · 05-12 · borda emendando com a lateral (fileira de cima de `bone_block_side`); centro bege de tutano envelhecido, até −6% de claridade no meio. Antigo em `alternativos/`.
 - `block/bookshelf*` (15) + `chiseled_bookshelf_occupied` · 05-12 · livros +10% de saturação (madeira igual). `chiseled_bookshelf_top` = `block/oak_planks` GM (topo e base). Antigos em `alternativos/`.
 - `blockstates/mycelium` · 05-12 · topo do micélio travado (sem giro). `models/block/deepslate_mirrored` · 05-12 · ardósia abissal com topo e base fixos (só as laterais espelham).
+- `block/crimson_fungus` · 07-12 · pixel do talo no topo do chapéu (linha 5) repintado no vermelho do chapéu #E07146 (pixel vizinho). Antigo em `alternativos/`.
+- `blockstates/prismarine` · 07-12 · variação `prismarine9` (pazinha de praia) fora do sorteio; as outras 8 seguem. Antigo em `alternativos/`.
+- `block/water_still`, `water_flow`, `water_overlay` · 07-12 · desenho da GM original 4.95 (`gm-original/`) em cinza, contraste dela (sem o reforço), média de cinza igual à anterior; transparência da GM (alfa 128). Correnteza = quadro 16 da GM repetido 2x2. Cor continua do jogo. Opção com alfa 180 em `alternativos/.../agua-canonica-op1/`; antigas em `alternativos/`.

@@ -36,10 +36,6 @@
       {
         "model": "minecraft:block/prismarine8",
         "weight": 30
-      },
-      {
-        "model": "minecraft:block/prismarine9",
-        "weight": 20
       }
     ]
   }

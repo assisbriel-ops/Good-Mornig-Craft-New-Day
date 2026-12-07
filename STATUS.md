@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 07/12: água com o desenho da GM original (contraste dela, mais transparente; cor do jogo), fungo carmesim sem o pixel marrom no topo, prismarinho sem a variação da pazinha. Aprovado; falta ver no jogo (água: alternativa com transparência de antes em `alternativos/`).
 - 07/12: sapos com cor própria: temperado oliva, quente amarelo, frio verde-água; alternativas do temperado (laranja e marrom) em `alternativos/`. Aprovado; falta ver no jogo.
 - 07/12: GM original v4.95 no repo para consulta (`gm-original/`), não canônica (tem vanilla da época). Fora do download.
 - 07/12: 1.21.9 (Idade do Cobre) em `proximas/`: grade de cobre (argolas variadas; volutas em `alternativos/`), golem de cobre claro irmão do golem de ferro (sem nariz, antena e vinhas; olhos âmbar 2x2), tocha de cobre = lamparina de gás com gaiola e chama azul. Ideias do baú anotadas no LEIA-ME de `proximas/`. Faltam estágios de oxidação e ver no jogo.
