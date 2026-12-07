@@ -189,6 +189,7 @@
 - 05/12: sensor calibrado (era vanilla): cristal lapidado em citrino (rampa do broto grande GM), base mais larga; topo = tampa do sensor sem fendas com encaixe de latão; lateral de entrada = lateral do sensor com 4 botões de citrino; sem microfones (modelo próprio `models/block/calibrated_sculk_sensor.json`). Aprovado; falta ver no jogo.
 - 05/12: warden: antenas simétricas (a alta espelhada nos dois lados), os dois olhos piscando juntos, vermelho trocado pelo âmbar das lâmpadas do sculk (apagado #4A3D2B/#8A6C40, aceso #D5AB5E/#F6E7A6) nos olhos e nas bolinhas das antenas; grão igual. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 07/12: cadeado da dificuldade abaixado e mais junto (fechado da opção 2, aberto da opção 3), dentro do botão. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
+- 07/12: tela do dispenser/ejetor com o fundo da placa nítido (pixels do bloco suavizados pela metade + grão fino), resto igual. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 06/12: **próximas versões** em `proximas/` (fora do download): 1.21.2 com os 16 sacos coloridos e o saco aberto (natural + 16 cores). Falta o contêiner do saco (3 opções mostradas: folha do inventário, só slots, círculos da barra).
