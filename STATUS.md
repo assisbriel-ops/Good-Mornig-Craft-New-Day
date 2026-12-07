@@ -200,6 +200,18 @@
 - 03/12: raízes do mangue com corte entre as duas da esquerda; raiz com lama refeita (lateral e topo) a partir delas; propágulo pendurado sem folhinhas. Aprovado.
 
 ## 📋 Próximo
+- **Pendências de 07/12 (Gabriel):**
+  - Sculk: ajustar/colocar animação nas peças.
+  - Editor de textura direto do repositório, para o Gabriel fazer polimentos e detalhes pequenos ele mesmo.
+  - Porco do Nether (hoglin) próprio: hoje é o da Jolicraft recolorido.
+  - Zoglin (porco do Nether zumbi): conferir a orelha.
+  - Água do cânone (vanilla) no pacote.
+  - Bloco de concreto novo (o bloco, não o pó): liso, com nuances, cara de cimento de verdade. Cores ok; preto mais escuro.
+  - Terracota vitrificada preta: mais lisa e brilhante, superfície levemente reflexiva.
+  - Besta: diferença sutil de cor em relação ao arco (hoje é o arco com um cabo).
+  - Cadeado da dificuldade (`widget/locked_button*`): abaixar e juntar mais o cadeado no botão.
+  - Alçapões: conferir a abertura de fato no jogo.
+  - Quadros: ver se dá para retratar os blocos em vista 3/4 em vez de frontal.
 - **Retoques de 05/12 que faltam:** baús (normal, duplo e do Ender: base, topo e dentro; mancha virada para a fechadura); fornalhas (contêiner e chama, em outro chat); grama da planície parecida demais com a vegetação; item farinha de osso refeito; catavento mais cheio no meio; variação do Enderman (Gabriel manda a referência).
 - Cerejeiral: vegetação com cor própria travada no bioma (#B6DB61); só muda por datapack (junto com o bloco de grama de lá) ou repintando a vegetação para todos os biomas. Gabriel deixou para lá em 06/12.
 - Família do enxofre: cinábrio (rampa e textura); depois polido, tijolos e demais peças do conjunto.
