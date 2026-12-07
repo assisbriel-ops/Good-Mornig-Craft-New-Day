@@ -35,3 +35,4 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `item/barrier` · 05-12 · 🚫 sem o fundo creme, só o anel e a faixa vermelhos. Antigo em `alternativos/`.
 - `models/item/shield` (gui) · 05-12 · escudo centralizado no slot e reto (rotação 15/−25/0, translação 2,93/2,66). Antigo em `alternativos/`.
 - `proximas/1.21.2 item/<cor>_bundle`, `bundle_open_back/front` (+16 cores) · 06-12 · sacos coloridos = saco GM tingido inteiro com a lã média (dose 0,5); aberto = saco GM esticado a 16 px, boca reta na linha 8, dentro −16%.
+- `item/crossbow_standby`, `crossbow_pulling_0-2`, `crossbow_arrow`, `crossbow_firework` · 07-12 · toda a madeira (arco e coronha) puxada para o abeto GM (`block/spruce_planks`): matiz −5°, saturação +31%, claridade −9%, grão mantido; metal do meio do arco −6%; corda e munição iguais. Vale para a mão. Antigos em `alternativos/`.
