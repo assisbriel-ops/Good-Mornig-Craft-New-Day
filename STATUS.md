@@ -213,7 +213,7 @@
   - Alçapões: conferir a abertura de fato no jogo.
   - Quadros: ver se dá para retratar os blocos em vista 3/4 em vez de frontal.
   - Quadros: fazer mais e revisar os prontos.
-  - Prismarinho: tirar a possibilidade de pá de terra do bloco.
+  - Prismarinho: tirar o desenho de pá de terra que aparece no bloco.
   - Fornalhas: fazer o template/layout.
   - Rebolo: refazer o slot.
   - Setas dos contêineres que usam ferro: ainda vanilla, trocar todas.
