@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 07/12: 1.21.9 (Idade do Cobre) em `proximas/`: grade de cobre (argolas variadas; volutas em `alternativos/`), golem de cobre claro irmão do golem de ferro (sem nariz, antena e vinhas; olhos âmbar 2x2), tocha de cobre = lamparina de gás com gaiola e chama azul. Ideias do baú anotadas no LEIA-ME de `proximas/`. Faltam estágios de oxidação e ver no jogo.
 - 06/12: capa nova do zero (`pack.png`, 960x960): mosaico 5x5 de 25 blocos GM sem repetir, textura dos blocos −45%, título grande + "New Day" no canto inferior direito, letras #141414 com contorno branco puro. Oficial; capas anteriores excluídas.
 - 06/12: 1.21.6 em `proximas/`: **os 16 arreios-chapéu prontos**. Últimos: polícia preto, aviador antigo azul, hippie psicodélico azul-claro, bandana com óculos de coração rosa, tiara de penas branco; ciclista lima com faixa laranja larga (antigo em `alternativos/`). Falta ver no jogo. Faltam as cordas (`happy_ghast_ropes`).
 - 06/12: 1.21.6 em `proximas/`: mais 9 arreios-chapéu aprovados (obra amarelo, natação ciano, resgate laranja, Natal vermelho, detetive cinza, boina cinza-claro, fez roxo, gorro peruano magenta, ciclista lima). Falta ver no jogo.
