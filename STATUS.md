@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 07/12: alçapões de cobre (8) girados 180°: dobradiça agora fica do lado em que o alçapão abre. Aprovado; falta ver no jogo.
 - 07/12: placa distorcida no tom da porta distorcida, sem pregos, estaca +8% (mesmo ajuste da carmesim). Aprovado; falta ver no jogo.
 - 07/12: placa carmesim (mundo, pendurada, tela de escrever e itens) no tom da porta carmesim, sem pregos, estaca mais clara. Aprovado; falta ver no jogo.
 - 07/12: besta (6 texturas, item e mão) com madeira no tom do abeto GM e metal do meio −6%, diferente do arco. Aprovado; falta ver no jogo.
