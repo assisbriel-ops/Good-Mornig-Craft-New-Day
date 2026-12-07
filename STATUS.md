@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 07/12: sapos com cor própria: temperado oliva, quente amarelo, frio verde-água; alternativas do temperado (laranja e marrom) em `alternativos/`. Aprovado; falta ver no jogo.
 - 07/12: GM original v4.95 no repo para consulta (`gm-original/`), não canônica (tem vanilla da época). Fora do download.
 - 07/12: 1.21.9 (Idade do Cobre) em `proximas/`: grade de cobre (argolas variadas; volutas em `alternativos/`), golem de cobre claro irmão do golem de ferro (sem nariz, antena e vinhas; olhos âmbar 2x2), tocha de cobre = lamparina de gás com gaiola e chama azul. Ideias do baú anotadas no LEIA-ME de `proximas/`. Faltam estágios de oxidação e ver no jogo.
 - 06/12: capa nova do zero (`pack.png`, 960x960): mosaico 5x5 de 25 blocos GM sem repetir, textura dos blocos −45%, título grande + "New Day" no canto inferior direito, letras #141414 com contorno branco puro. Oficial; capas anteriores excluídas.
