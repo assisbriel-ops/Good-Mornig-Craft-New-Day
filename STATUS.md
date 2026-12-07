@@ -212,6 +212,12 @@
   - Cadeado da dificuldade (`widget/locked_button*`): abaixar e juntar mais o cadeado no botão.
   - Alçapões: conferir a abertura de fato no jogo.
   - Quadros: ver se dá para retratar os blocos em vista 3/4 em vez de frontal.
+  - Quadros: fazer mais e revisar os prontos.
+  - Prismarinho: tirar a possibilidade de pá de terra do bloco.
+  - Fornalhas: fazer o template/layout.
+  - Rebolo: refazer o slot.
+  - Setas dos contêineres que usam ferro: ainda vanilla, trocar todas.
+  - Estante de livros: livros nas cores dos canônicos (rosa e roxo misturados não funcionam de longe).
 - **Retoques de 05/12 que faltam:** baús (normal, duplo e do Ender: base, topo e dentro; mancha virada para a fechadura); fornalhas (contêiner e chama, em outro chat); grama da planície parecida demais com a vegetação; item farinha de osso refeito; catavento mais cheio no meio; variação do Enderman (Gabriel manda a referência).
 - Cerejeiral: vegetação com cor própria travada no bioma (#B6DB61); só muda por datapack (junto com o bloco de grama de lá) ou repintando a vegetação para todos os biomas. Gabriel deixou para lá em 06/12.
 - Família do enxofre: cinábrio (rampa e textura); depois polido, tijolos e demais peças do conjunto.
