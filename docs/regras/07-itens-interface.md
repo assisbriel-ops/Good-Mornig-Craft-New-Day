@@ -12,3 +12,8 @@
 - Cor própria só quando o jogo não pinta e a cor conta a história (água #93BDDC–#B8D5FF, bravo #892222–#C64343).
 - Pixel da mesma escala das vanilla: 8x8 nas pequenas; grandes no tamanho vanilla (grito 13, rajada 32). Nunca o dobro (16x16 com desenho miúdo).
 - Formas simples, poucos quadros, sem contorno escuro.
+
+## Setas (07/12, Gabriel)
+- **Setas GM de verdade na GM original são só 3:** a 4 (seta curva da bancada, marca d'água de nanquim, ponta aberta), a 5 (">" de nanquim da bigorna) e a 14 (setas de página do livro). Também são GM, mas não são setas: 6 (X de erro da bigorna), 20 (barra de XP), 21 (seletor da hotbar) e 22 (rolagem do criativo). Recortes em `docs/referencias/setas-gm/`.
+- Todo o resto da GM original em matéria de seta é **vanilla recolorido** (só a cor mudou, forma idêntica): fornalha, alto-forno, poções, aldeão, pacotes, estatísticas, sinalizador, sinal. Não usar como base.
+- Toda seta nova **deriva da 4 e da 5** (principalmente): girada, cortada, reduzida, aumentada, ajustada, mas com o desenho delas (ponta idêntica, traço e cor de nanquim delas).
