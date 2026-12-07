@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 07/12: porta de cerejeira (shoji) com moldura vinho da casca da cerejeira GM, veio, e papel washi 8% mais escuro com trama cruzada. Alçapão de cerejeira virou tatami (palha com faixa vinho). Antigos e alçapões alternativos (engawa, sunoko) em `alternativos/`. Aprovado; falta ver no jogo.
 - 07/12: bancada de ferraria (contêiner) refeita: lateral do bloco como painel (ferro em cima, tábuas embaixo) descendo por cima do papel do inventário, martelo da bigorna GM, seta 5 da bigorna em marca d'água, sombra oval no lugar do manequim (sem caixa). Antigo em `alternativos/`. Aprovado; falta ver no jogo (texto "Inventário" fica em cima da madeira; conferir a posição do manequim).
 - 07/12: alto-forno (contêiner) refeito: painel com as faixas da frente do bloco por cima do papel, boca do bloco no lugar do combustível (fundo escuro e quente, o carvão aparece), chama em 3 traços ondulados, setas ">>>" da bigorna GM mais finas e slot de entrada GM. Antigos em `alternativos/`. Aprovado; falta ver no jogo e padronizar com os outros contêineres.
 - 07/12: defumador (contêiner, seta e fumacinha) refeito: lateral do bloco como painel, porta do bloco aberta e vazada, seta derivada da seta curva da GM em branco, grão do papel na pedra. Setas GM originais separadas em `docs/referencias/setas-gm/` com a regra em `docs/regras/07`. Aprovado; falta ver no jogo (texto "Inventário" fica em cima da pedra).
