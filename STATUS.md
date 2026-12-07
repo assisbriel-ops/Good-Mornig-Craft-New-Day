@@ -3,7 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
-- 06/12: capa nova do zero (`pack.png`, 960x960): mosaico 5x5 de 25 blocos GM sem repetir, fundo suavizado (contraste −35%, textura −45%), título grande + "New Day" no canto inferior direito. Oficial; capas anteriores excluídas.
+- 06/12: capa nova do zero (`pack.png`, 960x960): mosaico 5x5 de 25 blocos GM sem repetir, textura dos blocos −45%, título grande + "New Day" no canto inferior direito, letras #141414 com contorno branco puro. Oficial; capas anteriores excluídas.
 - 06/12: 1.21.6 em `proximas/`: mais 9 arreios-chapéu aprovados (obra amarelo, natação ciano, resgate laranja, Natal vermelho, detetive cinza, boina cinza-claro, fez roxo, gorro peruano magenta, ciclista lima); faltam 5 (preto, azul, azul-claro, branco, rosa). Falta ver no jogo.
 - 06/12: 1.21.6 em `proximas/`: ghast feliz (adulto e bebê), ghast seco (4 estágios com rosto acordando) e 2 arreios-chapéu (aviador marrom, soldado verde). Faltam cordas e 14 arreios; revisar emenda do topo depois (nota no LEIA-ME de `proximas/`).
 - 06/12: 1.21.2 em `proximas/`: caixinha de descrição dos itens (fundo dos efeitos GM, sem baixo relevo) + contêiner do saco (barra de chefe GM de 5 px, slots GM). Aprovado; falta ver no jogo.
