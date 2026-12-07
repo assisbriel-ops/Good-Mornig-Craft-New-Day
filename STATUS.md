@@ -4,7 +4,8 @@
 
 ## ✅ Feito
 - 06/12: capa nova do zero (`pack.png`, 960x960): mosaico 5x5 de 25 blocos GM sem repetir, textura dos blocos −45%, título grande + "New Day" no canto inferior direito, letras #141414 com contorno branco puro. Oficial; capas anteriores excluídas.
-- 06/12: 1.21.6 em `proximas/`: mais 9 arreios-chapéu aprovados (obra amarelo, natação ciano, resgate laranja, Natal vermelho, detetive cinza, boina cinza-claro, fez roxo, gorro peruano magenta, ciclista lima); faltam 5 (preto, azul, azul-claro, branco, rosa). Falta ver no jogo.
+- 06/12: 1.21.6 em `proximas/`: **os 16 arreios-chapéu prontos**. Últimos: polícia preto, aviador antigo azul, hippie psicodélico azul-claro, bandana com óculos de coração rosa, tiara de penas branco; ciclista lima com faixa laranja larga (antigo em `alternativos/`). Falta ver no jogo. Faltam as cordas (`happy_ghast_ropes`).
+- 06/12: 1.21.6 em `proximas/`: mais 9 arreios-chapéu aprovados (obra amarelo, natação ciano, resgate laranja, Natal vermelho, detetive cinza, boina cinza-claro, fez roxo, gorro peruano magenta, ciclista lima). Falta ver no jogo.
 - 06/12: 1.21.6 em `proximas/`: ghast feliz (adulto e bebê), ghast seco (4 estágios com rosto acordando) e 2 arreios-chapéu (aviador marrom, soldado verde). Faltam cordas e 14 arreios; revisar emenda do topo depois (nota no LEIA-ME de `proximas/`).
 - 06/12: 1.21.2 em `proximas/`: caixinha de descrição dos itens (fundo dos efeitos GM, sem baixo relevo) + contêiner do saco (barra de chefe GM de 5 px, slots GM). Aprovado; falta ver no jogo.
 - 06/12: 1.21.5 em `proximas/`: ovos, arbusto de vaga-lumes (taboa) e porcos. Vacas e encaixe dos porcos no molde novo ficam para depois (nota no LEIA-ME de `proximas/`).
