@@ -192,6 +192,7 @@
 - 05/12: warden: antenas simétricas (a alta espelhada nos dois lados), os dois olhos piscando juntos, vermelho trocado pelo âmbar das lâmpadas do sculk (apagado #4A3D2B/#8A6C40, aceso #D5AB5E/#F6E7A6) nos olhos e nas bolinhas das antenas; grão igual. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 07/12: cadeado da dificuldade abaixado e mais junto (fechado da opção 2, aberto da opção 3), dentro do botão. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 07/12: tela do dispenser/ejetor com o fundo da placa nítido (pixels do bloco suavizados pela metade + grão fino), resto igual. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
+- 07/12: rebolo (contêiner) refeito: placa de metal atrás do papel do inventário, rebolo desenhado como o bloco de frente (pedra mais escura e levemente sépia, grão vertical), ">>" do alto-forno e slot quadrado grande. Era a última seta vanilla dos contêineres de metal. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
 - 06/12: **próximas versões** em `proximas/` (fora do download): 1.21.2 com os 16 sacos coloridos e o saco aberto (natural + 16 cores). Falta o contêiner do saco (3 opções mostradas: folha do inventário, só slots, círculos da barra).
@@ -218,12 +219,11 @@
   - Terracota vitrificada preta: mais lisa e brilhante, superfície levemente reflexiva.
   - Besta: diferença sutil de cor em relação ao arco (hoje é o arco com um cabo).
   - Alçapões: conferir a abertura de fato no jogo.
+  - Bloco do rebolo (`grindstone_round`/`side`): estrias da pedra na vertical, no sentido do giro (como no contêiner).
   - Quadros: ver se dá para retratar os blocos em vista 3/4 em vez de frontal.
   - Quadros: fazer mais e revisar os prontos.
   - Prismarinho: tirar o desenho de pá de terra que aparece no bloco.
   - Fornalhas: fazer o template/layout.
-  - Rebolo: refazer o slot.
-  - Setas dos contêineres que usam ferro: ainda vanilla, trocar todas.
   - Estante de livros: livros nas cores dos canônicos (rosa e roxo misturados não funcionam de longe).
 - **Retoques de 05/12 que faltam:** baús (normal, duplo e do Ender: base, topo e dentro; mancha virada para a fechadura); fornalhas (contêiner e chama, em outro chat); grama da planície parecida demais com a vegetação; item farinha de osso refeito; catavento mais cheio no meio; variação do Enderman (Gabriel manda a referência).
 - Cerejeiral: vegetação com cor própria travada no bioma (#B6DB61); só muda por datapack (junto com o bloco de grama de lá) ou repintando a vegetação para todos os biomas. Gabriel deixou para lá em 06/12.
