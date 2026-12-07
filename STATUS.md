@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 07/12: terracota vitrificada preta lisa com degradê leve (alternativa 80% em `alternativos/`). Aprovado; falta ver no jogo.
 - 07/12: estante: vermelho, salmão e rosa no vinho e roxo no ameixa da GM original; metade dos amarelos +15% de saturação; cacto só com o barril. Aprovado; falta ver no jogo.
 - 07/12: afogado: camisa de marinheiro gasta (azul do zumbi mais escuro, luz própria, rasgos, sangue diluído, lodo), calça chumbo, nuca sem o pixel verde. Aprovado; falta ver no jogo.
 - 07/12: água com o desenho da GM original (contraste dela, mais transparente; cor do jogo), fungo carmesim sem o pixel marrom no topo, prismarinho sem a variação da pazinha. Aprovado; falta ver no jogo (água: alternativa com transparência de antes em `alternativos/`).
