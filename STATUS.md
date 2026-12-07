@@ -4,6 +4,7 @@
 
 ## ✅ Feito
 - 07/12: terracota vitrificada preta lisa com degradê leve (alternativa 80% em `alternativos/`). Aprovado; falta ver no jogo.
+- 07/12: bloco do rebolo (`block/grindstone_round`): pedra com estrias em pé no sentido do giro, força média, tracinhos escuros curtos (cinzas da própria pedra). Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 07/12: estante: vermelho, salmão e rosa no vinho e roxo no ameixa da GM original; metade dos amarelos +15% de saturação; cacto só com o barril. Aprovado; falta ver no jogo.
 - 07/12: afogado: camisa de marinheiro gasta (azul do zumbi mais escuro, luz própria, rasgos, sangue diluído, lodo), calça chumbo, nuca sem o pixel verde. Aprovado; falta ver no jogo.
 - 07/12: água com o desenho da GM original (contraste dela, mais transparente; cor do jogo), fungo carmesim sem o pixel marrom no topo, prismarinho sem a variação da pazinha. Aprovado; falta ver no jogo (água: alternativa com transparência de antes em `alternativos/`).
@@ -220,7 +221,6 @@
   - Terracota vitrificada preta: mais lisa e brilhante, superfície levemente reflexiva.
   - Besta: diferença sutil de cor em relação ao arco (hoje é o arco com um cabo).
   - Alçapões: conferir a abertura de fato no jogo.
-  - Bloco do rebolo (`grindstone_round`/`side`): estrias da pedra na vertical, no sentido do giro (como no contêiner).
   - Quadros: ver se dá para retratar os blocos em vista 3/4 em vez de frontal.
   - Quadros: fazer mais e revisar os prontos.
   - Prismarinho: tirar o desenho de pá de terra que aparece no bloco.
