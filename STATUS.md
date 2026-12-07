@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 07/12: defumador (contêiner, seta e fumacinha) refeito: lateral do bloco como painel, porta do bloco aberta e vazada, seta derivada da seta curva da GM em branco, grão do papel na pedra. Setas GM originais separadas em `docs/referencias/setas-gm/` com a regra em `docs/regras/07`. Aprovado; falta ver no jogo (texto "Inventário" fica em cima da pedra).
 - 07/12: porta de acácia com grão e cor da tábua de acácia GM, tom por ripa e nó; alçapão de acácia com ripas alternadas e puxador. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 07/12: alçapões de cobre (8) girados 180°: dobradiça agora fica do lado em que o alçapão abre. Aprovado; falta ver no jogo.
 - 07/12: placa distorcida no tom da porta distorcida, sem pregos, estaca +8% (mesmo ajuste da carmesim). Aprovado; falta ver no jogo.
