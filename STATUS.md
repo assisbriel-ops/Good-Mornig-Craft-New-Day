@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 07/12: placa carmesim (mundo, pendurada, tela de escrever e itens) no tom da porta carmesim, sem pregos, estaca mais clara. Aprovado; falta ver no jogo.
 - 07/12: besta (6 texturas, item e mão) com madeira no tom do abeto GM e metal do meio −6%, diferente do arco. Aprovado; falta ver no jogo.
 - 07/12: guardião e ancestral: cauda sem as faixas soltas na lateral da barbatana. Piglin zumbi conferido: 1 orelha é do vanilla; a nossa desenha as 2. Aprovado; falta ver no jogo.
 - 07/12: terracota vitrificada preta lisa com degradê leve (alternativa 80% em `alternativos/`). Aprovado; falta ver no jogo.
