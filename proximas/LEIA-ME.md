@@ -34,3 +34,6 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Ideias da tocha que ficaram de fora: tocha GM (cabo de graveto, anéis e taça de cobre) e lamparina de pavio em pé.
 - Peças que oxidam em 4 estágios nesta versão: para-raios, grade, corrente, lanterna, baú e golem.
 - Código e pranchas: `tools/idade_do_cobre/` (os scripts leem rascunhos de `/tmp/w`, servem de registro).
+
+## 26.4 (família da calcita, Snapshot 7)
+- Calcita polida (`block/polished_calcite`): calcita nova do pacote com o aro das terracotas vitrificadas (borda −3,3%, 2ª linha −1,9%), grão ×0,5 e +1,5%. A calcita bruta (1.21.1) já está no pacote. Faltam: tijolos de calcita polida e pilar (plano em `docs/plano-familias.md`).
