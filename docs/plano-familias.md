@@ -6,11 +6,13 @@ Os números são da prancha `experimentos/todos-os-testes-numerados.png` (lista 
 
 Onde salvar: peças de versões futuras em `proximas/<versão>/assets/minecraft/textures/block/` + uma linha em `proximas/LEIA-ME.md` e em `docs/decisoes/blocos.md`.
 
-## 1. Calcita (26.4) · porcelana, casa com as terracotas vitrificadas
+## 1. Calcita (26.4) · ✅ FEITA 08/12 (ver `proximas/LEIA-ME.md`) · porcelana, casa com as terracotas vitrificadas
 - Feito: `calcite` (1.21.1, no pacote: creme do fundo das vitrificadas #DBD4C1, grão fino, sem aro) e `polished_calcite` (`proximas/26.4/`: mesmo creme + aro das vitrificadas).
 - **Tijolos de calcita polida** (`polished_calcite_bricks`): testar os motivos **16** (calcita rústica irregular), **18** (lajes) e **71** (calcário 37, o que casou melhor com as vitrificadas: mesmo creme, 10% mais escuro).
 - **Pilar** (`calcite_pillar` + topo): motivo **89** (pilar de quartzo canelado largo).
 - Fonte de cor: `block/calcite` e `polished_calcite`. Na cena, mostrar junto das vitrificadas coloridas.
+
+> **Em espera (08/12):** cinábrio, enxofre e resina ficam para depois, por decisão do Gabriel. Os motivos escolhidos abaixo continuam valendo.
 
 ## 2. Cinábrio (26.2) · refinado
 - Cor: a do teste do Gabriel (laboratório 13 a 15, `*_cinnabar_bricks`). Pode puxar de leve para o roxo para fugir do vermelho da redstone (comparar com `redstone_block` na cena).
