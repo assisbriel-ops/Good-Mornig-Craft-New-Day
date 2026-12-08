@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 08/12: cofre (comum e sinistro, 16 texturas) refeito em cobre entre o normal e o exposto, fechadura clássica, aberturas grandes com cantos do vidro, luz azul da lâmpada de cobre. Sinistro = mesmo cofre lacrado com fita de isolamento amarela e preta. Antigos em `alternativos/`. Aprovado; falta ver no jogo (conferir o sentido da fita no topo e no baixo). Próximo: gerador da provação no mesmo par.
 - 08/12: calcita polida (aro das vitrificadas) aprovada, em `proximas/26.4/` (família da calcita chega no 26.4); plano das famílias calcita, enxofre, cinábrio e resina em `docs/plano-familias.md`. Laboratórios do Gabriel guardados em `experimentos/laboratorio_tijolos/` e `experimentos/gm_gostei/`; mapa de motivos por família em `experimentos/mapa-motivos-familias.png` (rascunho, a decidir).
 - 08/12: calcita refeita como base clara das cerâmicas vitrificadas: creme do fundo delas (#DBD4C1), grão fino e manchas leves, sem aro. Antiga em `alternativos/`. Aprovado; falta ver no jogo. Próximo: família (tijolos e polida).
 - 07/12: Steve do pacote = Steve da GM original (chapéu e camisa azul), convertido de 64x32 para 64x64 (braço e perna esquerdos espelhados do direito, como o jogo faz). Falta ver no jogo.
@@ -228,6 +229,7 @@
 - 03/12: raízes do mangue com corte entre as duas da esquerda; raiz com lama refeita (lateral e topo) a partir delas; propágulo pendurado sem folhinhas. Aprovado.
 
 ## 📋 Próximo
+- **Câmaras de provação (08/12):** gerador da provação (comum e sinistro) no par do cofre; chave sinistra com a fita amarela; fita também no efeito do presságio da provação; tijolo de tufo cinzelado: conferir se as cores combinam com o tijolo de tufo.
 - **Pendências de 07/12 (Gabriel):**
   - Sculk: ajustar/colocar animação nas peças.
   - Editor de textura direto do repositório, para o Gabriel fazer polimentos e detalhes pequenos ele mesmo.
