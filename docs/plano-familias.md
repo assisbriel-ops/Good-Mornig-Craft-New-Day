@@ -12,7 +12,7 @@ Onde salvar: peças de versões futuras em `proximas/<versão>/assets/minecraft/
 - **Pilar** (`calcite_pillar` + topo): motivo **89** (pilar de quartzo canelado largo).
 - Fonte de cor: `block/calcite` e `polished_calcite`. Na cena, mostrar junto das vitrificadas coloridas.
 
-> **Em espera (08/12):** cinábrio, enxofre e resina ficam para depois, por decisão do Gabriel. Os motivos escolhidos abaixo continuam valendo.
+> **Em espera (08/12):** cinábrio e resina ficam para depois, por decisão do Gabriel. Os motivos escolhidos abaixo continuam valendo.
 
 ## 2. Cinábrio (26.2) · refinado
 - Cor: a do teste do Gabriel (laboratório 13 a 15, `*_cinnabar_bricks`). Pode puxar de leve para o roxo para fugir do vermelho da redstone (comparar com `redstone_block` na cena).
@@ -20,7 +20,8 @@ Onde salvar: peças de versões futuras em `proximas/<versão>/assets/minecraft/
 - **Cinzelado** (`chiseled_cinnabar`): cobogó **33** (quadrado no quadrado), **32** (trevo) ou **29** (círculo e cantos).
 - Em aberto: `cinnabar` (bruto, o Gabriel tem dificuldade com a forma) e `polished_cinnabar`. Propor depois dos tijolos.
 
-## 3. Enxofre (26.2) · rústico
+## 3. Enxofre (26.2) · rústico · ✅ FEITA 08/12 (ver `proximas/LEIA-ME.md`)
+- Falta: ícone `item/sulfur_spike`, cubo de enxofre (entidade, balde, ovo, partícula), lado das lajes (opcional), ver no jogo.
 - Base pronta: `block/sulfur` (no pacote). Cor sai dele.
 - **Tijolos** (`sulfur_bricks`): motivo **52** (tijolo de areia 18).
 - **Cinzelado** (`chiseled_sulfur`): **53** (tijolo de areia 19) ou **31** (cobogó cruz e cantos).

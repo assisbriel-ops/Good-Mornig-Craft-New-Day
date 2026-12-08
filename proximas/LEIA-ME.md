@@ -35,6 +35,12 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Peças que oxidam em 4 estágios nesta versão: para-raios, grade, corrente, lanterna, baú e golem.
 - Código e pranchas: `tools/idade_do_cobre/` (os scripts leem rascunhos de `/tmp/w`, servem de registro).
 
+## 26.2 (família do enxofre)
+- Rampa: 7 tons do `block/sulfur` GM (lã amarela 55% + limão 45%) com bege do arenito GM só no claro. O bruto (`block/sulfur`) fica na raiz do pacote.
+- Tijolos (`sulfur_bricks`): motivo 52, rústico e sem rejunte. Cinzelado (`chiseled_sulfur`): cobogó 31 casado com os tijolos. Polido (`polished_sulfur`): padrão dos polidos, manchas a 25%. Potente (`potent_sulfur`, base do gêiser): bem poroso.
+- Estalactites (`sulfur_spike_up/down_*`, 10): coluna de contas com base orgânica. Alternativa em cacho de cristais em `alternativos/proximas/26.2/`.
+- Falta: ver no jogo; ícone `item/sulfur_spike`; cubo de enxofre (`entity/sulfur_cube/*`, balde, ovo, partícula `sulfur_cube_goo`); lado da laje do polido e dos tijolos no padrão da laje GM, se quiser. Código: `tools/enxofre_familia/` (registro).
+
 ## 26.4 (família da calcita, Snapshot 7)
 - Calcita polida (`block/polished_calcite`): padrão dos polidos, casado com a laje: aro 6,5% mais escuro (igual à lateral da laje) e linha clara +2% logo dentro (estrutura da pedra lisa GM), grão da laje. Antiga (aro das vitrificadas) em `alternativos/`. A calcita bruta (1.21.1) já está no pacote.
 - Tijolos de calcita polida (`block/polished_calcite_bricks`): motivo 18 (lajes em fiadas) no creme da calcita polida, rejunte suave (~12% mais escuro que a face), brilhos casados com o pilar. Alternativa: motivo 16 (irregular) no mesmo ajuste, em `alternativos/`.
