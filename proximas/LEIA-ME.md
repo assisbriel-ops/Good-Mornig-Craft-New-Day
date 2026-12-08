@@ -35,11 +35,15 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Peças que oxidam em 4 estágios nesta versão: para-raios, grade, corrente, lanterna, baú e golem.
 - Código e pranchas: `tools/idade_do_cobre/` (os scripts leem rascunhos de `/tmp/w`, servem de registro).
 
-## 26.2 (família do enxofre)
+## 26.2 (famílias do enxofre e do cinábrio)
 - Rampa: 7 tons do `block/sulfur` GM (lã amarela 55% + limão 45%) com bege do arenito GM só no claro. O bruto (`block/sulfur`) fica na raiz do pacote.
 - Tijolos (`sulfur_bricks`): motivo 52, rústico e sem rejunte. Cinzelado (`chiseled_sulfur`): cobogó 31 casado com os tijolos. Polido (`polished_sulfur`): padrão dos polidos, manchas a 25%. Potente (`potent_sulfur`, base do gêiser): bem poroso.
 - Estalactites (`sulfur_spike_up/down_*`, 10): coluna de contas com base orgânica. Alternativa em cacho de cristais em `alternativos/proximas/26.2/`.
 - Falta: ver no jogo; ícone `item/sulfur_spike`; cubo de enxofre (`entity/sulfur_cube/*`, balde, ovo, partícula `sulfur_cube_goo`); lado da laje do polido e dos tijolos no padrão da laje GM, se quiser. Código: `tools/enxofre_familia/` (registro).
+
+- **Cinábrio** (refinado). Rampa própria: escuros da cor do teste do Gabriel (laboratório 13 a 15) girando de leve pro roxo até o meio, claros 6° pro roxo (#983127 a #E28682). Receita da ametista nas peças com rejunte: claros extras do ícone de regeneração GM (#ED9393, #F5B4B4) e rejunte frio da pele do hoglin GM (#572F3A).
+- Bruto (`cinnabar`): grão da pedra GM espelhado + grão da andesita GM, achatado, no tom do polido. Tijolos (`cinnabar_bricks`): formato 44 com a receita da ametista. Cinzelado (`chiseled_cinnabar`): cobogó 29 (círculo e cantos), faces casadas com os tijolos, vão 2,5% mais escuro e 8° mais frio que o rejunte, borda = rejunte dos tijolos; alternativa cobogó 33 em `alternativos/proximas/26.2/`. Polido (`polished_cinnabar`): padrão dos polidos com brilho diagonal até o 2º mais claro da rampa (lapidado). Lado da laje do polido (`polished_cinnabar_slab_side`): padrão da laje GM, contraste médio.
+- Falta (cinábrio): ver no jogo; modelo da laje usar `polished_cinnabar_slab_side` (como as lajes polidas GM); lado da laje dos tijolos, se quiser. Código: `tools/cinabrio_familia/` (registro; leem rascunhos de `/tmp/cin`).
 
 ## 26.4 (família da calcita, Snapshot 7)
 - Calcita polida (`block/polished_calcite`): padrão dos polidos, casado com a laje: aro 6,5% mais escuro (igual à lateral da laje) e linha clara +2% logo dentro (estrutura da pedra lisa GM), grão da laje. Antiga (aro das vitrificadas) em `alternativos/`. A calcita bruta (1.21.1) já está no pacote.

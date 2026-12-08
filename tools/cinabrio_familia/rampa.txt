@@ -1,0 +1,3 @@
+Rampa final do cinabrio (08/12): escuros da rampa 1 (cor do teste) + claros da rampa 2 (6 graus pro roxo)
+#983127 #AC3B30 #B54539 #BC4C40 #C04F4F #C75655 #D16664 #DA7773 #E28682
+rejunte #52342F

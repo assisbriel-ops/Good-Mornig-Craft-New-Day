@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 08/12: família do cinábrio fechada (26.2, em `proximas/26.2/`): rampa própria puxando de leve pro roxo, bruto da pedra GM, tijolos formato 44 e cinzelado cobogó 29 com brilho e rejunte frio (receita da ametista), polido lapidado e lado da laje. Cobogó 33 em `alternativos/`. Falta ver no jogo e o modelo da laje.
 - 08/12: família do enxofre fechada (26.2, em `proximas/26.2/`): tijolos rústicos sem rejunte (52), cinzelado cobogó (31), polido, potente poroso e estalactites de contas; bruto com bege do arenito no claro (antigo em `alternativos/`). Falta ver no jogo, ícone da estalactite e cubo de enxofre.
 - 08/12: protótipo `1x2_buque_de_tulipas` (buquê em papel de embrulho, pintado deitado e salvo em pé).
 - 08/12: 3 naturezas mortas 2x1 pintadas (protótipos): `2x1_natureza_morta_bom_dia` (bule, xícara e pão na janela), `_ceramicas` (jarra, pote e tigela na prateleira), `_livros_e_margaridas`.

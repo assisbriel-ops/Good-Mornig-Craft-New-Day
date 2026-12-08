@@ -12,9 +12,10 @@ Onde salvar: peças de versões futuras em `proximas/<versão>/assets/minecraft/
 - **Pilar** (`calcite_pillar` + topo): motivo **89** (pilar de quartzo canelado largo).
 - Fonte de cor: `block/calcite` e `polished_calcite`. Na cena, mostrar junto das vitrificadas coloridas.
 
-> **Em espera (08/12):** cinábrio e resina ficam para depois, por decisão do Gabriel. Os motivos escolhidos abaixo continuam valendo.
+> **Em espera (08/12):** resina fica para depois, por decisão do Gabriel. Os motivos escolhidos abaixo continuam valendo.
 
-## 2. Cinábrio (26.2) · refinado
+## 2. Cinábrio (26.2) · refinado · ✅ FEITA 08/12 (ver `proximas/LEIA-ME.md`)
+- Ficou: bruto da pedra GM + andesita, tijolos formato 44, cinzelado cobogó 29 (33 alternativo), polido lapidado, lado da laje. Falta ver no jogo e o modelo da laje.
 - Cor: a do teste do Gabriel (laboratório 13 a 15, `*_cinnabar_bricks`). Pode puxar de leve para o roxo para fugir do vermelho da redstone (comparar com `redstone_block` na cena).
 - **Tijolos** (`cinnabar_bricks`): candidatos **44 a 46** (ametista 10 a 12) e **72 a 81** (calcário 38, pedra lisa, terra, ferro, cascalho). São parecidos: primeiro uma prancha com todos no cinábrio para o Gabriel escolher 3.
 - **Cinzelado** (`chiseled_cinnabar`): cobogó **33** (quadrado no quadrado), **32** (trevo) ou **29** (círculo e cantos).
