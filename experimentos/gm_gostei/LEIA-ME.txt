@@ -1,0 +1,12 @@
+Good Morning Craft: New Day - experimentos que o Gabriel aprovou
+Todas as imagens sao 16x16. Nada daqui foi aplicado ao pacote, exceto a melancia.
+
+01_tijolos_formas   6 formas de assentamento do tijolo
+02_melancia         melon_side/melon_top, listras largas (ja no pacote)
+03_sedimento        estratos retos, gradacao, chevron
+04_calcita_rustica  irregular, lascado, lajes, grande e calcos
+05_talhado          espiral, tabuleiro
+06_refratario       fiadas e fuligem, vazado
+07_cinder_block     liso e poroso (rejunte largo), face com ranhura
+08_amarracao_a_prumo madeira, cobre rebitado, barro
+09_cobogo           4 ajustados (1, 2, 5, 6) + 2 das referencias (quadrado no quadrado, anel e espigas)

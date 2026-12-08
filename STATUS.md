@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 08/12: calcita polida (aro das vitrificadas) aprovada, guardada em `experimentos/calcita_familia/` (sem bloco no vanilla). Laboratórios do Gabriel guardados em `experimentos/laboratorio_tijolos/` e `experimentos/gm_gostei/`; mapa de motivos por família em `experimentos/mapa-motivos-familias.png` (rascunho, a decidir).
 - 08/12: calcita refeita como base clara das cerâmicas vitrificadas: creme do fundo delas (#DBD4C1), grão fino e manchas leves, sem aro. Antiga em `alternativos/`. Aprovado; falta ver no jogo. Próximo: família (tijolos e polida).
 - 07/12: Steve do pacote = Steve da GM original (chapéu e camisa azul), convertido de 64x32 para 64x64 (braço e perna esquerdos espelhados do direito, como o jogo faz). Falta ver no jogo.
 - 07/12: porta de mangue virou porta com tela: madeira na cor da tábua de mangue GM, tela creme com borda, pincelada sutil e maçaneta. Alçapão de mangue virou sunoko girado (ripas deitadas em casca aquecida, serve de janela). Antigos e variante +10% em `alternativos/`. Aprovado; falta ver no jogo e o ícone `item/mangrove_door`.
