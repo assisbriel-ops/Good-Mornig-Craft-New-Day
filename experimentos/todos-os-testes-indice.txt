@@ -1,4 +1,4 @@
-1	experimentos/calcita_familia/polished_calcite.png
+1	proximas/26.4/assets/minecraft/textures/block/polished_calcite.png
 2	experimentos/tijolos_formas/tijolo_1_espinha.png
 3	experimentos/tijolos_formas/tijolo_2_losangos.png
 4	experimentos/tijolos_formas/tijolo_3_cata-vento.png
