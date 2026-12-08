@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 08/12: calcita refeita como base clara das cerâmicas vitrificadas: creme do fundo delas (#DBD4C1), grão fino e manchas leves, sem aro. Antiga em `alternativos/`. Aprovado; falta ver no jogo. Próximo: família (tijolos e polida).
 - 07/12: Steve do pacote = Steve da GM original (chapéu e camisa azul), convertido de 64x32 para 64x64 (braço e perna esquerdos espelhados do direito, como o jogo faz). Falta ver no jogo.
 - 07/12: porta de mangue virou porta com tela: madeira na cor da tábua de mangue GM, tela creme com borda, pincelada sutil e maçaneta. Alçapão de mangue virou sunoko girado (ripas deitadas em casca aquecida, serve de janela). Antigos e variante +10% em `alternativos/`. Aprovado; falta ver no jogo e o ícone `item/mangrove_door`.
 - 07/12: porta de cerejeira (shoji) com moldura vinho da casca da cerejeira GM, veio, e papel washi 8% mais escuro com trama cruzada. Alçapão de cerejeira virou tatami (palha com faixa vinho). Antigos e alçapões alternativos (engawa, sunoko) em `alternativos/`. Aprovado; falta ver no jogo.
