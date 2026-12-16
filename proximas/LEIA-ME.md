@@ -8,6 +8,9 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Caixinha de descrição de todos os itens (`gui/sprites/tooltip/background`, `frame`): fundo dos efeitos GM sem o baixo relevo, esticando com a gradação; sem moldura roxa.
 - Contêiner do saco (`gui/sprites/container/bundle/*`): barra no padrão da barra de chefe GM, 5 px na base, vazada (azul enchendo, vermelho cheio); slots = slot genérico GM. Falta ver no jogo.
 
+## 1.21.4
+- Resina (`block/resin_block`, `block/resin_bricks`): seiva na rampa pinho com toque coral. Bloco com gotas grossas que emendam entre blocos; tijolos com o desenho do pedregulho GM e o grão liso do bloco, sem rejunte. Faltam `chiseled_resin_bricks`, `resin_clump` (bloco e item), `item/resin_brick` e ver no jogo.
+
 ## 1.21.5
 - Galinhas (`entity/chicken/*`): temperada = pata branca (creme da lã da ovelha GM, olhos nos lados, sem a barbela vermelha, bico e pés do pato-real); quente = pato-real (o `entity/chicken` atual); fria = pato-de-cauda-longa (branco, faixa escura no peito, risca no dorso, escapulares brancas em diagonal nas asas, bochecha castanha, bico cinza com faixa rosa, rabo fino). Topete da fria transparente. Falta ver no jogo.
 - Ovos (`item/blue_egg`, `item/brown_egg`): ovo GM com a cor mudada. Azul = matiz da lã azul-clara GM, saturação −55%, claridade −1%. Marrom = ovo tingido com a lã marrom GM (dose 0,25): claridade −14%, saturação +42%.

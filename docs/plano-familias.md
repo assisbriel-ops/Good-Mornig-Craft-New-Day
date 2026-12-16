@@ -29,6 +29,7 @@ Onde salvar: peças de versões futuras em `proximas/<versão>/assets/minecraft/
 - Em aberto: `polished_sulfur`, `potent_sulfur` e as estalactites (`sulfur_spike_*`).
 
 ## 4. Resina (1.21.4) · espessa, grossa, brilhante, escorrendo mas se sustentando ("tijolos doces")
+- ✅ 16/12: `resin_block` (gotas emendadas) e `resin_bricks` (pedregulho GM com grão do bloco) em `proximas/1.21.4/`. Rampa pinho + toque coral (ver `docs/decisoes/blocos.md`). O motivo 24 abaixo foi trocado pelo pedregulho.
 - **Tijolos** (`resin_bricks`): motivo **24** (cinder liso e poroso, rejunte largo).
 - Ainda **sem motivo**: `chiseled_resin_bricks` e `resin_block` (bruta). Propor opções (referência de escorrido: laboratório 27 a 32, `resin_cobblestone`; doce: 21 a 26, `honey_bricks`).
 - Também do 1.21.4: `resin_clump` (bloco e item) e `item/resin_brick`.
