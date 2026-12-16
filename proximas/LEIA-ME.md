@@ -59,4 +59,4 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Família fechada. Falta ver no jogo. Código: `tools/calcita_familia/` (os scripts leem rascunhos de `/tmp/cal`, servem de registro).
 
 ## 26.4 (Deep Freeze: gelo e neve)
-- Tijolos de gelo compactado (`block/packed_ice_bricks`): "iglu", blocos de 8 px deslocados meio bloco, miolo do gelo compactado GM (luz +3% no alto, sombra −3,5% embaixo, ±1,8% por peça), junta na cor da neve GM. Falta ver no jogo e o resto da família (cinzelado, tijolos de neve).
+- Tijolos de gelo compactado (`block/packed_ice_bricks`): "iglu", blocos de 8 px deslocados meio bloco, miolo do gelo compactado GM (luz +3% no alto, sombra −3,5% embaixo, ±1,8% por peça), junta na cor da neve GM. Falta ver no jogo. Cinzelado: 1ª rodada (floco, losangos, iglu) recusada, voltar depois.
