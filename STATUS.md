@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 16/12: grade de cobre (elos alternados) e para-raios com os 3 estágios de oxidação + 4 encerados (1.21.9, em `proximas/1.21.9/`). Aprovado; falta ver no jogo. Próximo: golem, corrente, lanterna, baú.
 - 16/12: resina (1.21.4, em `proximas/1.21.4/`): rampa própria de seiva (pinho com toque coral), bloco com gotas que emendam entre blocos, tijolos no desenho do pedregulho GM com grão liso. Faltam cinzelado, `resin_clump`, item do tijolo e ver no jogo.
 - 16/12: ferramentas de cobre (1.21.9, em `proximas/1.21.9/`): cabo da pedra com parte escura em cobre escuro, lâminas do ferro em cobre (machado na forma da pedra). Aprovado; Gabriel vai revisar à mão; falta ver no jogo.
 - 08/12: família do cinábrio fechada (26.2, em `proximas/26.2/`): rampa própria puxando de leve pro roxo, bruto da pedra GM, tijolos formato 44 e cinzelado cobogó 29 com brilho e rejunte frio (receita da ametista), polido lapidado e lado da laje. Cobogó 33 em `alternativos/`. Falta ver no jogo e o modelo da laje.
