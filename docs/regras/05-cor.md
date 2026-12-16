@@ -65,3 +65,14 @@
 
 ## 5.6 Folhagem
 A GM pinta grama e folhas já em verde-amarelado: **cor final = textura × colormap**. Folhas de planície, floresta e selva em #A5AF30; taiga #79A638. Grama de selva #99A72A (final h 115). A bétula dourada é intencional.
+
+## 5.7 Gelo e neve: conceito base [decisão 16-12]
+Prancha: `docs/referencias/gelo-neve-conceito.png` (tudo de gelo e neve reunido + cena). Vale para tudo de gelo e neve, inclusive o que chega na 26.4.
+1. **Duas cores de gelo só.** Água-marinha (matiz ~204°) no gelo, gelo compactado e em tudo novo; azul (~257°) **só** no gelo azul. O vanilla é todo azul: não seguir.
+   - Gelo (`block/ice`): #DCF3F5 a #EBFCFE, C ~0,02, transparente (alfa 175).
+   - Gelo compactado (`block/packed_ice`): #A9C9CC a #B7DADD, C ~0,036, opaco.
+   - Gelo azul (`block/blue_ice`): #5A7FBA a #709CD7.
+2. **Neve é cinza puro** (`block/snow`, #E2E2E2 a #F5F5F5, C 0) e é a **junta** da família: rejunte dos tijolos e moldura do cinzelado.
+3. Luz em cima à esquerda, faixa clara de 1 px, sem contorno escuro.
+4. Rachadura com um traço só, o do gelo fosco (`frosted_ice_*`).
+5. Transparente só o gelo fino (gelo, fosco, quebradiço). Compactado, tijolos e cinzelado são opacos.
