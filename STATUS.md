@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 16/12: cama de palha do 26.3 (`proximas/26.3/`): enxergão com capa do tatami, costura e tufos do feno, travesseiro de linho sépia e pano de estopa no chão (placas da palha do molde). Aprovado; falta ver no jogo. Próximo: almofadas (26.3).
 - 16/12: grade de cobre (elos alternados) e para-raios com os 3 estágios de oxidação + 4 encerados (1.21.9, em `proximas/1.21.9/`). Aprovado; falta ver no jogo. Próximo: golem, corrente, lanterna, baú.
 - 16/12: resina (1.21.4, em `proximas/1.21.4/`): rampa própria de seiva (pinho com toque coral), bloco com gotas que emendam entre blocos, tijolos no desenho do pedregulho GM com grão liso. Faltam cinzelado, `resin_clump`, item do tijolo e ver no jogo.
 - 16/12: ferramentas de cobre (1.21.9, em `proximas/1.21.9/`): cabo da pedra com parte escura em cobre escuro, lâminas do ferro em cobre (machado na forma da pedra). Aprovado; Gabriel vai revisar à mão; falta ver no jogo.

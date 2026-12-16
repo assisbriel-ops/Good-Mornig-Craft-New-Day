@@ -62,3 +62,6 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Tijolos de gelo compactado (`block/packed_ice_bricks`): "iglu", blocos de 8 px deslocados meio bloco, miolo do gelo compactado GM (luz +3% no alto, sombra −3,5% embaixo, ±1,8% por peça), junta na cor da neve GM. Falta ver no jogo. Cinzelado: 1ª rodada (floco, losangos, iglu) recusada, voltar depois.
 - Tijolos de neve (`block/snow_bricks`): "iglu à mão", 3 fiadas desiguais (5, 5, 6 px) com blocos de tamanhos variados, miolo da neve GM em cinza puro, cantos −3%, fresta −8%, ±1,8% por peça. Aprovado 16-12 (caricatas marshmallow, cobertura e bolas de neve recusadas).
 - Pingentes de gelo (`block/icicle_base`, `_middle`, `_frustum`, `_tip`): "gordinho", cone fofo de ponta redonda sem gota, luz à esquerda, claro do gelo GM e sombra do gelo compactado GM; base mistura com o gelo compactado nos 12 px de cima (até 90%). Falta: `icicle_tip_merge`, `icicle_side` (franja na lateral do bloco), `icicle_top`, ver no jogo.
+
+## 26.3
+- Cama de palha (`block/straw_bed` + `straw_bed_particle`): enxergão GM no modelo do jogo (colchão no chão, sem pés). As placas de palha solta do molde viraram um pano de estopa embaixo do colchão; as placas ao lado e acima do travesseiro ficam vazias. Falta ver no jogo. Almofadas (`cushion`) a fazer.
