@@ -57,3 +57,6 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Pilar de calcita (`block/calcite_pillar_side` + `_top`): lado = canelado largo (motivo 89) no creme da calcita polida; topo = calcita polida com aro reforçado (borda −7%, 2ª linha −4%), girado 180°.
 - Lado da laje de calcita polida (`block/polished_calcite_slab_side`): padrão da laje de pedra lisa GM (borda clara, sulco, face e rodapé escuro por metade), grão e creme da calcita polida, contraste suave. Degraus, lajes e muros usam as texturas dos blocos.
 - Família fechada. Falta ver no jogo. Código: `tools/calcita_familia/` (os scripts leem rascunhos de `/tmp/cal`, servem de registro).
+
+## 26.4 (Deep Freeze: gelo e neve)
+- Tijolos de gelo compactado (`block/packed_ice_bricks`): "iglu", blocos de 8 px deslocados meio bloco, miolo do gelo compactado GM (luz +3% no alto, sombra −3,5% embaixo, ±1,8% por peça), junta na cor da neve GM. Falta ver no jogo e o resto da família (cinzelado, tijolos de neve).
