@@ -60,3 +60,4 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 
 ## 26.4 (Deep Freeze: gelo e neve)
 - Tijolos de gelo compactado (`block/packed_ice_bricks`): "iglu", blocos de 8 px deslocados meio bloco, miolo do gelo compactado GM (luz +3% no alto, sombra −3,5% embaixo, ±1,8% por peça), junta na cor da neve GM. Falta ver no jogo. Cinzelado: 1ª rodada (floco, losangos, iglu) recusada, voltar depois.
+- Tijolos de neve (`block/snow_bricks`), provisório: "iglu à mão", 3 fiadas desiguais (5, 5, 6 px) com blocos de tamanhos variados, miolo da neve GM em cinza puro, cantos −3%, fresta −8%, ±1,8% por peça. Gabriel quer tentar versões mais caricatas.
