@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 18/12: bioma de outono (26.3, floresta salpicada) começou em `proximas/26.3/`: folhas de choupo vermelha, laranja e amarela (maçã, abóbora, mel no desenho da folha de carvalho GM, puxando pra grama ferrugem do jogo) e tronco de carvalho GM −35% de saturação; folhas no chão (`leaf_litter`, 1.21.5) em bolinhas a partir de 2x2. Aprovado; falta ver no jogo. Próximo: arbusto vermelho (laboratório).
 - 16/12: cama de palha do 26.3 (`proximas/26.3/`): enxergão com capa do tatami, costura e tufos do feno, travesseiro de linho sépia e pano de estopa no chão (placas da palha do molde). Aprovado; falta ver no jogo. Próximo: almofadas (26.3).
 - 16/12: grade de cobre (elos alternados) e para-raios com os 3 estágios de oxidação + 4 encerados (1.21.9, em `proximas/1.21.9/`). Aprovado; falta ver no jogo. Próximo: golem, corrente, lanterna, baú.
 - 16/12: resina (1.21.4, em `proximas/1.21.4/`): rampa própria de seiva (pinho com toque coral), bloco com gotas que emendam entre blocos, tijolos no desenho do pedregulho GM com grão liso. Faltam cinzelado, `resin_clump`, item do tijolo e ver no jogo.
