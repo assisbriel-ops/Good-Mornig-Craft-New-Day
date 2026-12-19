@@ -152,3 +152,4 @@ Regra das variações (25-11): toda variação = bloco principal intacto por bai
 - `block/red_poplar_leaves`, `orange_poplar_leaves`, `yellow_poplar_leaves` (26.3) · 18/12 · desenho da folha de carvalho GM repintado nas rampas da maçã, da abóbora e do bloco de mel GM, matiz andando 30% para a grama da floresta salpicada (h 46).
 - `block/poplar_log` (26.3) · 18/12 · tronco de carvalho GM com 35% menos saturação (marrom neutro, matiz igual).
 - `block/leaf_litter` (1.21.5) · 18/12 · bolinhas da folha de carvalho GM em cinza (−100% sat., giradas 90°), só as de 2x2 px para cima; cor vem do tingimento do jogo.
+- `block/shelf_mushroom_stage0`, `shelf_mushroom_stage1` (26.3) · 19/12 · anéis pintados pensando no modelo 3D (topo arredondado nas pontas, laterais continuam os anéis, poros embaixo): marrom do bloco de cogumelo marrom GM junto ao tronco, 3 faixas de laranja da abóbora GM, borda e poros no caqui do miolo do cogumelo GM.
