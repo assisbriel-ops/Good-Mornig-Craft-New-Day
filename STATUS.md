@@ -4,7 +4,7 @@
 
 ## ✅ Feito
 - 22/12: azaleia (com e sem flor, e as do vaso) com luz leve em cada moita; porta e alçapão de selva com veio suave e ferro fosco (provisórios: o Gabriel vai redesenhar). Antigos em `alternativos/`. Aprovado; falta ver no jogo.
-- 22/12: filhotes da 26.1 (Tiny Takeover) começaram em `proximas/26.1/`: patinho amarelinho, filho do pato branco. Aprovado; falta ver no jogo. Próximo: filhote do pato-real.
+- 22/12: filhotes da 26.1 (Tiny Takeover) começaram em `proximas/26.1/`: patinho amarelinho (filho do pato branco) e patinho de capinha marrom (filho do pato-real). Aprovados; falta ver no jogo. Próximo: filhote do pato-de-cauda-longa.
 - 22/12: alçapão de pinheiro com tábuas largas deitadas, sem puxador e com luz igual dos dois lados; núcleo pesado em ferro forjado liso. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: arenitos cinzelados (claro e vermelho) com nuance de camadas de areia; porta de pinheiro com veio suave e argola em ferro fosco. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: cercas de 8 madeiras com textura própria, recortada da tábua: poste sem emenda em pé, rejunte alinhado às travessas e uma divisão por travessa. Mesmas cores. Carmesim, distorcido e bambu não mudam. Portão com desenho próprio nas 8 e também no carmesim e distorcido: tábua em pé no meio, ripas inteiras. Aprovado; falta ver no jogo.
