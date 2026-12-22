@@ -12,6 +12,7 @@
 - 22/12: escadas de ardósia, pedra-negra e tufo polidos com textura própria: moldura acompanhando a escada, também nas quinas e de cabeça pra baixo. Versão de degrau corrido em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: muros de ardósia, pedra-negra e tufo polidos com textura própria: poste com moldura completa e muro corrido, sem emenda a cada bloco. Mesmas cores. Aprovado; falta ver no jogo.
 - 22/12: bancada de flechas virou armarinho de duas portas na madeira do baú, a mesma do atril; em uma lateral só (leste), alvo e arco da GM encostados, com modelo próprio. Versão em bétula e antigos em `alternativos/`. Aprovado; falta ver no jogo.
+- 22/12: andaime de bambu novo, piso de varas deitadas com vão no centro e apoio por baixo nas pontas, palha só nos postes. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: estante de livros (15 versões) com madeira nova em dois tons, entre a do baú e a nogueira, e tampo próprio; livros iguais. Antigas em `alternativos/`. Estante entalhada na mesma madeira, com a prateleira dando a volta na lateral. Aprovado; falta ver no jogo.
 - 22/12: porta de selva nova em palha trançada, vazada, amarrada com palha no lugar das dobradiças, sem maçaneta; alçapão e ícone da porta no mesmo conceito. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: protótipo de porta de selva com folha vazada em `prototipos/portas/selva_58_folha_vazada/` (fora do download).
@@ -36,7 +37,7 @@
 - 22/12: topo da moldura do portal do End com grão de pedra no buraco do olho. Aprovado; falta ver no jogo. Lateral e fundo (gosma) o Gabriel vai refazer.
 - 22/12: fundo dos arenitos (normal e vermelho) com grão em camadas e rejunte mais suave. Antigos e versão com o rejunte marcado em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: esponja seca (lateral, topo e fundo) com poros desenhados, luz por esponja e quinas que não se fundem. Antigas e lateral de luz mais marcada em `alternativos/`. Aprovado; falta ver no jogo.
-- 22/12: bambu com fibra longa (bloco, descascado lateral e tábua, topos, mosaico em espinha de peixe, cerca e portão): grão traçado de nó a nó, mesmo desenho e cor; antigos e versão "fibra picada" em `alternativos/`. Aprovado; falta ver no jogo. Porta, alçapão, andaime e broto o Gabriel vai refazer.
+- 22/12: bambu com fibra longa (bloco, descascado lateral e tábua, topos, mosaico em espinha de peixe, cerca e portão): grão traçado de nó a nó, mesmo desenho e cor; antigos e versão "fibra picada" em `alternativos/`. Aprovado; falta ver no jogo. Porta, alçapão e broto o Gabriel vai refazer.
 - 22/12: carvão na ardósia (lateral e topo) refeito em cinza puro, com brilho; lateral finalizada à mão pelo Gabriel. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: cinzelados de ardósia, tufo (lateral e topo), tijolo do Nether e pedra-negra com o grão do próprio bloco, sem o grão da pedra. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: 16 vidros coloridos com o grão do vidro fumê (luz na diagonal, clara em cima e densa embaixo). Vidro transparente não muda. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
