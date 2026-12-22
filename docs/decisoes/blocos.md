@@ -192,3 +192,4 @@ Regra das variações (25-11): toda variação = bloco principal intacto por bai
 - `block/jungle_door_top/bottom`, `jungle_trapdoor` · 22-12 · **provisório**, o Gabriel vai mudar o desenho: mesma forma, veio leve, ferro fosco, alçapão com luz igual em cima e embaixo. Antigos em `alternativos/`.
 - `block/warped_fence_gate`, `crimson_fence_gate` · 22-12 · portão no mesmo desenho das outras madeiras (tábua em pé no meio, ripas inteiras), pixels da tábua do próprio fungo. A cerca deles não muda: continua usando a tábua.
 - `block/azalea_side`, `azalea_plant` · 22-12 · retoque à mão do Gabriel: franja de folhas mais cheia embaixo da lateral e uma folha no galho.
+- `block/fletching_table_front/side/side_alvo/top` · 22-12 · armarinho de duas portas em bétula; alvo e arco (o `item/bow` da GM girado, corda por cima do alvo) só na lateral leste, por `models/block/fletching_table.json`. Antigos em `alternativos/`.

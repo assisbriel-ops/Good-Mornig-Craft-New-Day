@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 22/12: bancada de flechas virou armarinho de duas portas em bétula; em uma lateral só (leste), alvo e arco da GM encostados, com modelo próprio. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: azaleia (com e sem flor, e as do vaso) com luz leve em cada moita, franja de folhas da lateral feita à mão pelo Gabriel; porta e alçapão de selva com veio suave e ferro fosco (provisórios: o Gabriel vai redesenhar). Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: filhotes da 26.1 (Tiny Takeover) começaram em `proximas/26.1/`: patinho amarelinho (filho do pato branco) e patinho de capinha marrom (filho do pato-real). Aprovados; falta ver no jogo. Próximo: filhote do pato-de-cauda-longa.
 - 22/12: alçapão de pinheiro com tábuas largas deitadas, sem puxador e com luz igual dos dois lados; núcleo pesado em ferro forjado liso. Antigos em `alternativos/`. Aprovado; falta ver no jogo.

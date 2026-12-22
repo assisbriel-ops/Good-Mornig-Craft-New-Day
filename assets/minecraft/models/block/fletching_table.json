@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "minecraft:block/fletching_table_front",
+    "down": "minecraft:block/birch_planks",
+    "up": "minecraft:block/fletching_table_top",
+    "north": "minecraft:block/fletching_table_front",
+    "south": "minecraft:block/fletching_table_front",
+    "east": "minecraft:block/fletching_table_side_alvo",
+    "west": "minecraft:block/fletching_table_side"
+  }
+}
