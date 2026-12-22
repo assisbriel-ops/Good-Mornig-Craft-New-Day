@@ -74,3 +74,4 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `proximas/26.1/.../entity/cow/cow_cold` + `cow_cold_baby` · 22/12 · vaca marrom malhada GM no molde novo, pelo liso (a peluda ficou em `alternativos/`), chifres para a frente; bezerro malhado como a mãe, manchas creme irregulares e faixa na testa.
 - `proximas/26.1/.../entity/pig/pig_temperate_baby` · 22/12 · porquinho rosa com o pé na lama: pele do porco rosa GM, lama das patas da mãe nas pernas, barriga e queixo, borda irregular.
 - `proximas/26.1/.../entity/pig/pig_warm_baby` · 22/12 · filhote do javali listradinho, listras sutis de propósito (nem todo mundo conhece o filhote listrado): marrom do javali + caramelo da vaca a 45%; testa clara e sobrancelha escura do adulto.
+- `proximas/26.1/.../entity/pig/pig_cold_baby` · 22/12 · filhote do porco cinza: cinza inteiro (sem a traseira branca do adulto), focinho mais claro.
