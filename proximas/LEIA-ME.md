@@ -42,6 +42,11 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Peças que oxidam em 4 estágios nesta versão: para-raios ✅, grade ✅, golem, corrente, lanterna e baú (ordem combinada 16/12).
 - Código e pranchas: `tools/idade_do_cobre/` (os scripts leem rascunhos de `/tmp/w`, servem de registro).
 
+## 26.1 (Tiny Takeover: filhotes)
+- Cada filhote tem molde e textura próprios (o adulto não encaixa). Moldes vanilla em `vanilla/26.1/textures/entity/`.
+- Patinho do pato branco (`entity/chicken/chicken_temperate_baby`, 16x16): amarelinho liso, no amarelo claro do bico e da perna do pato GM (#CDB245 a #E1CD7B), bico e patas do adulto, olho 1 px. Falta o do pato-real (`chicken_warm_baby`), o do pato-de-cauda-longa (`chicken_cold_baby`) e ver no jogo.
+- Prévia em 3D: `tools/filhotes/render3d.py` (moldes da galinha adulta e do filhote).
+
 ## 26.2 (famílias do enxofre e do cinábrio)
 - Rampa: 7 tons do `block/sulfur` GM (lã amarela 55% + limão 45%) com bege do arenito GM só no claro. O bruto (`block/sulfur`) fica na raiz do pacote.
 - Tijolos (`sulfur_bricks`): motivo 52, rústico e sem rejunte. Cinzelado (`chiseled_sulfur`): cobogó 31 casado com os tijolos. Polido (`polished_sulfur`): padrão dos polidos, manchas a 25%. Potente (`potent_sulfur`, base do gêiser): bem poroso.

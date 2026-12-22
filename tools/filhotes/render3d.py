@@ -1,0 +1,52 @@
+"""Mostra um bicho em 3D a partir do molde (caixas: origem, tamanho, uv, pivo+rotacao em X)."""
+import numpy as np
+from PIL import Image, ImageDraw
+
+def faces(c):
+    (x0,y0,z0),(w,h,d),(u,v)=c['o'],c['s'],c['uv']; xt,yt,zt=x0+w,y0+h,z0+d
+    P=lambda x,y,z:np.array([x,y,z],float)
+    F=[((u+d,v+d),(w,h),P(x0,yt,z0),P(1,0,0),P(0,-1,0),P(0,0,-1)),
+       ((u,v+d),(d,h),P(x0,yt,zt),P(0,0,-1),P(0,-1,0),P(-1,0,0)),
+       ((u+d+w,v+d),(d,h),P(xt,yt,z0),P(0,0,1),P(0,-1,0),P(1,0,0)),
+       ((u+2*d+w,v+d),(w,h),P(xt,yt,zt),P(-1,0,0),P(0,-1,0),P(0,0,1)),
+       ((u+d,v),(w,d),P(x0,yt,zt),P(1,0,0),P(0,0,-1),P(0,1,0)),
+       ((u+d+w,v),(w,d),P(x0,y0,zt),P(1,0,0),P(0,0,-1),P(0,-1,0))]
+    return [f for f in F if f[1][0] and f[1][1]]
+
+def render(tex, cubos, yaw=35, pitch=22, e=20, luz=True):
+    """yaw 0 = de frente. tex = Image RGBA. Devolve Image RGBA recortada."""
+    t=np.asarray(tex.convert('RGBA')); a,b=np.radians(yaw),np.radians(pitch); q=[]
+    def tela(p):
+        x=p[0]*np.cos(a)-p[2]*np.sin(a); z=p[0]*np.sin(a)+p[2]*np.cos(a)
+        return x*e, -(p[1]*np.cos(b)-z*np.sin(b)*-1*-1)*e if False else (-(p[1]*np.cos(b)+z*np.sin(b))*e), z*np.cos(b)-p[1]*np.sin(b)
+    for c in cubos:
+        def rot(p,vec=False):
+            if 'rot' not in c: return p
+            r=np.radians(c['rot']); k=np.array(c.get('pv',(0,0,0)),float)*(0 if vec else 1); s=p-k
+            return np.array([s[0],s[1]*np.cos(r)+s[2]*np.sin(r),-s[1]*np.sin(r)+s[2]*np.cos(r)])+k
+        px_fecha=not c.get("aberto",False) and 0 not in c["s"]
+        for (u,v),(w,h),o,di,dj,n in faces(c):
+            n=rot(n,True); prof=n[0]*np.sin(a)*np.cos(b)+n[2]*np.cos(a)*np.cos(b)-n[1]*np.sin(b)
+            if prof>=-1e-6 and px_fecha: continue
+            s=(1.0 if n[1]>.5 else .62 if n[1]<-.5 else .90 if abs(n[2])>.5 else .80) if luz else 1
+            for j in range(h):
+                for i in range(w):
+                    if v+j>=t.shape[0] or u+i>=t.shape[1]: continue
+                    px=t[v+j,u+i]
+                    if px[3]<128: continue
+                    k=[tela(rot(o+di*x+dj*y)) for x,y in((i,j),(i+1,j),(i+1,j+1),(i,j+1))]
+                    q.append((np.mean([m[2] for m in k]),[(m[0],m[1]) for m in k],tuple(int(x*s) for x in px[:3])+(255,)))
+    q.sort(key=lambda m:-m[0]); X=[p for m in q for p in m[1]]
+    x0,y0=min(p[0] for p in X),min(p[1] for p in X); x1,y1=max(p[0] for p in X),max(p[1] for p in X)
+    im=Image.new('RGBA',(int(x1-x0)+3,int(y1-y0)+3)); d=ImageDraw.Draw(im)
+    for _,k,cor in q: d.polygon([(round(p[0]-x0)+1,round(p[1]-y0)+1) for p in k],fill=cor)
+    return im
+
+GALINHA_BEBE=[dict(o=(-2,2,-2),s=(4,4,4),uv=(0,0)),dict(o=(-1,3,-3),s=(2,1,1),uv=(10,8)),
+ dict(o=(-1.5,0,.5),s=(1,2,0),uv=(0,2)),dict(o=(-1.5,0,-.5),s=(1,0,1),uv=(0,0)),
+ dict(o=(.5,0,.5),s=(1,2,0),uv=(2,2)),dict(o=(.5,0,-.5),s=(1,0,1),uv=(0,1)),
+ dict(o=(-3,4,-1),s=(1,0,2),uv=(4,8)),dict(o=(2,4,-1),s=(1,0,2),uv=(6,8))]
+GALINHA=[dict(o=(-3,4,-3),s=(6,8,6),uv=(0,9),rot=90,pv=(0,8,0)),dict(o=(-2,9,-6),s=(4,6,3),uv=(0,0)),
+ dict(o=(-1,9,-7),s=(2,2,2),uv=(14,4)),dict(o=(-2,11,-8),s=(4,2,2),uv=(14,0)),
+ dict(o=(-3,0,-2),s=(3,5,3),uv=(26,0),aberto=True),dict(o=(0,0,-2),s=(3,5,3),uv=(26,0),aberto=True),
+ dict(o=(-4,7,-3),s=(1,4,6),uv=(24,13)),dict(o=(3,7,-3),s=(1,4,6),uv=(24,13))]
