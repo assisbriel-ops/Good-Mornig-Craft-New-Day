@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 22/12: porta e alçapão de acácia com ripas claras e escuras, veio comprido e puxador retangular em ferro fosco. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: concreto (16 cores) novo: quase liso, nuances macias sem forma nem direção, pensado na parede montada. 4 variações por cor que encaixam entre si e o jogo sorteia (`*_concrete`, `*_concrete1` a `3`). Mesmas cores; preto 4% mais escuro. Pó sem mudança. Anterior em `alternativos/` (`*_antes_22-12`). Aprovado; falta ver no jogo.
 - 22/12: topo da moldura do portal do End com grão de pedra no buraco do olho. Aprovado; falta ver no jogo. Lateral e fundo (gosma) o Gabriel vai refazer.
 - 22/12: fundo dos arenitos (normal e vermelho) com grão em camadas e rejunte mais suave. Antigos e versão com o rejunte marcado em `alternativos/`. Aprovado; falta ver no jogo.
