@@ -1,13 +1,13 @@
-# Editor de texturas
+# Bancada de Texturas (o editor)
 
-O Gabriel ajusta pixels à mão numa página. Ele diz "abre no editor", edita, clica em **OK, enviar** e diz "pronto". Ninguém baixa nem reenvia arquivo.
+O Gabriel ajusta pixels à mão na Bancada, a página que ele criou para a GM. Ele diz "abre no editor", edita, clica em **OK, enviar** e diz "pronto". Ninguém baixa nem reenvia arquivo.
 
-- **Link:** https://claude.ai/artifact/9gPDHDT2SuHao9mqqcjWvQ (particular, só ele abre)
-- **Slug:** `4648ce05-2f67-4c27-9081-70da2d617ced`
+- **Link:** https://claude.ai/artifact/7HTeLxrUXsvaRZJwFXSw7K (particular, só ele abre)
+- **Slug:** `32e326f2-ff73-4a37-ba06-df5e156eeb8e`
 - **Sessão atual:** está sempre no próprio banco, em `editor/sessao` (campos `id`, `chat`, `criadoEm`). Não copiar para cá, porque ela muda a cada envio.
 - **Histórico das sessões:** `/mnt/project-files/editor/<sessao>/` guarda a base, a editada e o antes e depois.
-- **Código da página:** `docs/editor/pagina.html`. **Ferramenta:** `tools/editor.py`.
-- O artefato "Editor de pixel art" atende outro projeto. Não gravar nada lá.
+- **Código da página:** `docs/bancada/pagina.html`. **Ferramenta:** `tools/editor.py`.
+- Não usar: "Editor de texturas GM" (cópia aposentada em 22/12) e "Editor de pixel art" (atende outro projeto).
 
 Ferramentas do conector `claude-artifacts`: `db_get`, `db_list`, `db_write_files`.
 
@@ -33,12 +33,13 @@ Ferramentas do conector `claude-artifacts`: `db_get`, `db_list`, `db_write_files
 - Uma sessão por vez, e cada envio usa um `id` novo. Os envios antigos ficam guardados por sessão, então trocar não apaga nada.
 - Se ele tiver edição não enviada, a página avisa antes de trocar e espera ele escolher.
 - Para voltar a uma sessão antiga: gravar de novo o `sessao.json` da pasta dela em `editor/sessao`. A página retoma o que ele já tinha enviado.
-- Atualizar a página sempre no mesmo slug, partindo de `docs/editor/pagina.html`, sem mexer em `editor/sessao`. Atualizar recarrega a página aberta, então só com ele avisado.
-- `escala: 1` vai sempre no item. Sem isso a página pode achar que uma textura de blocos regulares está ampliada e encolher.
-- Imagem que ele abriu do computador volta em `resultados` como PNG inteiro, com item `local-...`. A ferramenta pula essas: perguntar onde ela entra.
+- Atualizar a página sempre no mesmo slug, partindo de `docs/bancada/pagina.html`, sem mexer em `editor/sessao`. Atualizar recarrega a página aberta, então só com ele avisado.
+- Cada imagem abre numa aba própria. A aba "Minha mesa" é dele: não passa pelo banco e não se mexe nela.
+- O modo sai sozinho da ferramenta: animação (16 de largura com `.mcmeta`), mob (64x64 ou 64x32 em `entity/`) ou bloco (qualquer outro tamanho). Tamanho e número de quadros são fixos na aba.
+- Volta só o que está dentro do contorno da imagem, com as camadas visíveis juntas. O que ele deixar em volta, como blocos vizinhos, não volta.
 
 ## Formato no banco
 
-- `editor/sessao`: `{id, chat, criadoEm, itens: [{id, nome, escala, png}]}`, com `png` em base64. Limite de 256 KiB por envio.
+- `editor/sessao`: `{id, chat, criadoEm, itens: [{id, nome, arquivo, modo, ticks, molde, png}]}`, com `png` em base64. `ticks` só em animação, `molde` (`humano` ou `aldeao`) só em mob. Limite de 256 KiB por envio.
 - `resultados/<sessao>__<item>`: `{sessao, item, w, h, alterados, diff: [[x, y, "rrggbbaa"], ...], png, enviadoEm}`. Acima de 3.000 pixels, `diff` é nulo e `png` traz a imagem inteira.
 - `editor/retorno`: aviso do último envio, `{sessao, itens, enviadoEm}`.

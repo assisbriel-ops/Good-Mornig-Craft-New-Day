@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Editor de texturas: prepara as imagens para o editor e aplica o que voltou.
+"""Bancada de Texturas: prepara as imagens para a bancada e aplica o que voltou.
 Protocolo completo em docs/editor.md.
 
   python3 tools/editor.py abrir --chat ajustes-1 caminho/a.png [caminho/b.png ...]
@@ -12,7 +12,7 @@ from PIL import Image
 
 PASTA = Path('/mnt/project-files/editor')
 REPO = Path(__file__).resolve().parent.parent
-NEON = {'ff0000', 'ffff00', '0000ff', '00ff00', 'ff8000', 'ff00ff'}  # marcadores do editor
+NEON = {'ff0000', 'ffff00', '0000ff', '00ff00', 'ff8000', 'ff00ff'}  # marcadores da bancada
 LIMITE = 250_000  # o banco aceita até 256 KiB por documento
 
 
@@ -28,6 +28,23 @@ def png(a):
 
 def limpo(t):
     return re.sub(r'[^\w-]', '_', t)
+
+
+def como_abrir(p, w, h):
+    """Diz à Bancada em que modo a imagem entra: bloco, animacao ou mob."""
+    m = p.with_name(p.name + '.mcmeta')
+    if w == 16 and h % 16 == 0 and h > 16 and m.exists():
+        an = json.loads(m.read_text()).get('animation')
+        if an is not None and an.get('width', 16) == 16 and an.get('height', 16) == 16:
+            return {'modo': 'animacao', 'ticks': int(an.get('frametime', 1))}
+    if 'entity' in p.parts and (w, h) in ((64, 64), (64, 32)):
+        c = '/'.join(p.parts[p.parts.index('entity') + 1:])
+        if re.match(r'(villager/|illager/|zombie/zombie_villager|zombie_villager/|wandering_trader)', c) and h == 64:
+            return {'modo': 'mob', 'molde': 'aldeao'}
+        if re.match(r'(player/|zombie/|skeleton/)', c):
+            return {'modo': 'mob', 'molde': 'humano'}
+        return {'modo': 'mob'}
+    return {'modo': 'bloco'}
 
 
 def abrir(a):
@@ -50,8 +67,7 @@ def abrir(a):
         vistos.add(i)
         dados = png(arr)
         origem = str(p.relative_to(REPO)) if p.is_relative_to(REPO) else str(p)
-        # escala 1 fixa: sem isso o editor pode achar que a textura está ampliada e encolher
-        itens.append({'id': i, 'nome': f'{p.stem} ({arr.shape[1]}x{arr.shape[0]})', 'escala': 1,
+        itens.append({'id': i, 'nome': i, 'arquivo': p.stem, **como_abrir(p, arr.shape[1], arr.shape[0]),
                       'png': base64.b64encode(dados).decode()})
         guia.append({'id': i, 'origem': origem, 'escala': a.escala, 'dados': dados})
     doc = json.dumps({'id': sessao, 'chat': a.chat, 'criadoEm': agora.isoformat(), 'itens': itens}, ensure_ascii=False)
@@ -98,7 +114,7 @@ def aplicar(a):
                 continue
             i = r['item']
             if i not in guia:
-                print(f'{i}: aberta do computador do Gabriel, não faz parte da sessão. Pulei.')
+                print(f'{i}: não faz parte da sessão. Pulei.')
                 continue
             base = ler(d / f'{i}.base.png')
             h, w = base.shape[:2]

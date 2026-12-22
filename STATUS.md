@@ -251,7 +251,6 @@
 - **Câmaras de provação (08/12):** gerador da provação (comum e sinistro) no par do cofre; chave sinistra com a fita amarela; fita também no efeito do presságio da provação; tijolo de tufo cinzelado: conferir se as cores combinam com o tijolo de tufo.
 - **Pendências de 07/12 (Gabriel):**
   - Sculk: ajustar/colocar animação nas peças.
-  - Editor de textura direto do repositório, para o Gabriel fazer polimentos e detalhes pequenos ele mesmo.
   - Porco do Nether (hoglin) próprio: hoje é o da Jolicraft recolorido.
   - Zoglin (porco do Nether zumbi): conferir a orelha.
   - Água do cânone (vanilla) no pacote.
