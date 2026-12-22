@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 22/12: arenitos cinzelados (claro e vermelho) com nuance de camadas de areia; porta de pinheiro com veio suave e argola em ferro fosco. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: cercas de 8 madeiras com textura própria, recortada da tábua: poste sem emenda em pé, rejunte alinhado às travessas e uma divisão por travessa. Mesmas cores. Carmesim, distorcido e bambu não mudam. Aprovado; falta ver no jogo e o portão.
 - 22/12: alçapão de cerejeira (tatami) com a palha variando de leve em cada fio e a faixa vinho sem lado escuro. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: arbusto vermelho do outono (26.3, `red_shrub`, em `proximas/26.3/`): desenho do Gabriel (`prototipos/plantas/arbusto_selva_66`) no vermelho da folha de choupo, sem madeira. Aprovado; falta ver no jogo. Também guardadas em `prototipos/plantas/` 4 folhagens de que ele gostou: costela-de-adão, espada-de-são-jorge, ginkgo e bonsai nuvem.
