@@ -1,0 +1,162 @@
+#!/usr/bin/env python3
+"""Editor de texturas: prepara as imagens para o editor e aplica o que voltou.
+Protocolo completo em docs/editor.md.
+
+  python3 tools/editor.py abrir --chat ajustes-1 caminho/a.png [caminho/b.png ...]
+  python3 tools/editor.py aplicar <sessao> resultado.json [resultado2.json ...]
+"""
+import argparse, base64, datetime, io, json, re, sys
+from pathlib import Path
+import numpy as np
+from PIL import Image
+
+PASTA = Path('/mnt/project-files/editor')
+REPO = Path(__file__).resolve().parent.parent
+NEON = {'ff0000', 'ffff00', '0000ff', '00ff00', 'ff8000', 'ff00ff'}  # marcadores do editor
+LIMITE = 250_000  # o banco aceita até 256 KiB por documento
+
+
+def ler(p):
+    return np.array(Image.open(p).convert('RGBA'))
+
+
+def png(a):
+    b = io.BytesIO()
+    Image.fromarray(a, 'RGBA').save(b, 'PNG')  # sai limpo, sem metadados
+    return b.getvalue()
+
+
+def limpo(t):
+    return re.sub(r'[^\w-]', '_', t)
+
+
+def abrir(a):
+    agora = datetime.datetime.now(datetime.timezone.utc)
+    sessao = limpo(a.chat) + '-' + agora.strftime('%Y%m%d-%H%M%S')
+    itens, guia, vistos = [], [], set()
+    for c in a.imagens:
+        p = Path(c).resolve()
+        arr = ler(p)
+        if a.escala > 1:
+            k = a.escala
+            peq = arr[::k, ::k]
+            if arr.shape[0] % k or arr.shape[1] % k or not np.array_equal(peq.repeat(k, 0).repeat(k, 1), arr):
+                sys.exit(f'{p.name}: não é uma ampliação exata de {k}x. Use a nativa.')
+            arr = peq.copy()
+        i = base = limpo(p.stem)
+        n = 2
+        while i in vistos:
+            i, n = f'{base}-{n}', n + 1
+        vistos.add(i)
+        dados = png(arr)
+        origem = str(p.relative_to(REPO)) if p.is_relative_to(REPO) else str(p)
+        # escala 1 fixa: sem isso o editor pode achar que a textura está ampliada e encolher
+        itens.append({'id': i, 'nome': f'{p.stem} ({arr.shape[1]}x{arr.shape[0]})', 'escala': 1,
+                      'png': base64.b64encode(dados).decode()})
+        guia.append({'id': i, 'origem': origem, 'escala': a.escala, 'dados': dados})
+    doc = json.dumps({'id': sessao, 'chat': a.chat, 'criadoEm': agora.isoformat(), 'itens': itens}, ensure_ascii=False)
+    if len(doc.encode()) > LIMITE:
+        sys.exit('Imagens demais para um envio só. Divida em duas sessões.')
+    d = PASTA / sessao
+    d.mkdir(parents=True)
+    for g in guia:
+        (d / f"{g['id']}.base.png").write_bytes(g.pop('dados'))
+    (d / 'itens.json').write_text(json.dumps(guia, ensure_ascii=False, indent=1))
+    (d / 'sessao.json').write_text(doc)  # para reabrir a mesma sessão depois
+    envio = Path(a.saida or '.').resolve() / f'{sessao}.json'
+    envio.write_text(doc)
+    print('sessao:', sessao)
+    print('gravar em editor/sessao (op set):', envio)
+
+
+def documentos(p):
+    """Aceita o doc puro ou a resposta salva de db_get / db_list."""
+    txt = Path(p).read_text()
+    try:
+        blocos = [json.loads(txt)]
+    except ValueError:
+        blocos = []
+        for l in txt.splitlines():
+            try:
+                blocos.append(json.loads(l))
+            except ValueError:
+                pass
+    for b in blocos:
+        if isinstance(b, dict):
+            b = b.get('data', b)
+            if isinstance(b, dict) and 'item' in b and 'w' in b:
+                yield b
+
+
+def aplicar(a):
+    d = PASTA / a.sessao
+    guia = {g['id']: g for g in json.loads((d / 'itens.json').read_text())}
+    feitos = 0
+    for f in a.resultados:
+        for r in documentos(f):
+            if r.get('sessao') != a.sessao:
+                continue
+            i = r['item']
+            if i not in guia:
+                print(f'{i}: aberta do computador do Gabriel, não faz parte da sessão. Pulei.')
+                continue
+            base = ler(d / f'{i}.base.png')
+            h, w = base.shape[:2]
+            if (r['w'], r['h']) != (w, h):
+                sys.exit(f"{i}: tamanho não bate, base {w}x{h} e resultado {r['w']}x{r['h']}. Nada aplicado.")
+            novo = base.copy()
+            if r.get('diff') is not None:
+                for x, y, c in r['diff']:
+                    if not (0 <= x < w and 0 <= y < h):
+                        sys.exit(f'{i}: pixel fora da imagem ({x}, {y}). Nada aplicado.')
+                    novo[y, x] = list(bytes.fromhex(c))
+            else:
+                novo = ler(io.BytesIO(base64.b64decode(r['png'])))
+                if novo.shape != base.shape:
+                    sys.exit(f'{i}: PNG com tamanho diferente da base. Nada aplicado.')
+                # o navegador arredonda a cor de pixels translúcidos: se a diferença
+                # cabe no arredondamento, vale o pixel da base
+                al = base[..., 3].astype(int)
+                folga = np.where(al > 0, np.where(al < 255, 255 // np.maximum(al, 1) + 1, 0), 255)
+                dif = np.abs(novo[..., :3].astype(int) - base[..., :3]).max(-1)
+                igual = (novo[..., 3] == base[..., 3]) & (dif <= folga)
+                novo[igual] = base[igual]
+            mud = (novo != base).any(-1)
+            neon = [(int(x), int(y), bytes(novo[y, x, :3]).hex()) for y, x in zip(*np.nonzero(mud))
+                    if novo[y, x, 3] and bytes(novo[y, x, :3]).hex() in NEON]
+            (d / f'{i}.editada.png').write_bytes(png(novo))
+            k = max(1, min(24, 512 // max(w, h)))
+            vao = 24
+            pr = Image.new('RGBA', (w * k * 2 + vao * 3, h * k + vao * 2), (120, 120, 120, 255))
+            for n, m in enumerate((base, novo)):
+                g = Image.fromarray(m, 'RGBA').resize((w * k, h * k), Image.NEAREST)
+                pr.alpha_composite(g, (vao + n * (w * k + vao), vao))
+            pr.save(d / f'{i}.antes-depois.png')
+            print(f'{i}: {int(mud.sum())} pixels mudaram. Origem: {guia[i]["origem"]}')
+            print('  nativa editada:', d / f'{i}.editada.png')
+            print('  antes e depois:', d / f'{i}.antes-depois.png')
+            if neon:
+                print(f'  ATENÇÃO: {len(neon)} pixels em cor neon são marcação, não arte. Não salvar assim:', neon[:12])
+            o = REPO / guia[i]['origem']
+            if guia[i]['escala'] == 1 and o.exists() and not np.array_equal(ler(o), base):
+                print('  ATENÇÃO: a origem mudou depois que a sessão abriu. Conferir antes de salvar por cima.')
+            feitos += 1
+    if not feitos:
+        sys.exit('Nenhum resultado desta sessão nos arquivos.')
+
+
+ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+sp = ap.add_subparsers(required=True)
+p = sp.add_parser('abrir')
+p.add_argument('--chat', required=True)
+p.add_argument('--escala', type=int, default=1, help='se a imagem está ampliada N vezes, volta para a nativa')
+p.add_argument('--saida', help='pasta do json de envio (padrão: pasta atual)')
+p.add_argument('imagens', nargs='+')
+p.set_defaults(f=abrir)
+p = sp.add_parser('aplicar')
+p.add_argument('sessao')
+p.add_argument('resultados', nargs='+')
+p.set_defaults(f=aplicar)
+if __name__ == '__main__':
+    a = ap.parse_args()
+    a.f(a)

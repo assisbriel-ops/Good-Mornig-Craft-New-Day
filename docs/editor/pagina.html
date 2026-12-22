@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Editor de texturas GM</title>
+<meta name="claude:search" content="Editor de texturas do pacote Good Morning Craft: New Day. Editor de pixel art simples no navegador para pequenos ajustes: pincel de 1 pixel com opacidade, linha, balde de tinta com tolerância, borracha, conta-gotas que monta uma paleta, seleção de área com clarear e escurecer, limpar ruído, zoom com a rolagem e comparação antes e depois. As imagens chegam enviadas pelo Claude e o resultado volta para ele com um clique em OK. Tela escura de ferramenta, com a imagem ampliada no centro e painéis laterais.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: oficina quieta, ferramenta que some e deixa a imagem falar
+   IDEA: a mesa de luz do pixel artist: a imagem ampliada no centro, ferramentas nas bordas
+   PICTURE: a própria tela de edição, com grade e xadrez de transparência
+   COLOUR and TYPE: grafite profundo, laranja como acento, turquesa para seleção; Rubik
+   LAYOUT: barra superior com imagens e OK, ferramentas à esquerda, cores à direita, tela no meio */
+:root{color-scheme:light dark;--bg:light-dark(#e9e6e0,#16151c);--panel:light-dark(#f7f5f1,#201f29);--line:light-dark(#d3cec5,#33313f);--ink:light-dark(#231925,#ece8e2);--mute:light-dark(#6a6370,#9b96a3);--acc:#ea9145;--acc2:#55c9cd;--stage:light-dark(#d8d4cc,#0f0e13)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 Rubik,system-ui,sans-serif;overflow:hidden;display:grid;grid-template-rows:auto 1fr auto;user-select:none}
+button{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:8px;min-height:36px;padding:0 12px;cursor:pointer}
+button:hover{border-color:var(--mute)}button:focus-visible,input:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
+button[disabled]{opacity:.4;cursor:default}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 12px;border-bottom:1px solid var(--line);background:var(--panel)}
+header h1{font-size:16px;font-weight:700;margin:0 8px 0 0;white-space:nowrap}
+#nome{color:var(--mute);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:32ch}
+#thumbs{display:flex;gap:4px;overflow-x:auto;flex:1}
+#thumbs button{min-width:36px;padding:0 8px;position:relative}
+#thumbs button.on{border-color:var(--acc);color:var(--acc);font-weight:700}
+#thumbs button.ed::after{content:"";position:absolute;top:4px;right:4px;width:6px;height:6px;border-radius:50%;background:var(--acc)}
+#ok{background:var(--acc);border-color:var(--acc);color:#231925;font-weight:700;padding:0 18px}
+main{display:grid;grid-template-columns:auto 1fr 230px;min-height:0}
+#tools{display:flex;flex-direction:column;gap:6px;padding:10px 8px;border-right:1px solid var(--line);background:var(--panel);overflow-y:auto}
+#tools button{width:46px;height:46px;padding:0;display:grid;place-items:center;flex:none}
+#tools button.on{background:var(--acc);border-color:var(--acc);color:#231925}
+#tools svg{width:22px;height:22px}
+#tools hr{border:0;border-top:1px solid var(--line);width:100%;margin:4px 0}
+#cmp.on{background:var(--acc2);border-color:var(--acc2);color:#10223a}
+#stage{position:relative;background:var(--stage);overflow:hidden;touch-action:none}
+#cv{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair}
+#stage.pan #cv{cursor:grab}#stage.panning #cv{cursor:grabbing}
+#empty{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px;color:var(--mute)}
+#empty b{display:block;color:var(--ink);font-size:20px;margin-bottom:6px}
+#tag{position:absolute;left:12px;top:12px;background:var(--acc2);color:#10223a;font-weight:700;padding:4px 10px;border-radius:6px;display:none}
+aside{border-left:1px solid var(--line);background:var(--panel);padding:12px;overflow-y:auto;display:flex;flex-direction:column;gap:14px}
+aside h2{font-size:13px;font-weight:500;color:var(--mute);margin:0 0 6px}
+.cur{display:flex;gap:8px;align-items:center}
+#sw{width:44px;height:44px;border-radius:8px;border:1px solid var(--line);position:relative;overflow:hidden;flex:none}
+#sw input{position:absolute;inset:-8px;width:60px;height:60px;border:0;padding:0;cursor:pointer;opacity:0}
+#hex{width:100%;font:15px ui-monospace,monospace;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.pal{display:grid;grid-template-columns:repeat(8,1fr);gap:3px}
+.pal i{aspect-ratio:1;border-radius:3px;cursor:pointer;border:1px solid rgba(0,0,0,.25)}
+.pal i:hover{outline:2px solid var(--ink);outline-offset:1px}
+.pal i.on{outline:2px solid var(--acc);outline-offset:1px}
+.pal .vazio{grid-column:1/-1;font-size:13px;color:var(--mute)}
+.row{display:flex;gap:6px;flex-wrap:wrap}
+.row button{min-height:32px;font-size:13px;padding:0 10px}
+input[type=range]{width:100%;accent-color:var(--acc)}
+small,.hint{font-size:13px;color:var(--mute)}
+footer{display:flex;gap:16px;flex-wrap:wrap;align-items:center;padding:6px 12px;border-top:1px solid var(--line);background:var(--panel);font-size:13px;color:var(--mute)}
+footer b{color:var(--ink);font-weight:500}
+#toast{position:fixed;left:50%;bottom:48px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;max-width:90vw;display:none;z-index:9}
+#banner{display:none;gap:10px;align-items:center;background:var(--acc2);color:#10223a;padding:6px 12px}
+#banner button{min-height:30px;background:#fff;color:#10223a;border:0}
+@media(max-width:760px){main{grid-template-columns:auto 1fr}aside{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Editor de texturas GM</h1>
+  <button id="prev" title="Imagem anterior (← quando não há seleção)">‹</button>
+  <div id="thumbs"></div>
+  <button id="next" title="Próxima imagem (→ quando não há seleção)">›</button>
+  <span id="nome"></span>
+  <label class="hint" style="display:flex;gap:6px;align-items:center;cursor:pointer"><input type="file" id="abrir" accept="image/png,image/gif,image/webp" hidden><span style="text-decoration:underline">abrir do computador</span></label>
+  <button id="ok" title="Envia as imagens alteradas para o Claude">OK, enviar</button>
+</header>
+<div id="banner"><span>O Claude mandou novas imagens.</span><button id="carregar">Carregar agora</button><span class="hint" style="color:#10223a">(as alterações não enviadas serão descartadas)</span></div>
+<main>
+  <nav id="tools">
+    <button data-t="pincel" class="on" title="Pincel 1 px (B)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 18h4v2H4zM6 14h4v4H6zM8 12l10-9 3 3-9 10z"/></svg></button>
+    <button data-t="linha" title="Linha 1 px (L) — segure e arraste; Shift trava na horizontal/vertical"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 19h2v2H3zM5 17h2v2H5zM7 15h2v2H7zM9 13h2v2H9zM11 11h2v2h-2zM13 9h2v2h-2zM15 7h2v2h-2zM17 5h2v2h-2zM19 3h2v2h-2z"/></svg></button>
+    <button data-t="balde" title="Balde de tinta (G) — pinta a área ligada pelos lados; encostar só pelo canto é barreira"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 3l8 8-6 6-8-8 1-1-2-2 1.5-1.5 2 2zM6 9l6 6 3.5-3.5H6.5z"/><path d="M19 14s2 2.4 2 3.6a2 2 0 0 1-4 0c0-1.2 2-3.6 2-3.6z"/></svg></button>
+    <button data-t="borracha" title="Borracha (X) — clique com o botão direito também apaga"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 3l7 7-9 9H7l-4-4zM5 15l3 3h3l2-2-5-5z"/><path d="M12 19h9v2h-9z"/></svg></button>
+    <button data-t="conta" title="Conta-gotas (I) ou Alt + clique: guarda a cor em Minhas cores e volta para pincel, linha ou balde"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17 2l5 5-3 3 1 1-2 2-1-1-8 8H5v-4l8-8-1-1 2-2 1 1zM7 16v2h2l7-7-2-2z"/></svg></button>
+    <button data-t="selecao" title="Selecionar (M): clique pega um quadradinho, arraste pega uma área. Arraste por dentro ou use as setas para mover (Shift anda 10). Ctrl+C copia, Ctrl+X recorta, Ctrl+V cola. Enter fixa, Esc tira a seleção"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="3 2"><rect x="4" y="4" width="16" height="16"/></svg></button>
+    <button data-t="ruido" title="Limpar ruído (U) — onde você passa, tons quase iguais viram a cor da área em volta"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="4" height="4" opacity=".45"/><rect x="9" y="5" width="3" height="3" opacity=".7"/><rect x="5" y="10" width="3" height="3" opacity=".6"/><rect x="11" y="11" width="10" height="10" rx="1"/></svg></button>
+    <hr>
+    <button id="undo" title="Desfazer (Ctrl+Z)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 7H4V2M4 7a9 9 0 1 1-1 7"/></svg></button>
+    <button id="redo" title="Refazer (Ctrl+Y)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 7h5V2M20 7a9 9 0 1 0 1 7"/></svg></button>
+    <button id="fit" title="Encaixar na tela (0)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9V3h6M21 9V3h-6M3 15v6h6M21 15v6h-6"/></svg></button>
+    <hr>
+    <button id="cmp" title="Segure para ver o ANTES (ou segure C)"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M11 2h2v20h-2zM3 5h6v2H5v10h4v2H3zM15 5h6v14h-6v-2h4V7h-4z"/></svg></button>
+  </nav>
+  <section id="stage">
+    <canvas id="cv"></canvas>
+    <div id="tag">ANTES</div>
+    <div id="empty"><div><b>Nenhuma imagem aberta</b>Peça ao Claude no chat: “abre no editor”.<br>Ou use “abrir do computador” lá em cima.</div></div>
+  </section>
+  <aside>
+    <div>
+      <h2>Cor atual</h2>
+      <div class="cur"><div id="sw"><input type="color" id="picker" value="#231925"></div><input id="hex" value="231925" maxlength="9" spellcheck="false"></div>
+      <label class="hint" style="display:block;margin-top:8px">Opacidade do pincel: <b id="opV">100</b>%<input type="range" id="op" min="5" max="100" step="5" value="100"></label>
+      <small>Vale para pincel, linha e balde.</small>
+    </div>
+    <div>
+      <h2>Marcadores</h2>
+      <div class="pal" id="marca"></div>
+      <small>Cores neon para marcar áreas e me dizer o que trocar.</small>
+    </div>
+    <div>
+      <h2>Minhas cores</h2>
+      <div class="pal" id="minhas"></div>
+      <div class="row" style="margin-top:6px"><button id="limpar">limpar</button></div>
+      <small>Cada cor pega com o conta-gotas entra aqui. Shift + clique tira uma cor.</small>
+    </div>
+    <div>
+      <h2>Balde de tinta (G)</h2>
+      <label class="hint" style="display:block">Tolerância: <b id="tolV">0</b><input type="range" id="tol" min="0" max="40" value="0"></label>
+      <small>0 pinta só a mesma cor exata. Aumente para engolir tons parecidos. Pixels que se tocam só pelo canto não deixam a tinta passar.</small>
+    </div>
+    <div>
+      <h2>Seleção (M)</h2>
+      <small>Clique pega um quadradinho só; arraste pega uma área. Para mover, arraste por dentro dela ou use as setas (Shift anda 10). Ctrl+C copia, Ctrl+X recorta e Ctrl+V cola no mesmo lugar, pronto para arrastar, inclusive em outra imagem. Enter fixa, Esc tira a seleção, Ctrl+Z desfaz o movimento inteiro.</small>
+    </div>
+    <div>
+      <h2>Clarear e escurecer (Q / E)</h2>
+      <small>Selecione uma área (M) e aperte Q para escurecer ou E para clarear. Muda só o valor tonal: matiz, saturação e temperatura ficam. É reversível: clarear e depois escurecer o mesmo tanto volta exatamente à cor de antes. Shift + Q/E dá um passo maior.</small>
+      <label class="hint" style="display:block;margin-top:6px">Sensibilidade do passo: <b id="tomV">2,5</b><input type="range" id="tomP" min="0.5" max="6" step="0.5" value="2.5"></label>
+      <small>Para a esquerda, passos mais finos; para a direita, mais fortes.</small>
+    </div>
+    <div>
+      <h2>Limpar ruído (U)</h2>
+      <label class="hint" style="display:block">Tamanho do pincel: <b id="rTamV">3</b> px<input type="range" id="rTam" min="1" max="9" step="2" value="3"></label>
+      <label class="hint" style="display:block">Força: <b id="rForV">6</b><input type="range" id="rFor" min="2" max="20" value="6"></label>
+      <small>Só junta tons parecidos. Força baixa preserva brilho, linhas e textura; passe de novo para limpar mais. Ctrl+Z desfaz.</small>
+    </div>
+    <div><h2>Cores desta imagem</h2><div class="pal" id="daimg"></div></div>
+  </aside>
+</main>
+<footer>
+  <span>Posição <b id="pos">–</b></span><span>Zoom <b id="zm">–</b></span><span>Tamanho <b id="tam">–</b></span>
+  <span style="margin-left:auto">Rolagem: zoom · Botão direito: clique apaga, arrastar move · Espaço + arrastar: mover · Alt + clique: pegar cor · Seleção: setas movem, Ctrl+C / Ctrl+V</span>
+</footer>
+<div id="toast"></div>
+<script>
+{
+const $=id=>document.getElementById(id);
+const cv=$("cv"),ctx=cv.getContext("2d"),stage=$("stage");
+let items=[],idx=-1,tool="pincel",prevTool="pincel",color=0,cmp=false,space=false,opac=1,tol=0;
+let sessaoId=null,pendente=null,db=null,files=null,minhas=[];
+let drag=null,hover=null;
+
+// ---- cores: uint32 little-endian (r | g<<8 | b<<16 | a<<24)
+const toU=(r,g,b,a=255)=>(r|g<<8|b<<16|a<<24)>>>0;
+const fromHex=h=>{h=h.replace("#","");if(h.length===3)h=[...h].map(c=>c+c).join("");if(!/^[0-9a-f]{6}([0-9a-f]{2})?$/i.test(h))return null;const n=i=>parseInt(h.slice(i,i+2),16);return toU(n(0),n(2),n(4),h.length===8?n(6):255)};
+const hex6=v=>[v&255,v>>8&255,v>>16&255].map(n=>n.toString(16).padStart(2,"0")).join("");
+const hex8=v=>hex6(v)+(v>>>24).toString(16).padStart(2,"0");
+const toast=(t,ms=3500)=>{const e=$("toast");e.textContent=t;e.style.display="block";clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display="none",ms)};
+
+function setColor(v){if((v>>>24)===0)return;color=(v|0xff000000)>>>0;$("hex").value=hex6(color);$("picker").value="#"+hex6(color);$("sw").style.background="#"+hex6(color);markPal()}
+// cor do pincel sobre o pixel de baixo, com a opacidade escolhida
+function blend(base){if(opac>=1)return color;const a=opac,bA=(base>>>24)/255,oA=a+bA*(1-a);if(oA<=0)return 0;
+  const ch=s=>Math.round(((color>>s&255)*a+(base>>s&255)*bA*(1-a))/oA);return toU(ch(0),ch(8),ch(16),Math.round(oA*255))}
+
+// ---- paletas
+function swatches(el,list,removable){
+  el.innerHTML=list.length?list.map(h=>`<i data-h="${h}" style="background:#${h}" title="#${h}"></i>`).join(""):`<span class="vazio">${removable?"Vazia. Use o conta-gotas (I ou Alt + clique) para juntar cores.":"–"}</span>`;
+}
+function markPal(){const h=hex6(color);document.querySelectorAll(".pal i").forEach(i=>i.classList.toggle("on",i.dataset.h===h))}
+swatches($("marca"),["ff0000","ffff00","0000ff","00ff00","ff8000","ff00ff"]);
+for(const id of["minhas","daimg","marca"])$(id).addEventListener("click",e=>{const h=e.target.dataset&&e.target.dataset.h;if(!h)return;
+  if(id==="minhas"&&e.shiftKey){minhas=minhas.filter(x=>x!==h);drawMinhas();return}
+  setColor(fromHex(h))});
+function drawMinhas(){swatches($("minhas"),minhas,true);markPal()}
+drawMinhas();setColor(fromHex("231925"));
+function guardar(v){const h=hex6(v);if(!minhas.includes(h)){minhas.push(h);drawMinhas()}}
+$("limpar").onclick=()=>{minhas=[];drawMinhas()};
+$("picker").oninput=e=>setColor(fromHex(e.target.value));
+$("hex").onchange=e=>{const v=fromHex(e.target.value.trim());if(v!=null)setColor(v);else $("hex").value=hex6(color)};
+$("op").oninput=e=>{opac=+e.target.value/100;$("opV").textContent=e.target.value};
+$("tol").oninput=e=>{tol=+e.target.value;$("tolV").textContent=tol};
+let tomPasso=0.025;$("tomP").oninput=e=>{tomPasso=+e.target.value/100;$("tomV").textContent=String(e.target.value).replace(".",",")};
+
+// ---- imagens
+function detectScale(d,w,h){
+  const u=new Uint32Array(d.buffer);
+  for(let k=Math.min(64,w,h);k>=2;k--){if(w%k||h%k)continue;let ok=true;
+    for(let y=0;y<h&&ok;y++){const by=y-y%k;for(let x=0;x<w;x++){if(u[y*w+x]!==u[by*w+x-x%k]){ok=false;break}}}
+    if(ok)return k}
+  return 1}
+async function decode(blob){const bm=await createImageBitmap(blob);const c=document.createElement("canvas");c.width=bm.width;c.height=bm.height;const g=c.getContext("2d");g.drawImage(bm,0,0);return g.getImageData(0,0,c.width,c.height)}
+function makeItem(meta,img){
+  const W=img.width,H=img.height;const k=meta.escala||detectScale(img.data,W,H);
+  const w=Math.floor(W/k),h=Math.floor(H/k);const src=new Uint32Array(img.data.buffer);const o=Math.floor(k/2);
+  const orig=new Uint32Array(w*h);for(let y=0;y<h;y++)for(let x=0;x<w;x++)orig[y*w+x]=src[(y*k+(meta.escala?o:0))*W+x*k+(meta.escala?o:0)];
+  const cur=orig.slice();const mk=()=>{const c=document.createElement("canvas");c.width=w;c.height=h;return c};
+  const it={meta,w,h,k,W,H,orig,cur,undo:[],redo:[],view:null,cOrig:mk(),cCur:mk(),enviado:null,sel:null};
+  it.cOrig.getContext("2d").putImageData(new ImageData(new Uint8ClampedArray(orig.buffer.slice(0)),w,h),0,0);
+  const cnt=new Map();for(const v of orig)if(v>>>24)cnt.set(v,(cnt.get(v)||0)+1);
+  it.cores=[...cnt].sort((a,b)=>b[1]-a[1]).slice(0,48).map(e=>hex6(e[0]));
+  refresh(it);return it}
+function refresh(it){it.cCur.getContext("2d").putImageData(new ImageData(new Uint8ClampedArray(it.cur.buffer.slice(0)),it.w,it.h),0,0)}
+const b64ToBlob=s=>{s=s.replace(/^data:[^,]*,/,"");const b=atob(s),a=new Uint8Array(b.length);for(let i=0;i<b.length;i++)a[i]=b.charCodeAt(i);return new Blob([a],{type:"image/png"})};
+async function loadMeta(m){
+  let blob;
+  if(m.png)blob=b64ToBlob(m.png);
+  else if(m.path){if(!files)throw new Error("sem acesso aos arquivos do projeto");
+    let r;try{r=await files.read(m.path)}catch(e){if(e&&e.code==="not_found"){await new Promise(z=>setTimeout(z,2500));r=await files.read(m.path)}else throw e}
+    blob=new Blob([r.bytes],{type:"image/png"})}
+  else throw new Error("item sem imagem");
+  return makeItem(m,await decode(blob))}
+async function loadSessao(s){
+  sessaoId=s.id;pendente=null;$("banner").style.display="none";
+  items=[];idx=-1;render();$("empty").innerHTML="<div><b>Carregando imagens…</b></div>";$("empty").style.display="grid";
+  const lista=Array.isArray(s.itens)?s.itens:[];const erros=[];
+  let retomadas=0;
+  for(const m of lista){try{const it=await loadMeta(m);items.push(it);if(await aplicarSalvo(it))retomadas++}catch(e){erros.push(String(m.nome||m.path||m.id)+": "+(e.message||e.code||e))}}
+  if(erros.length)toast("Não abriu: "+erros.join(" · "),8000);
+  else if(retomadas)toast(`Retomei o que você já tinha enviado (${retomadas} ${retomadas>1?"imagens":"imagem"}). Segure C para ver o original.`,6000);
+  if(!items.length){$("empty").innerHTML="<div><b>Nenhuma imagem aberta</b>Peça ao Claude no chat: “abre no editor”.</div>";return}
+  go(0)}
+// retoma o que já foi enviado nesta mesma sessão (resultados/<sessao>__<item>), para não perder edição ao recarregar
+async function aplicarSalvo(it){if(!db||!sessaoId)return false;const id=(sessaoId+"__"+String(it.meta.id||"x")).replace(/[^\w-]/g,"_");
+  let snap;try{snap=await db.doc("resultados/"+id).get()}catch(e){return false}
+  if(!snap||!snap.exists)return false;const r=snap.data();if(!r||r.w!==it.w||r.h!==it.h)return false;
+  if(Array.isArray(r.diff)){for(const d of r.diff){if(!Array.isArray(d))continue;const[x,y,h]=d;const v=fromHex(String(h));if(v!=null&&x>=0&&y>=0&&x<it.w&&y<it.h)it.cur[y*it.w+x]=v}}
+  else if(r.png){const img=await decode(b64ToBlob(r.png));if(img.width!==it.w||img.height!==it.h)return false;it.cur.set(new Uint32Array(img.data.buffer))}
+  else return false;
+  refresh(it);it.enviado=it.cur.slice();return true}
+function go(i){if(!items.length)return;if(items[idx])ancorar(items[idx]);idx=(i+items.length)%items.length;const it=items[idx];$("empty").style.display="none";
+  if(!it.view)fit();swatches($("daimg"),it.cores);markPal();
+  $("nome").textContent=it.meta.nome||it.meta.path||"";$("tam").textContent=`${it.w}×${it.h}`+(it.k>1?` (×${it.k} no arquivo)`:"");
+  thumbs();render()}
+const sujo=it=>{const b=it.enviado||it.orig;return it.cur.some((v,i)=>v!==b[i])};
+function thumbs(){$("thumbs").innerHTML=items.map((it,i)=>`<button data-i="${i}" class="${i===idx?"on":""} ${edits(it)?"ed":""}" title="">${i+1}</button>`).join("");
+  [...$("thumbs").children].forEach((b,i)=>b.title=items[i].meta.nome||items[i].meta.path||"");
+  $("prev").disabled=$("next").disabled=items.length<2}
+$("thumbs").onclick=e=>{const i=e.target.dataset.i;if(i!=null)go(+i)};
+$("prev").onclick=()=>go(idx-1);$("next").onclick=()=>go(idx+1);
+function edits(it){let n=0;for(let i=0;i<it.cur.length;i++)if(it.cur[i]!==it.orig[i])n++;return n}
+
+// ---- vista
+function size(){const r=stage.getBoundingClientRect(),d=devicePixelRatio||1;cv.width=Math.round(r.width*d);cv.height=Math.round(r.height*d);render()}
+const ro=new ResizeObserver(size);ro.observe(stage);
+function fit(){const it=items[idx];if(!it)return;const r=stage.getBoundingClientRect();let z=Math.min((r.width-40)/it.w,(r.height-40)/it.h);if(z>1)z=Math.floor(z);
+  it.view={z,ox:(r.width-it.w*z)/2,oy:(r.height-it.h*z)/2};render()}
+$("fit").onclick=fit;
+let chk;function checker(){if(chk)return chk;const c=document.createElement("canvas");c.width=c.height=16;const g=c.getContext("2d");g.fillStyle="#cfcfcf";g.fillRect(0,0,16,16);g.fillStyle="#9e9e9e";g.fillRect(0,0,8,8);g.fillRect(8,8,8,8);return chk=ctx.createPattern(c,"repeat")}
+let raf=0;function render(){if(!raf)raf=requestAnimationFrame(draw)}
+function draw(){raf=0;const d=devicePixelRatio||1;ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,cv.width,cv.height);
+  const it=items[idx];$("tag").style.display=cmp&&it?"block":"none";if(!it||!it.view)return;
+  const {z,ox,oy}=it.view;ctx.setTransform(d,0,0,d,0,0);
+  ctx.fillStyle=checker();ctx.fillRect(ox,oy,it.w*z,it.h*z);
+  ctx.imageSmoothingEnabled=false;ctx.drawImage(cmp?it.cOrig:it.cCur,ox,oy,it.w*z,it.h*z);
+  if(z>=10){ctx.strokeStyle="rgba(128,128,128,.28)";ctx.lineWidth=1/d;ctx.beginPath();
+    const r=stage.getBoundingClientRect();const x0=Math.max(0,Math.floor(-ox/z)),x1=Math.min(it.w,Math.ceil((r.width-ox)/z)),y0=Math.max(0,Math.floor(-oy/z)),y1=Math.min(it.h,Math.ceil((r.height-oy)/z));
+    for(let x=x0;x<=x1;x++){ctx.moveTo(ox+x*z,oy+y0*z);ctx.lineTo(ox+x*z,oy+y1*z)}for(let y=y0;y<=y1;y++){ctx.moveTo(ox+x0*z,oy+y*z);ctx.lineTo(ox+x1*z,oy+y*z)}ctx.stroke()}
+  const s=it.sel;if(s){ctx.lineWidth=1.5;ctx.setLineDash(it.float?[2,2]:[5,4]);ctx.strokeStyle="#55c9cd";ctx.strokeRect(ox+s.x0*z,oy+s.y0*z,(s.x1-s.x0+1)*z,(s.y1-s.y0+1)*z);ctx.setLineDash([])}
+  if(hover&&!cmp&&hover.x>=0&&hover.y>=0&&hover.x<it.w&&hover.y<it.h){ctx.lineWidth=1.5;ctx.strokeStyle="#ea9145";if(tool==="ruido"){const r=(rTam-1)/2;ctx.setLineDash([4,3]);ctx.strokeRect(ox+(hover.x-r)*z,oy+(hover.y-r)*z,rTam*z,rTam*z);ctx.setLineDash([])}else ctx.strokeRect(ox+hover.x*z,oy+hover.y*z,z,z)}
+  $("zm").textContent="×"+(z>=10?Math.round(z):Math.round(z*10)/10)}
+function px(e){const it=items[idx],r=cv.getBoundingClientRect();return{x:Math.floor((e.clientX-r.left-it.view.ox)/it.view.z),y:Math.floor((e.clientY-r.top-it.view.oy)/it.view.z)}}
+
+// ---- pintura
+let stroke=null;
+const inSel=(it,x,y)=>{const s=it.sel;return !s||(x>=s.x0&&x<=s.x1&&y>=s.y0&&y<=s.y1)};
+// v: cor final, ou "tinta" para pintar com a cor atual e a opacidade (calculada sobre o pixel de antes do traço)
+function setPx(x,y,v){const it=items[idx];if(x<0||y<0||x>=it.w||y>=it.h||!inSel(it,x,y))return;
+  const i=y*it.w+x;const base=stroke.has(i)?stroke.get(i):it.cur[i];if(v==="tinta")v=blend(base);
+  if(it.cur[i]===v)return;if(!stroke.has(i))stroke.set(i,it.cur[i]);it.cur[i]=v}
+function walk(a,b,fn){let x0=a.x,y0=a.y;const dx=Math.abs(b.x-x0),dy=-Math.abs(b.y-y0),sx=x0<b.x?1:-1,sy=y0<b.y?1:-1;let e=dx+dy;
+  for(;;){fn({x:x0,y:y0});if(x0===b.x&&y0===b.y)break;const e2=2*e;if(e2>=dy){e+=dy;x0+=sx}if(e2<=dx){e+=dx;y0+=sy}}}
+const line=(a,b,v)=>walk(a,b,p=>setPx(p.x,p.y,v));
+function endStroke(){const it=items[idx];if(stroke&&stroke.size){const ch=[];for(const[i,b]of stroke)if(it.cur[i]!==b)ch.push([i,b,it.cur[i]]);if(ch.length){it.undo.push(ch);it.redo=[];thumbs()}}stroke=null;refresh(it);render()}
+function hist(from,to,k){const it=items[idx];if(it)ancorar(it);if(!it||!it[from].length)return;const ch=it[from].pop();for(const c of ch)it.cur[c[0]]=c[k];it[to].push(ch);refresh(it);thumbs();render()}
+$("undo").onclick=()=>hist("undo","redo",1);$("redo").onclick=()=>hist("redo","undo",2);
+function apagarSel(){const it=items[idx];if(!it||!it.sel)return;ancorar(it);if(!it.sel)return;stroke=new Map();const s=it.sel;for(let y=s.y0;y<=s.y1;y++)for(let x=s.x0;x<=s.x1;x++)setPx(x,y,0);endStroke()}
+
+// ---- seleção flutuante: mover, copiar, colar
+// lift recorta o conteúdo da seleção; stamp redesenha na nova posição; ancorar fixa tudo como um único passo de desfazer
+let clip=null;
+function lift(it){if(it.float||!it.sel)return;const s=it.sel,w=s.x1-s.x0+1,h=s.y1-s.y0+1,data=new Uint32Array(w*h),pre=it.cur.slice(),base=it.cur.slice();
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++){const X=s.x0+x,Y=s.y0+y;if(X<0||Y<0||X>=it.w||Y>=it.h)continue;const i=Y*it.w+X;data[y*w+x]=it.cur[i];base[i]=0}
+  it.float={w,h,data,x:s.x0,y:s.y0,pre,base}}
+function stamp(it){const f=it.float;it.cur.set(f.base);
+  for(let y=0;y<f.h;y++)for(let x=0;x<f.w;x++){const X=f.x+x,Y=f.y+y;if(X<0||Y<0||X>=it.w||Y>=it.h)continue;const v=f.data[y*f.w+x];if(v>>>24)it.cur[Y*it.w+X]=v}
+  it.sel={x0:f.x,y0:f.y,x1:f.x+f.w-1,y1:f.y+f.h-1};refresh(it);render()}
+function ancorar(it){if(!it||!it.float)return;const f=it.float;it.float=null;const ch=[];
+  for(let i=0;i<it.cur.length;i++)if(it.cur[i]!==f.pre[i])ch.push([i,f.pre[i],it.cur[i]]);if(ch.length){it.undo.push(ch);it.redo=[]}
+  const s=it.sel;if(s){s.x0=Math.max(0,s.x0);s.y0=Math.max(0,s.y0);s.x1=Math.min(it.w-1,s.x1);s.y1=Math.min(it.h-1,s.y1);if(s.x0>s.x1||s.y0>s.y1)it.sel=null}
+  thumbs();render()}
+function moverSel(dx,dy){const it=items[idx];if(!it||!it.sel)return;if(!it.float)lift(it);it.float.x+=dx;it.float.y+=dy;stamp(it)}
+function copiar(){const it=items[idx];if(!it||!it.sel){toast("Selecione primeiro (M).");return false}
+  if(it.float){const f=it.float;clip={w:f.w,h:f.h,data:f.data.slice(),x:f.x,y:f.y}}
+  else{const s=it.sel,w=s.x1-s.x0+1,h=s.y1-s.y0+1,data=new Uint32Array(w*h);for(let y=0;y<h;y++)for(let x=0;x<w;x++)data[y*w+x]=it.cur[(s.y0+y)*it.w+s.x0+x];clip={w,h,data,x:s.x0,y:s.y0}}
+  toast(`Copiado ${clip.w}×${clip.h}.`,1800);return true}
+function recortar(){if(!copiar())return;const it=items[idx];if(it.float){it.float.data.fill(0);stamp(it);ancorar(it)}else apagarSel()}
+function colar(){const it=items[idx];if(!it)return;if(!clip){toast("Nada copiado ainda. Selecione e aperte Ctrl+C.");return}ancorar(it);
+  const x=Math.max(0,Math.min(clip.x,it.w-clip.w)),y=Math.max(0,Math.min(clip.y,it.h-clip.h));
+  it.float={w:clip.w,h:clip.h,data:clip.data.slice(),x,y,pre:it.cur.slice(),base:it.cur.slice()};setTool("selecao");stamp(it);
+  toast("Colado. Arraste ou use as setas; Enter fixa.",2500)}
+const dentroSel=(it,p)=>{const s=it.sel;return s&&p.x>=s.x0&&p.x<=s.x1&&p.y>=s.y0&&p.y<=s.y1};
+
+// ---- cor em Lab (para ruído, balde e tom)
+const labC=new Map();
+function lab(v){let L=labC.get(v);if(L)return L;const f=c=>{c/=255;return c>0.04045?Math.pow((c+0.055)/1.055,2.4):c/12.92};const r=f(v&255),g=f(v>>8&255),b=f(v>>16&255);
+  const h=t=>t>0.008856?Math.cbrt(t):7.787*t+16/116;const X=h((0.4124*r+0.3576*g+0.1805*b)/0.95047),Y=h(0.2126*r+0.7152*g+0.0722*b),Z=h((0.0193*r+0.1192*g+0.9505*b)/1.08883);
+  L=[116*Y-16,500*(X-Y),200*(Y-Z)];labC.set(v,L);return L}
+function fromLab(L,A,B,alpha){const fy=(L+16)/116,fx=fy+A/500,fz=fy-B/200;const inv=t=>t*t*t>0.008856?t*t*t:(t-16/116)/7.787;
+  const X=0.95047*inv(fx),Y=inv(fy),Z=1.08883*inv(fz);const g=c=>{c=c<=0.0031308?12.92*c:1.055*Math.pow(Math.max(c,0),1/2.4)-0.055;return Math.max(0,Math.min(255,Math.round(c*255)))};
+  return toU(g(3.2406*X-1.5372*Y-0.4986*Z),g(-0.9689*X+1.8758*Y+0.0415*Z),g(0.0557*X-0.2040*Y+1.0570*Z),alpha)}
+const dE=(a,b)=>{const A=lab(a),B=lab(b);return Math.hypot(A[0]-B[0],A[1]-B[1],A[2]-B[2])};
+
+// ---- clarear / escurecer a seleção: só o valor tonal (L do OKLab), matiz e croma fixos
+// Sempre calcula a partir da cor de partida de cada pixel (tomMem), então Q e E se desfazem exatamente.
+// Se a cor clara não cabe no RGB, reduz só o croma (nunca o canal vermelho sozinho, que puxava pro frio).
+const lin=c=>{c/=255;return c>0.04045?Math.pow((c+0.055)/1.055,2.4):c/12.92};
+const gam=c=>c<=0.0031308?12.92*c:1.055*Math.pow(c,1/2.4)-0.055;
+const okC=new Map();
+function okLab(v){let o=okC.get(v);if(o)return o;const r=lin(v&255),g=lin(v>>8&255),b=lin(v>>16&255);
+  const l=Math.cbrt(0.4122214708*r+0.5363325363*g+0.0514459929*b),m=Math.cbrt(0.2119034982*r+0.6806995451*g+0.1073969566*b),s=Math.cbrt(0.0883024619*r+0.2817188376*g+0.6299787005*b);
+  o=[0.2104542553*l+0.7936177850*m-0.0040720468*s,1.9779984951*l-2.4285922050*m+0.4505937099*s,0.0259040371*l+0.7827717662*m-0.8086757660*s];okC.set(v,o);return o}
+function okRGB(L,a,b){const l=(L+0.3963377774*a+0.2158037573*b)**3,m=(L-0.1055613458*a-0.0638541728*b)**3,s=(L-0.0894841775*a-1.2914855480*b)**3;
+  return[4.0767416621*l-3.3077115913*m+0.2309699292*s,-1.2684380046*l+2.6097574011*m-0.3413193965*s,-0.0041960863*l-0.7034186147*m+1.7076147010*s]}
+function tomCor(base,d){const[L0,a,b]=okLab(base);const L=Math.max(0,Math.min(1,L0+d));const cabe=k=>okRGB(L,a*k,b*k).every(c=>c>=-1e-6&&c<=1+1e-6);
+  let k=1;if(!cabe(1)){let lo=0,hi=1;for(let i=0;i<20;i++){const m=(lo+hi)/2;if(cabe(m))lo=m;else hi=m}k=lo}
+  const c=okRGB(L,a*k,b*k).map(x=>Math.max(0,Math.min(255,Math.round(gam(Math.max(0,Math.min(1,x)))*255))));return toU(c[0],c[1],c[2],base>>>24)}
+function tom(d){const it=items[idx];if(!it)return;ancorar(it);const s=it.sel;if(!s){toast("Selecione uma área primeiro (M), depois Q escurece e E clareia.");return}
+  if(!it.tomMem)it.tomMem=new Map();stroke=new Map();
+  for(let y=s.y0;y<=s.y1;y++)for(let x=s.x0;x<=s.x1;x++){const i=y*it.w+x,v=it.cur[i];if(!(v>>>24))continue;
+    let m=it.tomMem.get(i),base=v,off=0;
+    if(m&&m.res.has(v)){base=m.base;off=m.res.get(v)}else{m={base:v,res:new Map([[v,0]])};it.tomMem.set(i,m)}
+    const n=Math.round((off+d)*1e6)/1e6;
+    const out=Math.abs(n)<1e-9?base:tomCor(base,n);if(out!==base||Math.abs(n)<1e-9)m.res.set(out,n);setPx(x,y,out)}
+  endStroke()}
+
+// ---- balde: vizinhança de 4 (encostar só pelo canto não passa)
+function balde(p){const it=items[idx];if(p.x<0||p.y<0||p.x>=it.w||p.y>=it.h||!inSel(it,p.x,p.y))return;
+  const seed=it.cur[p.y*it.w+p.x],sT=!(seed>>>24);const ok=v=>{if(v===seed)return true;if(!tol)return false;if(sT||!(v>>>24))return false;return dE(v,seed)<=tol};
+  const seen=new Uint8Array(it.w*it.h),st=[p.y*it.w+p.x];seen[st[0]]=1;stroke=new Map();
+  while(st.length){const i=st.pop(),x=i%it.w,y=(i-x)/it.w;setPx(x,y,"tinta");
+    for(const[nx,ny]of[[x+1,y],[x-1,y],[x,y+1],[x,y-1]]){if(nx<0||ny<0||nx>=it.w||ny>=it.h)continue;const j=ny*it.w+nx;if(seen[j])continue;seen[j]=1;
+      if(inSel(it,nx,ny)&&ok(stroke.has(j)?stroke.get(j):it.cur[j]))st.push(j)}}
+  endStroke()}
+
+// ---- limpar ruído
+let rTam=3,rFor=6,visit=null;
+$("rTam").oninput=e=>{rTam=+e.target.value;$("rTamV").textContent=rTam;render()};
+$("rFor").oninput=e=>{rFor=+e.target.value;$("rForV").textContent=rFor};
+function ruidoEm(c){const it=items[idx],r=(rTam-1)/2,s=it.sel;
+  for(let y=c.y-r;y<=c.y+r;y++)for(let x=c.x-r;x<=c.x+r;x++){
+    if(x<0||y<0||x>=it.w||y>=it.h)continue;if(s&&(x<s.x0||x>s.x1||y<s.y0||y>s.y1))continue;
+    const i=y*it.w+x;if(visit.has(i))continue;visit.add(i);const me=it.cur[i];if(!(me>>>24))continue;
+    const cnt=new Map();for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){if(!dx&&!dy)continue;const xx=x+dx,yy=y+dy;if(xx<0||yy<0||xx>=it.w||yy>=it.h)continue;const v=it.cur[yy*it.w+xx];if(v>>>24)cnt.set(v,(cnt.get(v)||0)+1)}
+    const mine=cnt.get(me)||0;let best=null,bn=0;
+    for(const[v,n]of cnt){if(v!==me&&n>bn&&n>mine&&dE(v,me)<rFor){best=v;bn=n}}
+    if(best!==null){if(!stroke.has(i))stroke.set(i,me);it.cur[i]=best}}}
+
+// ---- linha: desfaz a prévia e redesenha a cada movimento
+function snap(a,b,on){if(!on)return b;return Math.abs(b.x-a.x)>=Math.abs(b.y-a.y)?{x:b.x,y:a.y}:{x:a.x,y:b.y}}
+function linhaPrevia(e){const it=items[idx];for(const[i,b]of stroke)it.cur[i]=b;stroke.clear();line(drag.a,snap(drag.a,px(e),e.shiftKey),"tinta");refresh(it)}
+
+// ---- mouse
+cv.addEventListener("contextmenu",e=>e.preventDefault());
+cv.addEventListener("pointerdown",e=>{const it=items[idx];if(!it||cmp)return;cv.setPointerCapture(e.pointerId);
+  let mode;if(e.button===1||space)mode="pan";else if(e.button===2)mode="direito";else if(e.button===0)mode=e.altKey?"conta":tool;else return;
+  e.preventDefault();const p=px(e);drag={mode,p,a:p,sx:e.clientX,sy:e.clientY,ox:it.view.ox,oy:it.view.oy,moved:false,last:null};
+  if(mode!=="pan"&&mode!=="conta"&&mode!=="selecao")ancorar(it);
+  if(mode==="pan")stage.classList.add("panning");
+  else if(mode==="conta")pick(p);
+  else if(mode==="selecao"){if(dentroSel(it,p))drag.mode="mover";else{ancorar(it);it.sel=p.x>=0&&p.y>=0&&p.x<it.w&&p.y<it.h?{x0:p.x,y0:p.y,x1:p.x,y1:p.y}:null;render()}}
+  else if(mode==="balde"){balde(p);drag=null}
+  else if(mode==="ruido"){stroke=new Map();visit=new Set();ruidoEm(p);refresh(it);render()}
+  else if(mode==="linha"){stroke=new Map();linhaPrevia(e);render()}
+  else if(mode==="pincel"||mode==="borracha"){stroke=new Map();setPx(p.x,p.y,mode==="borracha"?0:"tinta");refresh(it);render()}});
+cv.addEventListener("pointermove",e=>{const it=items[idx];if(!it)return;const p=px(e);hover=p;
+  $("pos").textContent=p.x>=0&&p.y>=0&&p.x<it.w&&p.y<it.h?`${p.x}, ${p.y}`:"–";
+  cv.style.cursor=!space&&((drag&&drag.mode==="mover")||(!drag&&tool==="selecao"&&dentroSel(it,p)))?"move":"";
+  if(drag){
+    if(drag.mode==="direito"&&Math.hypot(e.clientX-drag.sx,e.clientY-drag.sy)>4){drag.mode="pan";stage.classList.add("panning")}
+    if(drag.mode==="pan"){it.view.ox=drag.ox+e.clientX-drag.sx;it.view.oy=drag.oy+e.clientY-drag.sy}
+    else if(drag.mode==="conta")pick(p);
+    else if(drag.mode==="selecao"){if(p.x!==drag.a.x||p.y!==drag.a.y)drag.moved=true;if(drag.moved){const c=(v,m)=>Math.max(0,Math.min(m-1,v));
+      it.sel={x0:c(Math.min(drag.a.x,p.x),it.w),y0:c(Math.min(drag.a.y,p.y),it.h),x1:c(Math.max(drag.a.x,p.x),it.w),y1:c(Math.max(drag.a.y,p.y),it.h)}}}
+    else if(drag.mode==="mover"){if(p.x!==drag.a.x||p.y!==drag.a.y)drag.moved=true;
+      if(drag.moved){if(!it.float)lift(it);if(drag.fx==null){drag.fx=it.float.x;drag.fy=it.float.y}
+        const nx=drag.fx+p.x-drag.a.x,ny=drag.fy+p.y-drag.a.y;if(nx!==it.float.x||ny!==it.float.y){it.float.x=nx;it.float.y=ny;stamp(it)}}}
+    else if(drag.mode==="ruido"){walk(drag.p,p,ruidoEm);drag.p=p;refresh(it)}
+    else if(drag.mode==="linha")linhaPrevia(e);
+    else if(drag.mode==="pincel"||drag.mode==="borracha"){line(drag.p,p,drag.mode==="borracha"?0:"tinta");drag.p=p;refresh(it)}}
+  render()});
+const up=()=>{if(!drag)return;const it=items[idx],m=drag.mode;
+  if(m==="pan")stage.classList.remove("panning");
+  else if(m==="direito"){stroke=new Map();setPx(drag.p.x,drag.p.y,0);endStroke()}
+  else if(m==="conta"){if(drag.last!=null)guardar(drag.last);if(tool==="conta")setTool(prevTool)}
+  else if(m==="mover"&&!drag.moved){ancorar(it);it.sel=null}
+  else if(m==="pincel"||m==="borracha"||m==="ruido"||m==="linha")endStroke();
+  drag=null;render()};
+cv.addEventListener("pointerup",up);cv.addEventListener("pointercancel",up);
+cv.addEventListener("pointerleave",()=>{hover=null;render()});
+function pick(p){const it=items[idx];if(p.x<0||p.y<0||p.x>=it.w||p.y>=it.h)return;const v=it.cur[p.y*it.w+p.x];if(!(v>>>24))return;setColor(v);if(drag)drag.last=color}
+cv.addEventListener("wheel",e=>{const it=items[idx];if(!it)return;e.preventDefault();const r=cv.getBoundingClientRect(),mx=e.clientX-r.left,my=e.clientY-r.top;
+  const v=it.view,f=Math.pow(1.0015,-e.deltaY*(e.deltaMode?40:1));const z=Math.max(.05,Math.min(200,v.z*f));
+  v.ox=mx-(mx-v.ox)*z/v.z;v.oy=my-(my-v.oy)*z/v.z;v.z=z;render()},{passive:false});
+
+// ---- ferramentas e teclado
+function setTool(t){if(t==="conta"&&tool!=="conta")prevTool=["pincel","linha","balde"].includes(tool)?tool:"pincel";tool=t;document.querySelectorAll("#tools [data-t]").forEach(b=>b.classList.toggle("on",b.dataset.t===t));render()}
+$("tools").addEventListener("click",e=>{const b=e.target.closest("[data-t]");if(b)setTool(b.dataset.t)});
+function setCmp(on){if(cmp===on)return;cmp=on;$("cmp").classList.toggle("on",on);render()}
+$("cmp").addEventListener("pointerdown",e=>{e.preventDefault();setCmp(true)});
+for(const ev of["pointerup","pointerleave","pointercancel"])$("cmp").addEventListener(ev,()=>setCmp(false));
+addEventListener("keydown",e=>{if(e.target.tagName==="INPUT"&&e.target.type!=="range")return;const k=e.key.toLowerCase(),c=e.ctrlKey||e.metaKey;
+  if(c&&k==="z"){e.preventDefault();e.shiftKey?hist("redo","undo",2):hist("undo","redo",1);return}
+  if(c&&k==="y"){e.preventDefault();hist("redo","undo",2);return}
+  if(c&&k==="c"){e.preventDefault();copiar();return}
+  if(c&&k==="x"){e.preventDefault();recortar();return}
+  if(c&&k==="v"){e.preventDefault();colar();return}
+  if(c)return;
+  if(k===" "){e.preventDefault();if(!space){space=true;stage.classList.add("pan")}return}
+  if(k==="c"&&!e.repeat)return setCmp(true);
+  if(k==="q")return tom(-tomPasso*(e.shiftKey?2.5:1));
+  if(k==="e")return tom(tomPasso*(e.shiftKey?2.5:1));
+  const map={b:"pincel",p:"pincel",l:"linha",g:"balde",x:"borracha",i:"conta",m:"selecao",s:"selecao",u:"ruido"};if(map[k])return setTool(map[k]);
+  if(k==="0")return fit();
+  const dir={arrowleft:[-1,0],arrowright:[1,0],arrowup:[0,-1],arrowdown:[0,1]}[k];
+  if(dir&&items[idx]&&items[idx].sel){e.preventDefault();const n=e.shiftKey?10:1;return moverSel(dir[0]*n,dir[1]*n)}
+  if(k==="arrowleft")return go(idx-1);if(k==="arrowright")return go(idx+1);
+  if(k==="enter"&&items[idx]){e.preventDefault();ancorar(items[idx]);return}
+  if(k==="delete"||k==="backspace")return apagarSel();
+  if(k==="escape"&&items[idx]){ancorar(items[idx]);items[idx].sel=null;render()}});
+addEventListener("keyup",e=>{if(e.key===" "){space=false;stage.classList.remove("pan")}if(e.key.toLowerCase()==="c")setCmp(false)});
+addEventListener("blur",()=>{space=false;stage.classList.remove("pan");setCmp(false)});
+
+// ---- abrir do computador
+$("abrir").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const it=makeItem({id:"local-"+Date.now(),nome:f.name,local:true},await decode(f));items.push(it);go(items.length-1)}catch(err){toast("Não consegui abrir esse arquivo.")}e.target.value=""};
+
+// ---- enviar
+function pngB64(it){const c=document.createElement("canvas");c.width=it.w;c.height=it.h;c.getContext("2d").drawImage(it.cCur,0,0);return c.toDataURL("image/png").split(",")[1]}
+$("ok").onclick=async()=>{
+  if(!db){toast("Sem conexão com o Claude nesta visualização. Abra o editor pelo link do Claude.");return}
+  for(const it of items)ancorar(it);
+  const env=[];for(const it of items){const n=edits(it);if(!sujo(it))continue;
+    const diff=[];if(n<=3000)for(let i=0;i<it.cur.length;i++)if(it.cur[i]!==it.orig[i])diff.push([i%it.w,Math.floor(i/it.w),hex8(it.cur[i])]);
+    env.push({it,cur:it.cur.slice(),doc:{sessao:sessaoId||"local",item:String(it.meta.id||""),nome:String(it.meta.nome||""),path:String(it.meta.path||""),escala:it.k,w:it.w,h:it.h,alterados:n,
+      diff:n<=3000?diff:null,png:(n>3000||it.meta.local)?pngB64(it):null,enviadoEm:new Date().toISOString()}})}
+  if(!env.length){toast("Nenhuma alteração nova para enviar.");return}
+  $("ok").disabled=true;$("ok").textContent="Enviando…";
+  try{for(const e of env){const id=(e.doc.sessao+"__"+(e.doc.item||"x")).replace(/[^\w-]/g,"_");await db.doc("resultados/"+id).set(e.doc);e.it.enviado=e.cur}
+    await db.doc("editor/retorno").set({sessao:sessaoId||"local",itens:env.map(e=>e.doc.item),enviadoEm:new Date().toISOString()});
+    toast(`Enviado ✓ (${env.length} ${env.length>1?"imagens":"imagem"}). Agora é só dizer “pronto” ao Claude no chat.`,7000)}
+  catch(err){toast("Falhou ao enviar: "+(err.message||err.code||err)+". Tente de novo.",7000)}
+  $("ok").disabled=false;$("ok").textContent="OK, enviar"};
+
+// ---- conexão com o Claude
+(async()=>{
+  try{db=await claude.use("db")}catch(e){db=null}
+  if(!db){$("empty").innerHTML="<div><b>Sem conexão com o Claude aqui</b>Dá para editar com “abrir do computador”, mas o OK só funciona no link do Claude.</div>";return}
+  db.doc("editor/sessao").onSnapshot(snap=>{if(!snap.exists)return;const s=snap.data();if(!s||!s.id||s.id===sessaoId)return;
+    if(items.some(sujo)&&sessaoId!==null){pendente=s;$("banner").style.display="flex"}else loadSessao(s)},()=>{});
+})();
+$("carregar").onclick=()=>{if(pendente)loadSessao(pendente)};
+}
+</script>
+</body>
+</html>
