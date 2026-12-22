@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 22/12: basalto liso com 10% da cor e sem os furos. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: alçapão de mangue com veio fio a fio e nó. Antigo em `alternativos/`. Aprovado; falta ver no jogo. Porta de mangue em ajuste na tela.
 - 22/12: cobre lapidado (4 estágios, variações e encerados, 24 texturas) com o desenho 1 px para cima, rejunte no topo e na base. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: porta e alçapão de acácia com ripas claras e escuras, veio comprido e puxador retangular em ferro fosco. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
