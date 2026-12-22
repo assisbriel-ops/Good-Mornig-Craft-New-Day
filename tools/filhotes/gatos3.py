@@ -32,7 +32,7 @@ def adulto(r,mapa,seed=4):
                 for i in range(w):
                     y,x=v+j,u+i; p=gira(c,o+di*(i+.5)+dj*(j+.5)); k=mapa(c['n'],p,f,i,j,y,x)
                     if t[y,x,3]: continue
-                    if k in 'EP': cor=fam[k][(i//2)%len(fam[k])]
+                    if k not in BT[r]: cor=fam[k][(i//2)%len(fam[k])]
                     else:
                         g=(LB[y,x]-.31)*(1.25 if k!='D' else .55) if not BR[y,x] else R.normal(-.01,.01)
                         if k=='W': g=g*.8 if not BR[y,x] else (LB[y,x]-.91)*.7
