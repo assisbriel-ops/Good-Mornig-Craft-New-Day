@@ -191,3 +191,4 @@ Regra das variações (25-11): toda variação = bloco principal intacto por bai
 - `block/azalea_top/side`, `flowering_azalea_top/side`, `potted_*azalea_bush_top/side` · 22-12 · mesmo desenho e cores; cada moita com luz leve do alto à esquerda, fundo escuro com nuance; flores intactas. Antigos em `alternativos/`.
 - `block/jungle_door_top/bottom`, `jungle_trapdoor` · 22-12 · **provisório**, o Gabriel vai mudar o desenho: mesma forma, veio leve, ferro fosco, alçapão com luz igual em cima e embaixo. Antigos em `alternativos/`.
 - `block/warped_fence_gate`, `crimson_fence_gate` · 22-12 · portão no mesmo desenho das outras madeiras (tábua em pé no meio, ripas inteiras), pixels da tábua do próprio fungo. A cerca deles não muda: continua usando a tábua.
+- `block/azalea_side`, `azalea_plant` · 22-12 · retoque à mão do Gabriel: franja de folhas mais cheia embaixo da lateral e uma folha no galho.
