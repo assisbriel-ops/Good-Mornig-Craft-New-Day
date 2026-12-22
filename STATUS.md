@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 22/12: alçapão de cerejeira (tatami) com a palha variando de leve em cada fio e a faixa vinho sem lado escuro. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: arbusto vermelho do outono (26.3, `red_shrub`, em `proximas/26.3/`): desenho do Gabriel (`prototipos/plantas/arbusto_selva_66`) no vermelho da folha de choupo, sem madeira. Aprovado; falta ver no jogo. Também guardadas em `prototipos/plantas/` 4 folhagens de que ele gostou: costela-de-adão, espada-de-são-jorge, ginkgo e bonsai nuvem.
 - 22/12: cobre cinzelado (4 estágios e encerados) com luz macia nas chapas e moldura sem mancha chapada, mesma forma e mesmas cores. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: ladrilho de ardósia refeito: peças grandes deitadas, mesma luz em todas, rejunte escuro no tom da família. Antigo em `alternativos/`. 4 variações de tom sorteadas. Rachado refeito com cantos lascados. 8 variações do rachado. Aprovado; falta ver no jogo.
