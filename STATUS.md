@@ -3,7 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
-- 22/12: cinzelados de ardósia e de tufo (lateral e topo) com o grão do próprio bloco, sem o grão da pedra. Antigos em `alternativos/`. Aprovado; falta ver no jogo. Próximo: tijolo do Nether e pedra-negra.
+- 22/12: cinzelados de ardósia, tufo (lateral e topo), tijolo do Nether e pedra-negra com o grão do próprio bloco, sem o grão da pedra. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: 16 vidros coloridos com o grão do vidro fumê (luz na diagonal, clara em cima e densa embaixo). Vidro transparente não muda. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: 18 plantas de teste do Gabriel guardadas em `prototipos/plantas/` (fora do download): 14 novas e 4 em `folhas_do_jogo/` (carvalho escuro, azaleia florida, planta plataforma, mangue), candidatas a entrar no pacote.
 - 19/12: cogumelo prateleira (26.3, em `proximas/26.3/`, 2 tamanhos): anéis em volume, laranja da abóbora dominante, marrom do bloco de cogumelo perto do tronco, borda e poros caqui. Aprovado; falta a partícula e ver no jogo.
