@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft:block/brown_concrete"
+      },
+      {
+        "model": "minecraft:block/brown_concrete1"
+      },
+      {
+        "model": "minecraft:block/brown_concrete2"
+      },
+      {
+        "model": "minecraft:block/brown_concrete3"
+      }
+    ]
+  }
+}
