@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 22/12: cavalo esqueleto de pé de novo: pernas em osso vazado ligadas ao corpo pelo ombro e pela anca, costelas alinhadas, rabo de vértebras. Antigo em `alternativos/`. Aprovado com pendência (ver Próximo); falta ver no jogo.
 - 22/12: alvo com tinta de pincel e papel mais macio; ninho de abelha (frente, frente com mel e lateral) com fibra mais natural. Mesmos desenhos e cores. Antigos em `alternativos/`. Aprovado; falta ver no jogo. Em revisão: dobra do papel do alvo e topo do ninho.
 - 22/12: bloco de espeleotema com goteiras que continuam de um bloco para o outro, sem a faixa na emenda. Mesmas cores; topo e base não mudam. Antigo e versão "mesmo desenho" em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: tear e bancada de cartografia na madeira da bancada de trabalho, com veio, sem a listra escura do meio e com encaixe contínuo entre tampo, laterais e cantos; atrás do tear agora é fechado, em tábuas. A base da cartografia usa a do tear (modelo próprio). Antigas em `alternativos/`. Aprovado; falta ver no jogo.
@@ -285,6 +286,7 @@
 - 03/12: raízes do mangue com corte entre as duas da esquerda; raiz com lama refeita (lateral e topo) a partir delas; propágulo pendurado sem folhinhas. Aprovado.
 
 ## 📋 Próximo
+- **Cavalo esqueleto (22/12):** simplificar. Tem informação demais: os ossos dos dois lados se embaralham quando se vê através dele.
 - **Ferramentas de cobre (16/12):** Gabriel vai dar uma olhada à mão nas 5 (`proximas/1.21.9/.../item/copper_*`).
 - **Câmaras de provação (08/12):** gerador da provação (comum e sinistro) no par do cofre; chave sinistra com a fita amarela; fita também no efeito do presságio da provação; tijolo de tufo cinzelado: conferir se as cores combinam com o tijolo de tufo.
 - **Pendências de 07/12 (Gabriel):**
