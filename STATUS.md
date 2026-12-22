@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 22/12: esponja seca (lateral, topo e fundo) com poros desenhados, luz por esponja e quinas que não se fundem. Antigas e lateral de luz mais marcada em `alternativos/`. Aprovado; falta ver no jogo e refazer a molhada.
 - 22/12: bambu com fibra longa (bloco, descascado lateral e tábua, topos, mosaico em espinha de peixe, cerca e portão): grão traçado de nó a nó, mesmo desenho e cor; antigos e versão "fibra picada" em `alternativos/`. Aprovado; falta ver no jogo. Porta, alçapão, andaime e broto o Gabriel vai refazer.
 - 22/12: carvão na ardósia (lateral e topo) refeito em cinza puro, com brilho; lateral finalizada à mão pelo Gabriel. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: cinzelados de ardósia, tufo (lateral e topo), tijolo do Nether e pedra-negra com o grão do próprio bloco, sem o grão da pedra. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
