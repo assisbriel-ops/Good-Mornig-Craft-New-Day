@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 22/12: alçapão distorcido girado 90 graus: ferros deitados e prego à esquerda, como na porta. Mesmos pixels; a porta não muda. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: líquen brilhante agora é a espiral (bloco e ícone). A gota e as variações antigas em `alternativos/`. Aprovado; falta ver no jogo e as variações novas em espiral.
 - 22/12: arbusto de azaleia (com e sem flor, e vasos) com motivo próprio: folhagem miúda podada, luz no meio do topo, barra irregular, flores longe da borda. Antigos em `alternativos/` (`_antes_199`). Aprovado; falta ver no jogo.
 - 22/12: folhas de azaleia floridas com 2 flores grandes nos vazios, sem tocar a borda nem cobrir as moitas; vaso de azaleia florida com a flor no meio. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
