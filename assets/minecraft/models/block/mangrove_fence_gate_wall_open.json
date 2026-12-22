@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/gm_fence_gate_wall_open",
+  "textures": {
+    "texture": "minecraft:block/mangrove_fence_gate",
+    "particle": "minecraft:block/mangrove_planks"
+  }
+}

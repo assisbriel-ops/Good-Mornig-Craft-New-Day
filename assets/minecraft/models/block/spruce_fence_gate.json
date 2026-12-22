@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/gm_fence_gate",
+  "textures": {
+    "texture": "minecraft:block/spruce_fence_gate",
+    "particle": "minecraft:block/spruce_planks"
+  }
+}
