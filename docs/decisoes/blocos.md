@@ -178,3 +178,4 @@ Regra das variações (25-11): toda variação = bloco principal intacto por bai
 - `block/deepslate_tiles1–4` · 22-12 · variações do ladrilho novo: mesmo desenho e rejunte, só o tom de peças inteiras (até ±5%); a peça que cruza a borda não muda. Pesos 5/2/2/2/1.
 - `block/birch_door_top` · 22-12 · janelinha finalizada à mão pelo Gabriel: vão de 6x3 (era 6x2), com a moldurinha acompanhando.
 - `block/cracked_deepslate_tiles` · 22-12 · rachado sem linhas: ladrilho novo com cantos lascados, fundo no tom do rejunte, sombra em cima e a quebra pegando luz embaixo, com um caquinho solto. Antigo em `alternativos/`.
+- `block/cracked_deepslate_tiles1–4` · 22-12 · variações do rachado: menos lascas que a principal, cada uma em quinas diferentes. Pesos 4/2/2/2/2.
