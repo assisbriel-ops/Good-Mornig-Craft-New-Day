@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 22/12: bloco de espeleotema com goteiras que continuam de um bloco para o outro, sem a faixa na emenda. Mesmas cores; topo e base não mudam. Antigo e versão "mesmo desenho" em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: tear e bancada de cartografia na madeira da bancada de trabalho, com veio, sem a listra escura do meio e com encaixe contínuo entre tampo, laterais e cantos; atrás do tear agora é fechado, em tábuas. A base da cartografia usa a do tear (modelo próprio). Antigas em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: âncora de renascimento com grão na pedra, dourado desigual como a pedra luminosa e luz vazando de leve na pedra; mesma espiral; no topo a luz anda pixel a pixel pela espiral, sem fusão entre quadros. Antigas em `alternativos/` (`_antes_208`). Aprovado; falta ver no jogo.
 - 22/12: alçapão distorcido girado 90 graus: ferros deitados e prego à esquerda, como na porta. Mesmos pixels; a porta não muda. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
