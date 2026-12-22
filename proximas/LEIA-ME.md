@@ -45,7 +45,8 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 ## 26.1 (Tiny Takeover: filhotes)
 - Cada filhote tem molde e textura próprios (o adulto não encaixa). Moldes vanilla em `vanilla/26.1/textures/entity/`.
 - Patinho do pato branco (`entity/chicken/chicken_temperate_baby`, 16x16): amarelinho liso, no amarelo claro do bico e da perna do pato GM (#CDB245 a #E1CD7B), bico e patas do adulto, olho 1 px.
-- Patinho do pato-real (`entity/chicken/chicken_warm_baby`): "capinha": touca no marrom das penas que desce em degrau pelas laterais e cobre as costas, cara e barriga no branco do pato-real, asinhas marrons sobre o branco, olho na cor do olho do adulto (#1F2312). Falta o do pato-de-cauda-longa (`chicken_cold_baby`) e ver no jogo.
+- Patinho do pato-real (`entity/chicken/chicken_warm_baby`): "capinha": touca no marrom das penas que desce em degrau pelas laterais e cobre as costas, cara e barriga no branco do pato-real, asinhas marrons sobre o branco, olho na cor do olho do adulto (#1F2312).
+- Patinho do pato-de-cauda-longa (`entity/chicken/chicken_cold_baby`): branco do adulto, risca escura no topo e nas costas (marrom do peito), asinhas escuras, bico todo cinza (sem a faixa rosa do adulto). Os 3 patinhos prontos; falta ver no jogo.
 - Prévia em 3D: `tools/filhotes/render3d.py` (moldes da galinha adulta e do filhote).
 
 ## 26.2 (famílias do enxofre e do cinábrio)
