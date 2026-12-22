@@ -75,3 +75,4 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `proximas/26.1/.../entity/pig/pig_temperate_baby` · 22/12 · porquinho rosa com o pé na lama: pele do porco rosa GM, lama das patas da mãe nas pernas, barriga e queixo, borda irregular.
 - `proximas/26.1/.../entity/pig/pig_warm_baby` · 22/12 · filhote do javali listradinho, listras sutis de propósito (nem todo mundo conhece o filhote listrado): marrom do javali + caramelo da vaca a 45%; testa clara e sobrancelha escura do adulto.
 - `proximas/26.1/.../entity/pig/pig_cold_baby` · 22/12 · filhote do porco cinza: cinza inteiro (sem a traseira branca do adulto), focinho mais claro.
+- `proximas/26.1/.../entity/sheep/sheep_baby` + `sheep_wool_baby` · 22/12 · cordeiro de cabecinha preta: preto, olhos e nariz da ovelha GM, lã dela só no corpo com borda picotada, pernas pretas.

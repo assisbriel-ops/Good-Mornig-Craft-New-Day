@@ -56,6 +56,7 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Porquinho rosa (`entity/pig/pig_temperate_baby`, 32x32): pele da mãe, "pezinho na lama": pernas, barriga e queixo na lama das patas dela (#7D5B45 a #A2795D), orelhas em U, rabinho enrolado. O porco rosa adulto (`1.21.5/entity/pig/temperate_pig`) foi conferido e encaixa no molde novo; na 26.1 o nome dele é `pig_temperate`. Falta ver no jogo.
 - Filhote do javali (`entity/pig/pig_warm_baby`, 32x32): marrom do javali GM, testa clara e sobrancelha escura do adulto, listras claras sutis (caramelo claro da vaca caramelo a 45%) nas costas, laterais e cabeça. O javali adulto (`1.21.5/entity/pig/warm_pig`) encaixa no molde novo; na 26.1 chama `pig_warm`. Falta ver no jogo.
 - Filhote do porco cinza (`entity/pig/pig_cold_baby`, 32x32): cinza inteiro, sem o branco do adulto, focinho mais claro para não assustar. O adulto (`1.21.5/entity/pig/cold_pig`) encaixa no molde novo; na 26.1 chama `pig_cold`. Os 3 porquinhos prontos; falta ver no jogo.
+- Cordeiro (`entity/sheep/sheep_baby` + `sheep_wool_baby`, 64x32): "cabecinha preta": cabeça e pernas pretas da ovelha GM, lã dela só no corpo com a borda picotada, olhos brancos e nariz rosa. A lã é camada separada (o jogo tinge). Falta ver no jogo.
 - Prévia em 3D: `tools/filhotes/render3d.py` (moldes da galinha adulta e do filhote).
 
 ## 26.2 (famílias do enxofre e do cinábrio)

@@ -86,3 +86,10 @@ PORQUINHO=[dict(n='corpo',o=(-3.5,2,-4),s=(7,6,9),uv=(0,0)),dict(n='cabeca',o=(-
  dict(n='focinho',o=(-1.5,5,-8),s=(3,2,1),uv=(6,27)),
  dict(n='perna',o=(-3.475,0,3),s=(2,2,2),uv=(23,4)),dict(n='perna',o=(1.475,0,3),s=(2,2,2),uv=(0,4)),
  dict(n='perna',o=(1.475,0,-4),s=(2,2,2),uv=(0,0)),dict(n='perna',o=(-3.475,0,-4),s=(2,2,2),uv=(23,0))]
+_o=dict(rot=90,pv=(0,19,2))
+OVELHA=[dict(o=(-4,13,-5),s=(8,16,6),uv=(28,8),**_o),dict(o=(-4,13,-5),s=(8,16,6),uv=(28,40),inf=1.75,**_o),
+ dict(o=(-3,16,-14),s=(6,6,8),uv=(0,0)),dict(o=(-3,16,-12),s=(6,6,6),uv=(0,32),inf=.6)]+[
+ dict(o=(x,0,z),s=(4,12,4),uv=(0,16)) for x in(-5,1) for z in(5,-7)]+[dict(o=(x,6,z),s=(4,6,4),uv=(0,48),inf=.5) for x in(-5,1) for z in(5,-7)]   # la na metade de baixo da imagem 64x64
+CORDEIRO=[dict(n='corpo',o=(-3,5,-4),s=(6,4,9),uv=(0,10)),dict(n='cabeca',o=(-2.5,8,-6),s=(5,5,5),uv=(0,0)),
+ dict(n='perna',o=(-2.975,0,2),s=(2,5,2),uv=(0,23)),dict(n='perna',o=(.975,0,2),s=(2,5,2),uv=(24,12)),
+ dict(n='perna',o=(-2.975,0,-3),s=(2,5,2),uv=(8,23)),dict(n='perna',o=(.975,0,-3),s=(2,5,2),uv=(24,5))]
