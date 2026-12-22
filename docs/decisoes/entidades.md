@@ -87,3 +87,5 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `proximas/26.1/.../entity/wolf/wolf_snowy*_baby` · 22/12 · neve filhote igual ao adulto: branco inteiro nos tons dele, patas um pouco mais escuras.
 - `proximas/26.1/.../entity/cat/cat_red_baby` · 22/12 · gato laranja filhote de peitinho branco: laranja e listras do adulto GM, riscos na testa, listras só no lombo; focinho, peito, barriga, meias e ponta do rabo no branco dele.
 - `proximas/26.1/.../entity/cat/cat_black_baby` · 22/12 · gato preto e branco filhote de smoking: preto do adulto GM, risca branca na testa, focinho, peito, barriga, meias e ponta do rabo brancos; olhos pretos e nariz rosa do adulto.
+- `proximas/26.1/.../entity/cat/cat_siamese_baby` · 22/12 · siamês filhote igual ao adulto: creme dele, máscara, orelhas, patas, rabo e anca no escuro dele, olhos brancos.
+- `proximas/26.1/.../entity/cat/ocelot_baby` · 22/12 · jaguatirica filhote igual ao adulto: amarelo dela, poucas pintas soltas, risca clara na testa, patas marrons, ponta do rabo escura.
