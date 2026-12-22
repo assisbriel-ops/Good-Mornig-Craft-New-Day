@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/gm_wall_side",
+  "textures": {
+    "wall": "minecraft:block/polished_deepslate_wall",
+    "particle": "minecraft:block/polished_deepslate"
+  }
+}

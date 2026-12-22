@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/gm_fence_post",
+  "textures": {
+    "texture": "minecraft:block/crimson_fence",
+    "particle": "minecraft:block/crimson_planks"
+  }
+}

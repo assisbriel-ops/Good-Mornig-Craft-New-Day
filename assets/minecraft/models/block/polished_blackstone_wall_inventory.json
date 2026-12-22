@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/gm_wall_inventory",
+  "textures": {
+    "wall": "minecraft:block/polished_blackstone_wall",
+    "particle": "minecraft:block/polished_blackstone"
+  }
+}
