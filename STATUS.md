@@ -4,7 +4,8 @@
 
 ## ✅ Feito
 - 22/12: muros de ardósia, pedra-negra e tufo polidos com textura própria: poste com moldura completa e muro corrido, sem emenda a cada bloco. Mesmas cores. Aprovado; falta ver no jogo.
-- 22/12: bancada de flechas virou armarinho de duas portas em bétula; em uma lateral só (leste), alvo e arco da GM encostados, com modelo próprio. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
+- 22/12: bancada de flechas virou armarinho de duas portas na madeira do baú, a mesma do atril; em uma lateral só (leste), alvo e arco da GM encostados, com modelo próprio. Versão em bétula e antigos em `alternativos/`. Aprovado; falta ver no jogo.
+- 22/12: 3 protótipos de bancada de trabalho em `prototipos/bancada-de-trabalho/` (fora do download): marceneiro, toalha da GM e nove gavetinhas. O Gabriel gostou das três; falta decidir se uma entra.
 - 22/12: azaleia (com e sem flor, e as do vaso) com luz leve em cada moita, franja de folhas da lateral feita à mão pelo Gabriel; porta e alçapão de selva com veio suave e ferro fosco (provisórios: o Gabriel vai redesenhar). Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: filhotes da 26.1 (Tiny Takeover) começaram em `proximas/26.1/`: patinho amarelinho (filho do pato branco), de capinha marrom (filho do pato-real) e branco de risca escura (filho do pato-de-cauda-longa). Aprovados; falta ver no jogo. Próximo: bezerro e vaca no molde novo.
 - 22/12: alçapão de pinheiro com tábuas largas deitadas, sem puxador e com luz igual dos dois lados; núcleo pesado em ferro forjado liso. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
