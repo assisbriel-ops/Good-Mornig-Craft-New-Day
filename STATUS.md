@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 22/12: cobre cinzelado (4 estágios e encerados) com luz macia nas chapas e moldura sem mancha chapada, mesma forma e mesmas cores. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: ladrilho de ardósia refeito: peças grandes deitadas, mesma luz em todas, rejunte escuro no tom da família. Antigo em `alternativos/`. 4 variações de tom sorteadas. Rachado refeito com cantos lascados. 8 variações do rachado. Aprovado; falta ver no jogo.
 - 22/12: porta de bétula com veio novo e argola fosca; alçapão de bétula com veio, contraste da porta e pegador de madeira (serve de janela). Antigos em `alternativos/`. Aprovado; falta ver no jogo. Janelinha da porta aumentada à mão pelo Gabriel.
 - 22/12: atril novo na madeira do baú: ripas do tampo na horizontal, cabeceiras finas nas pontas, base com tábuas claras e escuras, sombra sutil no corpo. Formato do jogo intacto; embaixo do tampo e da base a madeira é a do próprio atril (antes, tábua de carvalho). Antigo em `alternativos/`. Aprovado; falta ver no jogo.
