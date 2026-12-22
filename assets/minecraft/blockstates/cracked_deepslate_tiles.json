@@ -3,23 +3,39 @@
     "": [
       {
         "model": "minecraft:block/cracked_deepslate_tiles",
-        "weight": 4
+        "weight": 10
       },
       {
         "model": "minecraft:block/cracked_deepslate_tiles1",
-        "weight": 2
+        "weight": 4
       },
       {
         "model": "minecraft:block/cracked_deepslate_tiles2",
-        "weight": 2
+        "weight": 4
       },
       {
         "model": "minecraft:block/cracked_deepslate_tiles3",
-        "weight": 2
+        "weight": 4
       },
       {
         "model": "minecraft:block/cracked_deepslate_tiles4",
-        "weight": 2
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/cracked_deepslate_tiles5",
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/cracked_deepslate_tiles6",
+        "weight": 4
+      },
+      {
+        "model": "minecraft:block/cracked_deepslate_tiles7",
+        "weight": 3
+      },
+      {
+        "model": "minecraft:block/cracked_deepslate_tiles8",
+        "weight": 3
       }
     ]
   }
