@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 22/12: vara do End e andesito com grão leve, sem pixels repetidos. Mesmos desenhos e cores; andesito polido não muda. Antigos e andesito "cristais com volume" em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: baiacu cheio com a barriga clara contínua nas costas. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: cavalo esqueleto de pé de novo: pernas em osso vazado ligadas ao corpo pelo ombro e pela anca, costelas alinhadas, rabo de vértebras. Antigo em `alternativos/`. Aprovado com pendência (ver Próximo); falta ver no jogo.
 - 22/12: alvo com tinta de pincel e papel mais macio; ninho de abelha (frente, frente com mel e lateral) com fibra mais natural. Mesmos desenhos e cores. Antigos em `alternativos/`. Aprovado; falta ver no jogo. Dobra do papel do alvo limpa, com o aro na sombra dela. Topo do ninho uns 10% mais escuro, com a beira de cima das laterais acompanhando.

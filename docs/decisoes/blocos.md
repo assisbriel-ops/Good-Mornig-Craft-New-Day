@@ -213,3 +213,5 @@ Regra das variações (25-11): toda variação = bloco principal intacto por bai
 - `block/target_top/side` · 22-12 · mesmo desenho; papel com ondulação leve e aros vermelhos com variação de tinta a pincel. Dobra do canto da lateral sem branco puro, com o aro continuando na sombra dela. Antigos em `alternativos/` (`_antes_5`).
 - `block/bee_nest_front`, `_front_honey`, `_side` · 22-12 · mesmo desenho; fibra deitada nas camadas e sulcos com variação. Beira de cima das laterais uns 5% mais escura, junto do topo. Antigos em `alternativos/` (`_antes_7`).
 - `block/bee_nest_top` · 22-12 · mesmo domo liso, sem detalhe nenhum (o Gabriel não quis camadas nem favo), meio uns 10% mais escuro, L 0,65; borda = 1ª fileira da `bee_nest_side`. Antigo em `alternativos/` (`_antes_14`).
+- `block/end_rod` · 22-12 · mesmo desenho e cores, variação leve de claridade na vara, na ponta e na base. Antigo em `alternativos/` (`_antes_15`).
+- `block/andesite` · 22-12 · mesmo desenho, grão de ±1% nos pontos repetidos, cinza puro, emenda dos quatro lados. Polido sem mudança. Em `alternativos/`: `_antes_17` (antigo) e `_cristais` (cristais com volume e pintas escuras).
