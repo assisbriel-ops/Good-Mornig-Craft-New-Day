@@ -11,6 +11,8 @@ def faces(c):
        ((u+2*d+w,v+d),(w,h),P(xt,yt,zt),P(-1,0,0),P(0,-1,0),P(0,0,1)),
        ((u+d,v),(w,d),P(x0,yt,zt),P(1,0,0),P(0,0,-1),P(0,1,0)),
        ((u+d+w,v),(w,d),P(x0,y0,zt),P(1,0,0),P(0,0,-1),P(0,-1,0))]
+    if 'inf' in c:                                     # caixa inflada (camada de pelo)
+        k=np.array([x0+w/2,y0+h/2,z0+d/2]); e=1+2*c['inf']/np.array([w,h,d],float); F=[(a,b,(o-k)*e+k,i*e,j*e,n) for a,b,o,i,j,n in F]
     if c.get('esp'):                                   # caixa espelhada (mirror)
         E=np.array([-1,1,1.]); k=np.array([2*x0+w,0,0.]); F=[(a,b,o*E+k,i*E,j*E,n*E) for a,b,o,i,j,n in F]
     return [f for f in F if f[1][0] and f[1][1]]
@@ -70,3 +72,8 @@ VACA_CALOR=[dict(o=(-6,29,14),s=(12,18,10),uv=(18,4),**_t),dict(o=(-4,16,-15),s=
  dict(o=(4,21,-14),s=(4,2,2),uv=(27,0),esp=1),dict(o=(6,23,-14),s=(2,2,2),uv=(39,0),esp=1),
  dict(o=(-6,0,4),s=(4,12,4),uv=(0,16)),dict(o=(2,0,4),s=(4,12,4),uv=(0,16),esp=1),
  dict(o=(-6,0,-8),s=(4,12,4),uv=(0,16)),dict(o=(2,0,-8),s=(4,12,4),uv=(0,16),esp=1)]
+
+_c=lambda **k: dict(rot=90,**k)
+VACA_FRIO=[dict(o=(-6,29,14),s=(12,18,10),uv=(18,4),**_t),dict(o=(-6,29,14),s=(12,18,10),uv=(20,32),inf=.5,**_t),
+ dict(o=(-4,16,-15),s=(8,8,6),uv=(0,0)),dict(o=(-3,16,-16),s=(6,3,1),uv=(9,33)),
+ _c(o=(-6,21,-13),s=(2,6,2),uv=(0,32),pv=(-4.5,22.5,-12.5),esp=1),_c(o=(4,19.5,-14.5),s=(2,6,2),uv=(0,32),pv=(5.5,22.5,-14))]+VACA_CALOR[-4:]

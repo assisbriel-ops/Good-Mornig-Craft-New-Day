@@ -17,7 +17,7 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Ovos (`item/blue_egg`, `item/brown_egg`): ovo GM com a cor mudada. Azul = matiz da lã azul-clara GM, saturação −55%, claridade −1%. Marrom = ovo tingido com a lã marrom GM (dose 0,25): claridade −14%, saturação +42%.
 - Arbusto de vaga-lumes (`block/firefly_bush`, `item/firefly_bush`): taboa do brejo (3 juncos com cabeça marrom; a da direita presa pelo outro lado do caule). Verdes da azaleia GM (base no verde do mirtilo), marrom do arbusto seco GM. `firefly_bush_emissive`: 6 vaga-lumes piscando em 10 quadros (frametime 3), em 3 níveis da pedra luminosa GM (#AF8041, #FEC249, #FEE98A).
 - Porcos (`entity/pig/*`, 64x64, desenho na metade de cima): temperado = porco rosa GM; quente = javali (revisado: faces com a mesma pelagem, luz de cima, barriga marrom-escura); frio = porco cinza.
-- **Ajustar depois, com calma, na prancha:** os porcos foram salvos no molde antigo, só passados para 64x64. Falta conferir o encaixe no 1.21.5 (o porco frio ganhou uma camada de pelo, que ficou vazia). As vacas mudaram de modelo no 1.21.5 e estão em `a-adaptar/entity/cow/` no molde antigo (temperada = holandesa, quente = caramelo, fria = marrom malhada): precisam ser redesenhadas no molde novo. **Holandesa e caramelo feitas em 22/12** (`assets/`); marrom malhada em andamento.
+- **Ajustar depois, com calma, na prancha:** os porcos foram salvos no molde antigo, só passados para 64x64. Falta conferir o encaixe no 1.21.5 (o porco frio ganhou uma camada de pelo, que ficou vazia). As vacas mudaram de modelo no 1.21.5 e estão em `a-adaptar/entity/cow/` no molde antigo (temperada = holandesa, quente = caramelo, fria = marrom malhada): precisam ser redesenhadas no molde novo. **Feitas em 22/12** (`assets/`).
 
 ## 1.21.6
 - Ghast feliz (`entity/ghast/happy_ghast`, 128x128): pele e tentáculos do ghast GM no molde novo (pixel dobrado, mesma densidade do ghast). Rosto no jeito da lua GM: pálpebra 4 px + pupila 2x2 centrada, olheira leve (35% da antiga), sorriso 1 px mais baixo, sombra da boca mantida.
@@ -51,6 +51,8 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Bezerro holandês (`entity/cow/cow_temperate_baby`, 64x64): cores da mãe, manchas irregulares contínuas entre as faces, tapa-olho preto num lado só, chifrinhos da mãe, orelhas desenhadas na lateral. Falta ver no jogo.
 - Vaca caramelo (`entity/cow/cow_warm`, 64x64; em `1.21.5` como `warm_cow`): a GM no molde novo, focinho em caixa própria e chifrões curvados na cor do chifre antigo.
 - Bezerro caramelo (`entity/cow/cow_warm_baby`, 64x64): caramelo da mãe, meias claras, estrelinha creme na testa, chifrinhos, orelhas na lateral. Falta ver no jogo.
+- Vaca marrom malhada (`entity/cow/cow_cold`, 64x64; em `1.21.5` como `cold_cow`): a GM no molde novo, pelo liso (camada extra de pelo vazia), chifres para a frente na cor do chifre dela. Versão peluda em `alternativos/proximas/26.1/`.
+- Bezerro malhado (`entity/cow/cow_cold_baby`, 64x64): marrom da mãe, manchas creme irregulares, faixa na testa, chifrinhos. As 3 vacas e os 3 bezerros prontos; falta ver no jogo.
 - Prévia em 3D: `tools/filhotes/render3d.py` (moldes da galinha adulta e do filhote).
 
 ## 26.2 (famílias do enxofre e do cinábrio)
