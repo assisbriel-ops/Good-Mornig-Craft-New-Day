@@ -20,6 +20,7 @@ gatos2.familias2=lambda r:FAM[r] if r in FAM else _f2(r)
 LR,LB=(oklab(v[...,:3].reshape(-1,3)).reshape(32,64,3)[...,0] for v in(vr,vb))
 BR=(LB>.55)&(vb[...,3]>127)                             # onde o adulto GM e branco
 LISTRA=(.67+(LB-.31)*1.5-LR>.075)&~BR                   # as listras do laranja GM, no lugar delas
+GRAO={}                                                # quanto do volume e do grao do adulto GM cada pelagem usa (1 = tudo)
 def gira(c,p):
     if 'rot' not in c: return p
     r=np.radians(c['rot']); k=np.array(c['pv'],float); s=p-k; return np.array([s[0],s[1]*np.cos(r)+s[2]*np.sin(r),-s[1]*np.sin(r)+s[2]*np.cos(r)])+k
@@ -35,6 +36,7 @@ def adulto(r,mapa,seed=4):
                     else:
                         g=(LB[y,x]-.31)*(1.25 if k!='D' else .55) if not BR[y,x] else R.normal(-.01,.01)
                         if k=='W': g=g*.8 if not BR[y,x] else (LB[y,x]-.91)*.7
+                        g*=GRAO.get(r,1)
                         a=BT[r][k]+g+R.normal(0,.005); q=np.argsort(abs(oklab(fam[k])[:,0]-a))[:6]
                         viz=[t[y,x-1,:3] if x else None,t[y-1,x,:3] if y else None]
                         q=[z for z in q if not any(s is not None and (fam[k][z]==s).all() for s in viz)] or list(q); cor=fam[k][R.choice(q[:4])]
