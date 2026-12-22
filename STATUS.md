@@ -3,7 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
-- 22/12: bambu com fibra longa (bloco, descascado lateral e tábua): grão traçado de nó a nó, mesmo desenho e cor; antigos e versão "fibra picada" em `alternativos/`. Aprovado; falta ver no jogo. Próximo: topos, cerca, portão, broto e mosaico. Porta, alçapão e andaime o Gabriel vai refazer.
+- 22/12: bambu com fibra longa (bloco, descascado lateral e tábua, topo do bloco, cerca e portão): grão traçado de nó a nó, mesmo desenho e cor; antigos e versão "fibra picada" em `alternativos/`. Aprovado; falta ver no jogo. Próximo: topo descascado e mosaico. Porta, alçapão, andaime e broto o Gabriel vai refazer.
 - 22/12: carvão na ardósia (lateral e topo) refeito em cinza puro, com brilho; lateral finalizada à mão pelo Gabriel. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: cinzelados de ardósia, tufo (lateral e topo), tijolo do Nether e pedra-negra com o grão do próprio bloco, sem o grão da pedra. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: 16 vidros coloridos com o grão do vidro fumê (luz na diagonal, clara em cima e densa embaixo). Vidro transparente não muda. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
