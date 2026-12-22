@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/gm_fence_inventory",
+  "textures": {
+    "texture": "minecraft:block/cherry_fence",
+    "particle": "minecraft:block/cherry_planks"
+  }
+}
