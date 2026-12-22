@@ -4,7 +4,8 @@
 
 ## ✅ Feito
 - 22/12: alçapão distorcido girado 90 graus: ferros deitados e prego à esquerda, como na porta. Mesmos pixels; a porta não muda. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
-- 22/12: líquen brilhante agora é a espiral (bloco e ícone). A gota e as variações antigas em `alternativos/`. Aprovado; falta ver no jogo e as variações novas em espiral.
+- 22/12: líquen brilhante agora é a espiral (bloco e ícone), com 3 variações: duas espirais, virada e oval (40/20/20/20). A gota e as variações antigas em `alternativos/`. Aprovado; falta ver no jogo.
+- 22/12: esponja molhada refeita a partir da seca, com o centro mais encharcado (lateral, topo e base). Antigas em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: arbusto de azaleia (com e sem flor, e vasos) com motivo próprio: folhagem miúda podada, luz no meio do topo, barra irregular, flores longe da borda. Antigos em `alternativos/` (`_antes_199`). Aprovado; falta ver no jogo.
 - 22/12: folhas de azaleia floridas com 2 flores grandes nos vazios, sem tocar a borda nem cobrir as moitas; vaso de azaleia florida com a flor no meio. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: escadas de ardósia, pedra-negra e tufo polidos com textura própria: moldura acompanhando a escada, também nas quinas e de cabeça pra baixo. Versão de degrau corrido em `alternativos/`. Aprovado; falta ver no jogo.
@@ -33,7 +34,7 @@
 - 22/12: concreto (16 cores) novo: quase liso, nuances macias sem forma nem direção, pensado na parede montada. 4 variações por cor que encaixam entre si e o jogo sorteia (`*_concrete`, `*_concrete1` a `3`). Mesmas cores; preto 4% mais escuro. Pó sem mudança. Anterior em `alternativos/` (`*_antes_22-12`). Aprovado; falta ver no jogo.
 - 22/12: topo da moldura do portal do End com grão de pedra no buraco do olho. Aprovado; falta ver no jogo. Lateral e fundo (gosma) o Gabriel vai refazer.
 - 22/12: fundo dos arenitos (normal e vermelho) com grão em camadas e rejunte mais suave. Antigos e versão com o rejunte marcado em `alternativos/`. Aprovado; falta ver no jogo.
-- 22/12: esponja seca (lateral, topo e fundo) com poros desenhados, luz por esponja e quinas que não se fundem. Antigas e lateral de luz mais marcada em `alternativos/`. Aprovado; falta ver no jogo e refazer a molhada.
+- 22/12: esponja seca (lateral, topo e fundo) com poros desenhados, luz por esponja e quinas que não se fundem. Antigas e lateral de luz mais marcada em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: bambu com fibra longa (bloco, descascado lateral e tábua, topos, mosaico em espinha de peixe, cerca e portão): grão traçado de nó a nó, mesmo desenho e cor; antigos e versão "fibra picada" em `alternativos/`. Aprovado; falta ver no jogo. Porta, alçapão, andaime e broto o Gabriel vai refazer.
 - 22/12: carvão na ardósia (lateral e topo) refeito em cinza puro, com brilho; lateral finalizada à mão pelo Gabriel. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: cinzelados de ardósia, tufo (lateral e topo), tijolo do Nether e pedra-negra com o grão do próprio bloco, sem o grão da pedra. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
