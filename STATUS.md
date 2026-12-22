@@ -8,6 +8,7 @@
 - 22/12: escadas de ardósia, pedra-negra e tufo polidos com textura própria: moldura acompanhando a escada, também nas quinas e de cabeça pra baixo. Versão de degrau corrido em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: muros de ardósia, pedra-negra e tufo polidos com textura própria: poste com moldura completa e muro corrido, sem emenda a cada bloco. Mesmas cores. Aprovado; falta ver no jogo.
 - 22/12: bancada de flechas virou armarinho de duas portas na madeira do baú, a mesma do atril; em uma lateral só (leste), alvo e arco da GM encostados, com modelo próprio. Versão em bétula e antigos em `alternativos/`. Aprovado; falta ver no jogo.
+- 22/12: estante de livros (15 versões) com madeira nova em dois tons, entre a do baú e a nogueira, e tampo próprio; livros iguais. Antigas em `alternativos/`. Aprovado; falta ver no jogo e a estante entalhada combinando.
 - 22/12: porta de selva nova em palha trançada, vazada, amarrada com palha no lugar das dobradiças, sem maçaneta; alçapão e ícone da porta no mesmo conceito. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: protótipo de porta de selva com folha vazada em `prototipos/portas/selva_58_folha_vazada/` (fora do download).
 - 22/12: 3 protótipos de bancada de trabalho em `prototipos/bancada-de-trabalho/` (fora do download): marceneiro, toalha da GM e nove gavetinhas. O Gabriel gostou das três; falta decidir se uma entra.
