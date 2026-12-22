@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 22/12: escadas de ardósia, pedra-negra e tufo polidos com textura própria: moldura acompanhando a escada, também nas quinas e de cabeça pra baixo. Versão de degrau corrido em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: muros de ardósia, pedra-negra e tufo polidos com textura própria: poste com moldura completa e muro corrido, sem emenda a cada bloco. Mesmas cores. Aprovado; falta ver no jogo.
 - 22/12: bancada de flechas virou armarinho de duas portas na madeira do baú, a mesma do atril; em uma lateral só (leste), alvo e arco da GM encostados, com modelo próprio. Versão em bétula e antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: 3 protótipos de bancada de trabalho em `prototipos/bancada-de-trabalho/` (fora do download): marceneiro, toalha da GM e nove gavetinhas. O Gabriel gostou das três; falta decidir se uma entra.

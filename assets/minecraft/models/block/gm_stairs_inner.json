@@ -1,0 +1,197 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "particle": "#block"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        8,
+        16
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#block",
+          "cullface": "down"
+        },
+        "up": {
+          "uv": [
+            12.8,
+            0.0,
+            16.0,
+            3.2
+          ],
+          "texture": "#stairs"
+        },
+        "north": {
+          "uv": [
+            0.0,
+            4.8,
+            3.2,
+            6.4
+          ],
+          "texture": "#stairs",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            0,
+            8,
+            16,
+            16
+          ],
+          "texture": "#block",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            3.2,
+            4.8,
+            6.4,
+            6.4
+          ],
+          "texture": "#stairs",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            16,
+            16
+          ],
+          "texture": "#block",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        8,
+        8,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            14.4,
+            0.0,
+            16.0,
+            3.2
+          ],
+          "texture": "#stairs",
+          "cullface": "up"
+        },
+        "north": {
+          "uv": [
+            0.0,
+            3.2,
+            1.6,
+            4.8
+          ],
+          "texture": "#stairs",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ],
+          "texture": "#block",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            3.2,
+            3.2,
+            6.4,
+            4.8
+          ],
+          "texture": "#stairs"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            8
+          ],
+          "texture": "#block",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        8,
+        8
+      ],
+      "to": [
+        8,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            12.8,
+            1.6,
+            14.4,
+            3.2
+          ],
+          "texture": "#stairs",
+          "cullface": "up"
+        },
+        "north": {
+          "uv": [
+            1.6,
+            3.2,
+            3.2,
+            4.8
+          ],
+          "texture": "#stairs"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "texture": "#block",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            4.8,
+            3.2,
+            6.4,
+            4.8
+          ],
+          "texture": "#stairs",
+          "cullface": "west"
+        }
+      }
+    }
+  ]
+}

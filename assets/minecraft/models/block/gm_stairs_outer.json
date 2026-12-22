@@ -1,0 +1,143 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "particle": "#block"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        8,
+        16
+      ],
+      "faces": {
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#block",
+          "cullface": "down"
+        },
+        "up": {
+          "uv": [
+            6.4,
+            3.2,
+            9.6,
+            6.4
+          ],
+          "texture": "#stairs"
+        },
+        "north": {
+          "uv": [
+            9.6,
+            4.8,
+            12.8,
+            6.4
+          ],
+          "texture": "#stairs",
+          "cullface": "north"
+        },
+        "south": {
+          "uv": [
+            6.4,
+            1.6,
+            9.6,
+            3.2
+          ],
+          "texture": "#stairs",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            12.8,
+            4.8,
+            16.0,
+            6.4
+          ],
+          "texture": "#stairs",
+          "cullface": "west"
+        },
+        "east": {
+          "uv": [
+            3.2,
+            1.6,
+            6.4,
+            3.2
+          ],
+          "texture": "#stairs",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        8,
+        8,
+        8
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            8.0,
+            4.8,
+            9.6,
+            6.4
+          ],
+          "texture": "#stairs",
+          "cullface": "up"
+        },
+        "north": {
+          "uv": [
+            9.6,
+            3.2,
+            11.2,
+            4.8
+          ],
+          "texture": "#stairs"
+        },
+        "south": {
+          "uv": [
+            8.0,
+            0.0,
+            9.6,
+            1.6
+          ],
+          "texture": "#stairs",
+          "cullface": "south"
+        },
+        "west": {
+          "uv": [
+            14.4,
+            3.2,
+            16.0,
+            4.8
+          ],
+          "texture": "#stairs"
+        },
+        "east": {
+          "uv": [
+            3.2,
+            0.0,
+            4.8,
+            1.6
+          ],
+          "texture": "#stairs",
+          "cullface": "east"
+        }
+      }
+    }
+  ]
+}
