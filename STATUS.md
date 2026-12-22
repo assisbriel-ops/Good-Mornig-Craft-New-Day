@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 22/12: líquen brilhante agora é a espiral (bloco e ícone). A gota e as variações antigas em `alternativos/`. Aprovado; falta ver no jogo e as variações novas em espiral.
 - 22/12: arbusto de azaleia (com e sem flor, e vasos) com motivo próprio: folhagem miúda podada, luz no meio do topo, barra irregular, flores longe da borda. Antigos em `alternativos/` (`_antes_199`). Aprovado; falta ver no jogo.
 - 22/12: folhas de azaleia floridas com 2 flores grandes nos vazios, sem tocar a borda nem cobrir as moitas; vaso de azaleia florida com a flor no meio. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: escadas de ardósia, pedra-negra e tufo polidos com textura própria: moldura acompanhando a escada, também nas quinas e de cabeça pra baixo. Versão de degrau corrido em `alternativos/`. Aprovado; falta ver no jogo.
