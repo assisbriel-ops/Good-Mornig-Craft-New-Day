@@ -11,6 +11,8 @@ def faces(c):
        ((u+2*d+w,v+d),(w,h),P(xt,yt,zt),P(-1,0,0),P(0,-1,0),P(0,0,1)),
        ((u+d,v),(w,d),P(x0,yt,zt),P(1,0,0),P(0,0,-1),P(0,1,0)),
        ((u+d+w,v),(w,d),P(x0,y0,zt),P(1,0,0),P(0,0,-1),P(0,-1,0))]
+    if c.get('esp'):                                   # caixa espelhada (mirror)
+        E=np.array([-1,1,1.]); k=np.array([2*x0+w,0,0.]); F=[(a,b,o*E+k,i*E,j*E,n*E) for a,b,o,i,j,n in F]
     return [f for f in F if f[1][0] and f[1][1]]
 
 def render(tex, cubos, yaw=35, pitch=22, e=20, luz=True):
@@ -52,3 +54,13 @@ GALINHA=[dict(o=(-3,4,-3),s=(6,8,6),uv=(0,9),rot=90,pv=(0,8,0)),dict(o=(-2,9,-6)
  dict(o=(-4,7,-3),s=(1,4,6),uv=(24,13)),dict(o=(3,7,-3),s=(1,4,6),uv=(24,13))]
 GALINHA_FRIA=[dict(o=(-3,12,5),s=(6,8,6),uv=(0,9),rot=90,pv=(0,8,8)),dict(o=(0,10,7),s=(0,3,5),uv=(38,9),rot=90,pv=(0,8,8)),
  dict(o=(-3,13,-6.015),s=(6,3,4),uv=(44,0))]+GALINHA[1:]
+
+VACA=[dict(o=(-6,11,-5),s=(12,18,10),uv=(18,4),rot=90,pv=(0,19,2)),dict(o=(-4,16,-14),s=(8,8,6),uv=(0,0)),
+ dict(o=(-3,16,-15),s=(6,3,1),uv=(1,33)),dict(o=(-5,22,-12),s=(1,3,1),uv=(22,0)),dict(o=(4,22,-12),s=(1,3,1),uv=(22,0)),
+ dict(o=(-6,0,5),s=(4,12,4),uv=(0,16)),dict(o=(2,0,5),s=(4,12,4),uv=(0,16),esp=1),
+ dict(o=(-6,0,-7),s=(4,12,4),uv=(0,16)),dict(o=(2,0,-7),s=(4,12,4),uv=(0,16),esp=1)]
+BEZERRO=[dict(n='corpo',o=(-4,6,-6),s=(8,6,12),uv=(0,0)),dict(n='cabeca',o=(-3,9,-10),s=(6,6,5),uv=(0,18)),
+ dict(n='orelha',o=(3,14,-9),s=(1,2,1),uv=(8,29)),dict(n='orelha',o=(-4,14,-9),s=(1,2,1),uv=(4,29),esp=1),
+ dict(n='focinho',o=(-2,9,-11),s=(4,3,1),uv=(12,29)),
+ dict(n='perna',o=(-3.975,0,2),s=(3,6,3),uv=(22,27)),dict(n='perna',o=(.975,0,2),s=(3,6,3),uv=(34,27)),
+ dict(n='perna',o=(-3.975,0,-5),s=(3,6,3),uv=(22,18)),dict(n='perna',o=(.975,0,-5),s=(3,6,3),uv=(34,18))]
