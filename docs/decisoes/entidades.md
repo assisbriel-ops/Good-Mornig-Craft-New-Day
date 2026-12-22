@@ -81,3 +81,5 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `proximas/26.1/.../entity/wolf/wolf_spotted*_baby` · 22/12 · dálmata filhote: corpo manchado como o adulto; cabeça de recém-nascido, com uma orelha preta e outra branca e mancha só em um olho (tom mais claro do preto dele).
 - `proximas/26.1/.../entity/wolf/wolf_chestnut*_baby` · 22/12 · castanho filhote igual ao adulto: castanho em cima, barriga, pernas, faixa da testa e interior da orelha no claro dele.
 - `proximas/26.1/.../entity/wolf/wolf_striped*_baby` · 22/12 · listrado filhote de manchas grandes: cinza-azulado do adulto, poucas manchas escuras, uma orelha escura, ombros claros e laranja só nas sobrancelhas, bochechas e alto das pernas.
+- `proximas/26.1/.../entity/wolf/wolf_rusty*_baby` · 22/12 · ferrugem filhote igual ao adulto: dourado dele, focinho e orelhas escuras, pernas escurecendo até a pata.
+- `proximas/26.1/.../entity/wolf/wolf_black*_baby` · 22/12 · preto filhote de meias brancas: preto do adulto; patas, peito e ponta do rabo no branco do dálmata GM.
