@@ -106,3 +106,15 @@ LOBINHO=[dict(n='corpo',o=(-3,3,-4),s=(6,4,8),uv=(0,0)),dict(n='cabeca',o=(-2.99
  dict(n='perna',o=(-2.5,0,2),s=(2,3,2),uv=(0,22)),dict(n='perna',o=(.5,0,2),s=(2,3,2),uv=(8,22)),
  dict(n='perna',o=(-2.5,0,-4),s=(2,3,2),uv=(0,0)),dict(n='perna',o=(.5,0,-4),s=(2,3,2),uv=(20,0)),
  dict(n='rabo',o=(-1,5.3,2.2),s=(2,6,2),uv=(22,16),rot=248,pv=(0,5.6,3.2))]
+
+# gato (medidas do jogo Java 26.1; no rabo do filhote a ponta fica no alto da textura)
+GATO=[dict(n='corpo',o=(-2,-7,-18),s=(4,16,6),uv=(20,0),rot=90,pv=(0,12,-10)),dict(n='cabeca',o=(-2.5,7,-12),s=(5,4,5),uv=(0,0)),
+ dict(n='focinho',o=(-1.5,7,-13),s=(3,2,2),uv=(0,24)),dict(n='orelha',o=(-2,11,-9),s=(1,1,2),uv=(0,10)),dict(n='orelha',o=(1,11,-9),s=(1,1,2),uv=(6,10)),
+ dict(n='tras',o=(-2.1,0,6),s=(2,6,2),uv=(8,13)),dict(n='tras',o=(.1,0,6),s=(2,6,2),uv=(8,13)),
+ dict(n='frente',o=(-2.1,0,-5),s=(2,10,2),uv=(40,0)),dict(n='frente',o=(.1,0,-5),s=(2,10,2),uv=(40,0)),
+ dict(n='rabo',o=(-.5,1,8),s=(1,8,1),uv=(0,15),rot=51.6,pv=(0,9,8)),dict(n='rabo2',o=(-.5,-4,14),s=(1,8,1),uv=(4,15),rot=99,pv=(0,4,14))]
+GATINHO=[dict(n='corpo',o=(-2,2,-3),s=(4,3,7),uv=(0,8)),dict(n='cabeca',o=(-2.5,3,-6),s=(5,4,4),uv=(0,0)),
+ dict(n='focinho',o=(-1.5,2.99,-7),s=(3,2,1),uv=(18,3)),dict(n='orelha',o=(-2,7,-4),s=(1,1,2),uv=(18,0)),dict(n='orelha',o=(1,7,-4),s=(1,1,2),uv=(24,0)),
+ dict(n='perna',o=(-1.5,0,-2.5),s=(1,2,2),uv=(12,18)),dict(n='perna',o=(.5,0,-2.5),s=(1,2,2),uv=(18,18)),
+ dict(n='perna',o=(-1.5,0,1.5),s=(1,2,2),uv=(12,22)),dict(n='perna',o=(.5,0,1.5),s=(1,2,2),uv=(18,22)),
+ dict(n='rabo',o=(-.5,4,4),s=(1,1,5),uv=(0,18),rot=-32.5,pv=(0,4.893,3.915))]

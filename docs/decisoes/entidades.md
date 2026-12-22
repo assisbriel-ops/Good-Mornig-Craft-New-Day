@@ -85,3 +85,5 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `proximas/26.1/.../entity/wolf/wolf_black*_baby` · 22/12 · preto filhote de meias brancas: preto do adulto; patas, peito e ponta do rabo no branco do dálmata GM.
 - `proximas/26.1/.../entity/wolf/wolf_ashen*_baby` · 22/12 · cinzento filhote igual ao adulto: capa cinza, carinha, barriga e pernas claras, interior da orelha claro.
 - `proximas/26.1/.../entity/wolf/wolf_snowy*_baby` · 22/12 · neve filhote igual ao adulto: branco inteiro nos tons dele, patas um pouco mais escuras.
+- `proximas/26.1/.../entity/cat/cat_red_baby` · 22/12 · gato laranja filhote de peitinho branco: laranja e listras do adulto GM, riscos na testa, listras só no lombo; focinho, peito, barriga, meias e ponta do rabo no branco dele.
+- `proximas/26.1/.../entity/cat/cat_black_baby` · 22/12 · gato preto e branco filhote de smoking: preto do adulto GM, risca branca na testa, focinho, peito, barriga, meias e ponta do rabo brancos; olhos pretos e nariz rosa do adulto.
