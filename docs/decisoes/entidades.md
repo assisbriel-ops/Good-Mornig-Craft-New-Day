@@ -77,3 +77,5 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `proximas/26.1/.../entity/pig/pig_cold_baby` · 22/12 · filhote do porco cinza: cinza inteiro (sem a traseira branca do adulto), focinho mais claro.
 - `proximas/26.1/.../entity/sheep/sheep_baby` + `sheep_wool_baby` · 22/12 · cordeiro de cabecinha preta: preto, olhos e nariz da ovelha GM, lã dela só no corpo com borda picotada, pernas pretas.
 - `proximas/26.1/.../entity/wolf/wolf_baby` + `wolf_tame_baby` + `wolf_angry_baby` + `wolf_collar_baby` · 22/12 · cachorro caramelo filhote de barriguinha clara: pelo do adulto, barriga e patinhas no creme da ponta do rabo dele, interior da orelha todo claro; toquinha xadrez do adulto com o nó atrás, a mesma para todas as raças.
+- `proximas/26.1/.../entity/wolf/wolf_woods*_baby` · 22/12 · beagle filhote mais branquinho: cores do beagle GM, capa preta só no meio e na anca, ombros e bochechas brancos, faixa branca na testa.
+- `proximas/26.1/.../entity/wolf/wolf_spotted*_baby` · 22/12 · dálmata filhote: corpo manchado como o adulto; cabeça de recém-nascido, com uma orelha preta e outra branca e mancha só em um olho (tom mais claro do preto dele).
