@@ -70,19 +70,25 @@ def abrir(a):
         itens.append({'id': i, 'nome': i, 'arquivo': p.stem, **como_abrir(p, arr.shape[1], arr.shape[0]),
                       'png': base64.b64encode(dados).decode()})
         guia.append({'id': i, 'origem': origem, 'escala': a.escala, 'dados': dados})
-    doc = json.dumps({'id': sessao, 'chat': a.chat, 'criadoEm': agora.isoformat(), 'itens': itens}, ensure_ascii=False)
-    if len(doc.encode()) > LIMITE:
-        sys.exit('Imagens demais para um envio só. Divida em duas sessões.')
+    docs = [(limpo(f"{sessao}__{x['id']}"), json.dumps(
+        {'sessao': sessao, 'chat': a.chat, 'criadoEm': agora.isoformat(), 'ordem': n, **x}, ensure_ascii=False))
+        for n, x in enumerate(itens)]
+    for (_, doc), x in zip(docs, itens):
+        if len(doc.encode()) > LIMITE:
+            sys.exit(f"{x['id']}: imagem grande demais para o banco.")
     d = PASTA / sessao
-    d.mkdir(parents=True)
+    envio = Path(a.saida or '.').resolve() / sessao
+    for q in (d, envio):
+        q.mkdir(parents=True)
     for g in guia:
         (d / f"{g['id']}.base.png").write_bytes(g.pop('dados'))
     (d / 'itens.json').write_text(json.dumps(guia, ensure_ascii=False, indent=1))
-    (d / 'sessao.json').write_text(doc)  # para reabrir a mesma sessão depois
-    envio = Path(a.saida or '.').resolve() / f'{sessao}.json'
-    envio.write_text(doc)
     print('sessao:', sessao)
-    print('gravar em editor/sessao (op set):', envio)
+    print('somar na fila (op set, documento novo, sem ifVersion):')
+    for nome, doc in docs:
+        (d / f'{nome}.fila.json').write_text(doc)  # para recolocar na fila depois, se precisar
+        (envio / f'{nome}.json').write_text(doc)
+        print(f'  fila/{nome}  <-  {envio / nome}.json')
 
 
 def documentos(p):
@@ -107,7 +113,7 @@ def documentos(p):
 def aplicar(a):
     d = PASTA / a.sessao
     guia = {g['id']: g for g in json.loads((d / 'itens.json').read_text())}
-    feitos = 0
+    feitos = set()
     for f in a.resultados:
         for r in documentos(f):
             if r.get('sessao') != a.sessao:
@@ -156,9 +162,15 @@ def aplicar(a):
             o = REPO / guia[i]['origem']
             if guia[i]['escala'] == 1 and o.exists() and not np.array_equal(ler(o), base):
                 print('  ATENÇÃO: a origem mudou depois que a sessão abriu. Conferir antes de salvar por cima.')
-            feitos += 1
+            feitos.add(i)
     if not feitos:
         sys.exit('Nenhum resultado desta sessão nos arquivos.')
+    print('tirar da fila (delete), só depois de salvar:')
+    for i in sorted(feitos):
+        print('  fila/' + limpo(f'{a.sessao}__{i}'))
+    resto = [i for i in guia if i not in feitos]
+    if resto:
+        print('sem envio, continuam na fila:', ', '.join(resto))
 
 
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)

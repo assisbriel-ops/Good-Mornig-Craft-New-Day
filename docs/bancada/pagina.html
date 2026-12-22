@@ -1,6 +1,6 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Bancada de Texturas</title>
-<meta name="claude:search" content="Bancada de Texturas: editor de pixel art para texturas de Minecraft, com modos de bloco, animação e mob, camadas, mosaico, paleta e ferramentas de contraste e superfície. As imagens também chegam enviadas pelo Claude, em abas, e voltam para ele com OK, enviar.">
+<meta name="claude:search" content="Bancada de Texturas: editor de pixel art para texturas de Minecraft, com modos de bloco, animação e mob, camadas, mosaico, paleta e ferramentas de contraste e superfície. As imagens também chegam enviadas pelo Claude, numa fila de abas, e voltam para ele com OK, enviar.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&family=Pixelify+Sans:wght@600&display=swap">
@@ -141,11 +141,14 @@ kbd{font-family:var(--f-mono);font-size:10.5px;color:var(--muted);border:1px sol
 .sbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:var(--panel);border-bottom:1px solid var(--line);
   padding-block:8px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .abas{display:flex;gap:6px;flex:1;min-width:0;overflow-x:auto;padding:2px}
-.aba{flex:none;height:32px;padding:0 12px;border:1px solid var(--line);border-radius:var(--r);background:var(--well);max-width:260px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.aba{flex:none;height:32px;padding:0 12px;border:1px solid var(--line);border-radius:var(--r);background:var(--well);max-width:320px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .aba[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);font-weight:700}
 .aba.ed::after{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-left:8px;vertical-align:1px}
 #antes{touch-action:none;user-select:none}#antes[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent)}
-.aviso{flex-basis:100%;display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:var(--accent-soft);border:1px solid var(--accent);border-radius:var(--r);padding:6px 10px}
+.aba small{color:var(--muted);font-weight:400;margin-left:7px;font-size:12px}
+.aba.foi::after{content:"✓";color:var(--muted);margin-left:7px}
+.fecha{flex:none;width:32px;height:32px;margin-left:-4px;border:1px solid var(--line);border-radius:var(--r);background:transparent;color:var(--muted);font-size:17px;line-height:1}
+.fecha:hover{color:var(--danger);border-color:var(--danger)}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
 @media (max-width:860px){
@@ -182,7 +185,6 @@ kbd{font-family:var(--f-mono);font-size:10.5px;color:var(--muted);border:1px sol
   <div class="abas" id="abas" role="group" aria-label="Imagens"></div>
   <button class="btn" id="antes" aria-pressed="false" title="Segure para ver como a imagem chegou">Segure: antes</button>
   <button class="btn primary" id="enviar" title="Envia para o Claude as imagens que você mudou">OK, enviar</button>
-  <div class="aviso" id="aviso" role="status" hidden><span>O Claude mandou outras imagens. Envie as suas mudanças antes de abrir, senão elas ficam de fora.</span><button class="btn" id="trocar">Abrir as novas</button></div>
 </div>
 <div class="cbar" id="cbar" hidden>
   <div class="cgroup"><span class="lbl">Contraste e ruído</span>
@@ -1027,10 +1029,11 @@ $('palExtract').onclick=extractPalette;
 
 // ---------- itens enviados pelo Claude ----------
 // Cada imagem tem a própria mesa, separada da "Minha mesa" (a do localStorage 'bancada-v2').
-// Banco: lê editor/sessao; grava resultados/<sessao>__<item> e editor/retorno. Protocolo em docs/editor.md do repositório.
-let db=null, sessao=null, itens=[], pendente=null, minhaMesa=null, minhasNames=null, enviando=false;
-const RASC='bancada-rascunhos';   // {idSessao:{t,itens:{idItem:{t,px}}}}, só as 3 últimas sessões
-const chaveDe=id=>(sessao.id+'__'+id).replace(/[^\w-]/g,'_');
+// Fila: cada documento de fila/ é uma aba. Os chats só somam; sai quando o chat aplica o envio ou o Gabriel fecha.
+// Banco: lê fila/; grava resultados/<sessao>__<item> e editor/retorno. Protocolo em docs/editor.md do repositório.
+let db=null, itens=[], minhaMesa=null, minhasNames=null, enviando=false, primeira=true, fechar=null;
+const RASC='bancada-rascunhos';   // {idSessao:{t,itens:{idItem:{t,px}}}}
+const chaveDe=(ses,id)=>(ses+'__'+id).replace(/[^\w-]/g,'_');
 
 function guardaWs(){ return {layers,vis,act,frames,fstart,ticks,anim,mosaic,door,mob,mob32,mold,mobOver,mobModel,armsX,mobBuf,big,TW,TH,foco,undoS,redoS,nome:$('fname').value} }
 function poeWs(w){ ({layers,vis,act,frames,fstart,ticks,anim,mosaic,door,mob,mob32,mold,mobOver,mobModel,armsX,mobBuf,big,TW,TH,foco,undoS,redoS}=w); $('fname').value=w.nome;
@@ -1051,7 +1054,7 @@ function criaItem(meta,d){
   else if(w===B&&h===2*B)ws.foco={x:32,y:8,w,h};
   else { ws.TW=Math.ceil(w/B)*B+2*B; ws.TH=Math.ceil(h/B)*B+2*B; ws.foco={x:B,y:B,w,h} }
   ws.layers=[0,1,2].map(()=>new Uint8ClampedArray(ws.TW*ws.TH*4));
-  const it={meta,id:String(meta.id),w,h,orig:new Uint8ClampedArray(d.data),enviado:null,ws}; it.enviado=it.orig; poePixels(it,it.orig); return it }
+  const it={meta,id:String(meta.id),sessao:String(meta.sessao),chave:chaveDe(meta.sessao,meta.id),jaFoi:false,w,h,orig:new Uint8ClampedArray(d.data),enviado:null,ws}; it.enviado=it.orig; poePixels(it,it.orig); return it }
 function poePixels(it,px){ const ws=it.ws, n=it.w*4;
   if(ws.anim){ ws.frames=[]; for(let i=0;i<px.length;i+=B*B*4)ws.frames.push(px.slice(i,i+B*B*4)) }
   else if(ws.mob){ ws.mobBuf.fill(0); ws.mobBuf.set(px) }
@@ -1075,51 +1078,69 @@ function abreItem(alvo){ if(alvo===item)return; commit(); clearTimeout(saveT); s
   item=alvo; names=alvo?{...minhasNames}:minhasNames; poeWs(alvo?alvo.ws:minhaMesa); abas() }
 function abas(){ const el=$('abas'); el.textContent=''; if(!itens.length){ $('sbar').hidden=true; return }
   $('sbar').hidden=false;
-  const add=(txt,on,ed,fn,t)=>{ const b=document.createElement('button'); b.className='aba'+(ed?' ed':''); b.textContent=txt; b.title=t; b.setAttribute('aria-pressed',on?'true':'false'); b.onclick=fn; el.appendChild(b) };
-  add('Minha mesa',!item,false,()=>abreItem(null),'A sua mesa, separada das imagens do Claude');
-  itens.forEach(it=>{ const ed=mudou(it); add(String(it.meta.nome||it.id),it===item,ed,()=>abreItem(it),ed?'Tem mudança ainda não enviada':'') });
-  $('antes').hidden=!item }
+  const add=(txt,on,cls,fn,t,sub)=>{ const b=document.createElement('button'); b.className='aba'+cls; b.textContent=txt; b.title=t; b.setAttribute('aria-pressed',on?'true':'false'); b.onclick=fn;
+    if(sub){ const e=document.createElement('small'); e.textContent=sub; b.appendChild(e) } el.appendChild(b); return b };
+  add('Minha mesa',!item,'',()=>abreItem(null),'A sua mesa, separada das imagens do Claude');
+  itens.forEach(it=>{ const ed=mudou(it), on=it===item; const b=add(String(it.meta.nome||it.id),on,ed?' ed':it.jaFoi?' foi':'',()=>abreItem(it),ed?'Tem mudança ainda não enviada':it.jaFoi?'Enviada. Sai da fila quando o chat aplicar':'Esperando você',nomeChat(it.meta.chat));
+    if(on){ const x=document.createElement('button'); x.className='fecha'; x.textContent='×'; x.title='Tirar da fila'; x.setAttribute('aria-label','Tirar '+(it.meta.nome||it.id)+' da fila'); x.onclick=()=>tiraDaFila(it); el.appendChild(x);
+      if(it!==abas.vista){ abas.vista=it; b.scrollIntoView({block:'nearest',inline:'nearest'}) } } });
+  if(!item)abas.vista=null; $('antes').hidden=!item }
+const nomeChat=c=>{ const m=String(c||'').match(/^(.*?)-(\d+)$/); const t=(m?m[1]:String(c||'')).replace(/-/g,' '); return t?t[0].toUpperCase()+t.slice(1)+(m?` (${m[2]})`:''):'' };
 
 function lerRasc(){ try{ return JSON.parse(localStorage.getItem(RASC))||{} }catch{ return {} } }
 function saveItem(){ try{ const m=JSON.parse(localStorage.getItem('bancada-v2')); if(m&&m.L)localStorage.setItem('bancada-v2',JSON.stringify({...m,color,recent,grid:showGrid,transp,bg})) }catch{}
-  try{ const r=lerRasc(), s=r[sessao.id]=r[sessao.id]||{itens:{}}; s.t=Date.now(); s.itens[item.id]={t:Date.now(),px:b64(pixelsDe(item))};
-    Object.keys(r).sort((a,b)=>r[b].t-r[a].t).slice(3).forEach(k=>delete r[k]); localStorage.setItem(RASC,JSON.stringify(r)) }catch{}
+  try{ const r=lerRasc(), s=r[item.sessao]=r[item.sessao]||{itens:{}}; s.t=Date.now(); s.itens[item.id]={t:Date.now(),px:b64(pixelsDe(item))};
+    // guarda o rascunho de tudo que está na fila, mais as 3 últimas sessões que já saíram
+    const naFila=new Set(itens.map(i=>i.sessao)); Object.keys(r).filter(k=>!naFila.has(k)).sort((a,b)=>r[b].t-r[a].t).slice(3).forEach(k=>delete r[k]);
+    localStorage.setItem(RASC,JSON.stringify(r)) }catch{}
   abas() }
 
-async function abreSessao(s){
-  pendente=null; $('aviso').hidden=true; if(item)abreItem(null);
-  const novos=[], falhas=[]; let retomei=0; sessao=s;
-  const rasc=(lerRasc()[s.id]||{itens:{}}).itens;
-  for(const m of Array.isArray(s.itens)?s.itens:[]){ try{
-    const it=criaItem(m,imgData(await loadImg('data:image/png;base64,'+m.png))); let t=0;
-    let r=null; try{ const sn=await db.doc('resultados/'+chaveDe(it.id)).get(); r=sn.exists?sn.data():null }catch{}
-    if(r&&r.w===it.w&&r.h===it.h){ let px=null;
-      if(Array.isArray(r.diff)){ px=new Uint8ClampedArray(it.orig); for(const [x,y,c] of r.diff){ const v=parseInt(c,16); px.set([v>>>24,v>>>16&255,v>>>8&255,v&255],(y*it.w+x)*4) } }
-      else if(r.png)px=imgData(await loadImg('data:image/png;base64,'+r.png)).data;
-      if(px&&px.length===it.orig.length){ it.enviado=px; poePixels(it,px); t=Date.parse(r.enviadoEm)||0; retomei++ } }
-    const q=rasc[it.id]; if(q&&q.t>t){ const px=unb64(q.px); if(px.length===it.orig.length){ poePixels(it,px); if(!r)retomei++ } }
-    novos.push(it) }catch(e){ falhas.push(String(m.nome||m.id)) } }
-  if(sessao!==s)return;
-  itens=novos; abas(); if(novos.length)abreItem(novos[0]);
-  if(falhas.length)toast('Não abriu: '+falhas.join(', ')); else if(retomei)toast('Retomei de onde você parou.'); }
+async function montaItem(m){
+  const it=criaItem(m,imgData(await loadImg('data:image/png;base64,'+m.png))); let t=0;
+  let r=null; try{ const sn=await db.doc('resultados/'+it.chave).get(); r=sn.exists?sn.data():null }catch{}
+  if(r&&r.w===it.w&&r.h===it.h){ let px=null;
+    if(Array.isArray(r.diff)){ px=new Uint8ClampedArray(it.orig); for(const [x,y,c] of r.diff){ const v=parseInt(c,16); px.set([v>>>24,v>>>16&255,v>>>8&255,v&255],(y*it.w+x)*4) } }
+    else if(r.png)px=imgData(await loadImg('data:image/png;base64,'+r.png)).data;
+    if(px&&px.length===it.orig.length){ it.enviado=px; it.jaFoi=true; poePixels(it,px); t=Date.parse(r.enviadoEm)||0 } }
+  const q=(lerRasc()[it.sessao]||{itens:{}}).itens[it.id];
+  if(q&&q.t>t){ const px=unb64(q.px); if(px.length===it.orig.length)poePixels(it,px) }
+  return it }
+const ordem=(a,b)=>String(a.meta.criadoEm).localeCompare(String(b.meta.criadoEm))||(a.meta.ordem||0)-(b.meta.ordem||0);
+// a fila do banco mudou: soma o que chegou, tira só o que o chat já aplicou
+async function lerFila(docs,certo){
+  const novos=[], falhas=[], vivos=new Set(), vazia=!itens.length;
+  for(const m of docs){ const k=chaveDe(m.sessao,m.id); vivos.add(k); if(itens.some(i=>i.chave===k))continue;
+    try{ novos.push(await montaItem(m)) }catch{ falhas.push(String(m.nome||m.id)) } }
+  if(certo)for(const it of itens.filter(i=>!vivos.has(i.chave))){
+    if(mudou(it)&&!it.fechado){ db.doc('fila/'+it.chave).set(it.meta).catch(()=>{}); continue }   // saiu com mudança nova por enviar: volta para a fila
+    const i=itens.indexOf(it), seg=itens[i+1]||itens[i-1]||null; if(it===item)abreItem(seg); itens=itens.filter(x=>x!==it) }
+  itens=[...itens,...novos].sort(ordem); abas();
+  if((primeira||vazia)&&itens.length&&!item){ abreItem(itens.find(i=>!i.jaFoi||mudou(i))||itens[0]) }
+  else if(novos.length)toast(novos.length===1?`Chegou mais uma na fila: ${novos[0].meta.nome||novos[0].id}.`:`Chegaram mais ${novos.length} na fila.`);
+  if(certo||itens.length)primeira=false;
+  if(falhas.length)toast('Não abriu: '+falhas.join(', ')) }
+async function tiraDaFila(it){
+  if(mudou(it)&&fechar!==it){ fechar=it; setTimeout(()=>{ if(fechar===it)fechar=null },4000); toast('Tem mudança não enviada. Clique de novo no × para tirar mesmo assim.'); return }
+  fechar=null; it.fechado=true;
+  try{ await db.doc('fila/'+it.chave).delete() }catch(e){ it.fechado=false; toast('Não deu para tirar ('+(e?.code||'erro')+').'); return }
+  const i=itens.indexOf(it); if(i<0)return; const seg=itens[i+1]||itens[i-1]||null; if(it===item)abreItem(seg); itens=itens.filter(x=>x!==it); abas() }
 
 function pngDe(px,w,h){ const c=document.createElement('canvas'); c.width=w; c.height=h; c.getContext('2d').putImageData(new ImageData(new Uint8ClampedArray(px),w,h),0,0); return c.toDataURL('image/png').split(',')[1] }
 const hx=v=>v.toString(16).padStart(2,'0');
 async function enviar(){ if(enviando)return; if(!db){toast('Sem conexão com o Claude aqui. Abra pelo link do Claude.');return}
   commit(); const lista=itens.filter(mudou); if(!lista.length){toast('Nada novo para enviar.');return}
   enviando=true; $('enviar').disabled=true; $('enviar').textContent='Enviando…';
-  const agora=new Date().toISOString(), S=sessao, feitos=[];
+  const agora=new Date().toISOString(), feitos=[];
   try{ for(const it of lista){ const px=pixelsDe(it), diff=[];
       for(let i=0;i<px.length;i+=4)if(difere(px,it.orig,i)){ const p=i/4; diff.push([p%it.w,Math.floor(p/it.w),hx(px[i])+hx(px[i+1])+hx(px[i+2])+hx(px[i+3])]) }
       const g=diff.length>3000;
-      await db.doc('resultados/'+(S.id+'__'+it.id).replace(/[^\w-]/g,'_')).set({sessao:S.id,item:it.id,nome:String(it.meta.nome||''),w:it.w,h:it.h,alterados:diff.length,diff:g?null:diff,png:g?pngDe(px,it.w,it.h):null,enviadoEm:agora});
-      it.enviado=px; feitos.push(it.id) }
-    await db.doc('editor/retorno').set({sessao:S.id,itens:feitos,enviadoEm:agora});
+      await db.doc('resultados/'+it.chave).set({sessao:it.sessao,item:it.id,nome:String(it.meta.nome||''),w:it.w,h:it.h,alterados:diff.length,diff:g?null:diff,png:g?pngDe(px,it.w,it.h):null,enviadoEm:agora});
+      it.enviado=px; it.jaFoi=true; feitos.push({sessao:it.sessao,item:it.id}) }
+    await db.doc('editor/retorno').set({itens:feitos,enviadoEm:agora});
     toast('Enviado! Agora é só dizer "pronto" no chat.') }
   catch(e){ toast('Não deu para enviar ('+(e?.code||e?.message||'erro')+'). Tente de novo.') }
   enviando=false; $('enviar').disabled=false; $('enviar').textContent='OK, enviar'; abas() }
 $('enviar').onclick=enviar;
-$('trocar').onclick=()=>{ if(pendente)abreSessao(pendente) };
 
 // segurar para ver a original
 function verAntes(v){ v=v&&!!item; if(v===antes)return; antes=v; $('antes').setAttribute('aria-pressed',v?'true':'false'); render() }
@@ -1138,8 +1159,13 @@ function pintaAntes(img){ const w=img.width; for(let y=0;y<img.height;y++)for(le
   b.onclick=()=>{ const v=parseInt(h,16); setColor([v>>16&255,v>>8&255,v&255,255],false); setTool('pencil') }; $('marcas').appendChild(b) });
 
 async function conectar(){ try{ db=window.claude?.use?await window.claude.use('db'):null }catch{ db=null } if(!db)return;
-  db.doc('editor/sessao').onSnapshot(sn=>{ if(!sn.exists)return; const s=sn.data(); if(!s||!s.id||(sessao&&s.id===sessao.id))return;
-    if(itens.some(mudou)){ pendente=s; $('aviso').hidden=false } else abreSessao(s) },()=>{}) }
+  let vez=Promise.resolve();
+  db.collection('fila').onSnapshot(sn=>{ const docs=sn.docs.map(d=>d.data()).filter(m=>m&&m.sessao&&m.id&&m.png).sort((a,b)=>ordem({meta:a},{meta:b})), certo=!sn.metadata?.fromCache;
+    vez=vez.then(()=>lerFila(docs,certo)).catch(()=>{}) },()=>toast('Perdi a conexão com a fila. Recarregue a página.'));
+  // chat ainda no jeito antigo (editor/sessao com várias imagens): passa tudo para a fila
+  db.doc('editor/sessao').onSnapshot(async sn=>{ const s=sn.exists&&sn.data(); if(!s||!s.id||!Array.isArray(s.itens)||!s.itens.length)return;
+    try{ for(const [i,m] of s.itens.entries())await db.doc('fila/'+chaveDe(s.id,m.id)).set({...m,sessao:s.id,chat:s.chat||'',criadoEm:s.criadoEm||new Date().toISOString(),ordem:i});
+      await db.doc('editor/sessao').set({...s,itens:[],naFila:true}) }catch{} },()=>{}) }
 
 // ---------- toast ----------
 let toastT=null;
