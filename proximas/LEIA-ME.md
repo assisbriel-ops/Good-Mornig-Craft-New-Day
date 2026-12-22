@@ -53,6 +53,7 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Bezerro caramelo (`entity/cow/cow_warm_baby`, 64x64): caramelo da mãe, meias claras, estrelinha creme na testa, chifrinhos, orelhas na lateral. Falta ver no jogo.
 - Vaca marrom malhada (`entity/cow/cow_cold`, 64x64; em `1.21.5` como `cold_cow`): a GM no molde novo, pelo liso (camada extra de pelo vazia), chifres para a frente na cor do chifre dela. Versão peluda em `alternativos/proximas/26.1/`.
 - Bezerro malhado (`entity/cow/cow_cold_baby`, 64x64): marrom da mãe, manchas creme irregulares, faixa na testa, chifrinhos. As 3 vacas e os 3 bezerros prontos; falta ver no jogo.
+- Porquinho rosa (`entity/pig/pig_temperate_baby`, 32x32): pele da mãe, "pezinho na lama": pernas, barriga e queixo na lama das patas dela (#7D5B45 a #A2795D), orelhas em U, rabinho enrolado. O porco rosa adulto (`1.21.5/entity/pig/temperate_pig`) foi conferido e encaixa no molde novo; na 26.1 o nome dele é `pig_temperate`. Falta ver no jogo.
 - Prévia em 3D: `tools/filhotes/render3d.py` (moldes da galinha adulta e do filhote).
 
 ## 26.2 (famílias do enxofre e do cinábrio)
