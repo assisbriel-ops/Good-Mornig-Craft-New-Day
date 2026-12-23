@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 23/12: pedra-negra dourada com o fundo da pedra-negra bruta (antes era de tijolo), mesmas pepitas; grade de cobre manchada (e encerada) com as mesmas manchas, sem salpicos soltos. Antigas em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: breeze num azul um pouco mais calmo, ainda chamativo (é o oposto do blaze). Mesmo desenho. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: bancada de ferraria com as portinhas da bancada de trabalho (frente, lateral e base), sem os trechos pretos; mesmas ferramentas. Antigas em `alternativos/`. Aprovado; falta ver no jogo. Tampo em chapa única escovada, com o mesmo grão na faixa de ferro das laterais e borda contínua.
 - 23/12: capa do pacote (`pack.png`) agora é a cara da abóbora esculpida, sem texto. Antiga em `alternativos/`. Aprovado; falta ver no jogo.
