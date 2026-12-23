@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 23/12: gerador do desafio em cobre, com a abertura grande e a luz azul; sinistro com duas faixas de fita. Cofre (comum e sinistro) com cantoneiras nos lados e no topo. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: aldeão zumbi completo (era vanilla): 7 regiões e 14 profissões; nível dos aldeões, vivos e zumbis, virou faixa em volta do braço (fita antiga em `alternativos/`). Aprovado; falta ver no jogo.
 - 23/12: pedra-negra dourada com o fundo da pedra-negra bruta (antes era de tijolo), mesmas pepitas; grade de cobre manchada (e encerada) com as mesmas manchas, sem salpicos soltos. Antigas em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: breeze num azul um pouco mais calmo, ainda chamativo (é o oposto do blaze). Mesmo desenho. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
@@ -306,7 +307,7 @@
 ## 📋 Próximo
 - **Cavalo esqueleto (22/12):** simplificar. Tem informação demais: os ossos dos dois lados se embaralham quando se vê através dele.
 - **Ferramentas de cobre (16/12):** Gabriel vai dar uma olhada à mão nas 5 (`proximas/1.21.9/.../item/copper_*`).
-- **Câmaras de provação (08/12):** gerador da provação (comum e sinistro) no par do cofre; chave sinistra com a fita amarela; fita também no efeito do presságio da provação; tijolo de tufo cinzelado: conferir se as cores combinam com o tijolo de tufo.
+- **Câmaras de provação (08/12):** (gerador feito em 23/12); chave sinistra com a fita amarela; fita também no efeito do presságio da provação; tijolo de tufo cinzelado: conferir se as cores combinam com o tijolo de tufo.
 - **Pendências de 07/12 (Gabriel):**
   - Sculk: ajustar/colocar animação nas peças.
   - Água do cânone (vanilla) no pacote.
