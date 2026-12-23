@@ -106,3 +106,5 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `proximas/26.1/.../entity/horse/horse_gray_baby` · 23/12 · potrinho cinza clareando: cara e patas em degradê para o branco do cavalo branco GM; crina, rabo e cascos escuros.
 - `proximas/26.1/.../entity/horse/donkey_baby` · 23/12 · burrinho igual ao burro GM: focinho branco e barriga clara em degradê, crina curta e escura, orelhas compridas claras por dentro. A versão com a cruz nas costas não foi escolhida.
 - `proximas/26.1/.../entity/horse/mule_baby` · 23/12 · mulinha igual à mula GM: barriga caramelo em degradê, volta do olho clara, crina escura.
+- `proximas/26.1/.../entity/fox/fox_baby` + `fox_sleep_baby` · 23/12 · raposinha laranja igual ao adulto GM: patas e orelhas escuras, bochecha, peito e ponta do rabo brancos.
+- `proximas/26.1/.../entity/fox/fox_snow_baby` + `fox_snow_sleep_baby` · 23/12 · raposinha da neve: risca no lombo até a ponta preta do rabo, carinha, barriga e patas creme (cores do adulto GM), sem pintinhas.
