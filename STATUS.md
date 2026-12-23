@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 23/12: allay com grão calmo, olho escuro e asa creme mais curta (par do vex). Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: rocha-matriz com grão leve e tijolos de pedra-negra polida rachados com fundo áspero nos buracos. Mesmos desenhos. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: câmaras de provação: chave sinistra e efeito do presságio da provação com a fita amarela e preta do cofre (no efeito, uma faixa em cima e uma embaixo da caveira); tijolo de tufo cinzelado (lado e topo) nas cores do tijolo de tufo. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: vex com grão calmo e sem manchas; atacando ganhou cara brava, pele avermelhada e asas em fogo (antes era igual ao calmo). Antigos em `alternativos/`. Aprovado; falta ver no jogo.
