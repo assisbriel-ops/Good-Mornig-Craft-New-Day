@@ -137,3 +137,5 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `proximas/26.1/.../entity/horse/horse_skeleton_baby` · 23/12 · potrinho esqueleto vazado, como o adulto: cinzas do cavalo esqueleto GM, órbita escura, pescoço e rabo em vértebras. O fechado não foi escolhido.
 - `proximas/26.1/.../entity/horse/horse_brown_baby` · 23/12 · potrinho marrom de barriga e focinho cor de mel (caramelos claros da lhama creme GM), em degradê até as patas.
 - `proximas/26.1/.../entity/horse/horse_darkbrown_baby` · 23/12 · potrinho marrom escuro igual ao adulto GM: focinho acinzentado, crina e rabo escuros.
+- `proximas/26.1/.../entity/horse/horse_black_baby` · 23/12 · potrinho preto de carinha e patas prateadas em degradê (cinzas do cavalo cinza GM), olho no tom mais escuro do cavalo cinza para aparecer.
+- `proximas/26.1/.../entity/llama/llama_brown_baby` · 23/12 · lhaminha marrom de carinha e patas de leite (branco da lhama branca GM), irmã da creme e da cinza.
