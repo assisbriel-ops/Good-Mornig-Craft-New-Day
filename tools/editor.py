@@ -13,6 +13,7 @@ from PIL import Image
 PASTA = Path('/mnt/project-files/editor')
 REPO = Path(__file__).resolve().parent.parent
 NEON = {'ff0000', 'ffff00', '0000ff', '00ff00', 'ff8000', 'ff00ff'}  # marcadores da bancada
+LINK = 'https://claude.ai/artifact/7HTeLxrUXsvaRZJwFXSw7K'
 LIMITE = 250_000  # o banco aceita até 256 KiB por documento
 
 
@@ -71,7 +72,7 @@ def abrir(a):
                       'png': base64.b64encode(dados).decode()})
         guia.append({'id': i, 'origem': origem, 'escala': a.escala, 'dados': dados})
     docs = [(limpo(f"{sessao}__{x['id']}"), json.dumps(
-        {'sessao': sessao, 'chat': a.chat, 'criadoEm': agora.isoformat(), 'ordem': n, **x}, ensure_ascii=False))
+        {'sessao': sessao, 'chat': a.chat, 'criadoEm': agora.isoformat(), 'ordem': n, 'onde': a.onde, **x}, ensure_ascii=False))
         for n, x in enumerate(itens)]
     for (_, doc), x in zip(docs, itens):
         if len(doc.encode()) > LIMITE:
@@ -89,6 +90,7 @@ def abrir(a):
         (d / f'{nome}.fila.json').write_text(doc)  # para recolocar na fila depois, se precisar
         (envio / f'{nome}.json').write_text(doc)
         print(f'  fila/{nome}  <-  {envio / nome}.json')
+    print('link para mandar:', LINK + ('#celular' if a.onde == 'celular' else ''))
 
 
 def documentos(p):
@@ -178,6 +180,7 @@ sp = ap.add_subparsers(required=True)
 p = sp.add_parser('abrir')
 p.add_argument('--chat', required=True)
 p.add_argument('--escala', type=int, default=1, help='se a imagem está ampliada N vezes, volta para a nativa')
+p.add_argument('--onde', choices=['computador', 'celular'], default='computador', help='onde o Gabriel está')
 p.add_argument('--saida', help='pasta do json de envio (padrão: pasta atual)')
 p.add_argument('imagens', nargs='+')
 p.set_defaults(f=abrir)
