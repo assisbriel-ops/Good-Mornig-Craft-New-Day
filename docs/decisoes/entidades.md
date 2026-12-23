@@ -148,7 +148,7 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `proximas/26.1/.../entity/llama/llama_brown_baby` · 23/12 · lhaminha marrom de carinha e patas de leite (branco da lhama branca GM), irmã da creme e da cinza.
 - `proximas/26.1/.../entity/rabbit/rabbit_black` + `rabbit_black_baby` · 23/12 · coelho preto GM no molde novo, mesmas cores; filhote de barriguinha, focinho e patas em cinza claro (cinzas do coelho malhado GM), par do coelhinho cinza.
 - `entity/slime/magmacube` · 23-12 · gelatina de lava, irmã do slime: corpo laranja sem moldura, degradê do claro em cima ao vermelho embaixo, olhos escuros do basalto GM; laranja amarelado com 20% menos saturação para conviver com o basalto; miolo e lado de dentro das duas fatias dos olhos em lava acesa. Cores da lava, do bloco de magma e da pedra luminosa GM. Antigo em `alternativos/` (`_antes_23-12`).
-- `entity/panda/panda` · 23/12 · panda clássico: branco do urso polar e preto do gato preto da GM, manchas redondas nos olhos, colete e pernas pretos, traseira sem preto e rabinho em pompom claro.
+- `entity/panda/panda` · 23/12 · panda clássico: branco do urso polar e preto do gato preto da GM, manchas redondas nos olhos, colete, pernas e bumbum pretos, faixa branca só no meio do corpo e rabinho em pompom branco.
 - `entity/panda/lazy_panda` · 23/12 · o panda vermelho comum da GM, sem a máscara de dormir.
 - `entity/panda/worried_panda` · 23/12 · urso de óculos dos Andes: preto do gato preto GM, armação em volta dos olhos, focinho e babador no creme da ovelha.
 - `entity/panda/aggressive_panda` · 23/12 · urso do sol: pelo na sombra do cavalo marrom escuro GM; focinho, orelha e lua torta do peito no mesmo mel do cavalo creme.
