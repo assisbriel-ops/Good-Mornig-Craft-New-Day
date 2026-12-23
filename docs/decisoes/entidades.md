@@ -126,3 +126,5 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `proximas/26.1/.../entity/horse/horse_markings_whitefield_baby` · 23/12 · manchas brancas grandes espalhadas, diferentes de cada lado, contínuas entre as faces e de borda macia (brancos da marca adulta GM).
 - `proximas/26.1/.../entity/horse/horse_markings_whitedots_baby` · 23/12 · poucas pintas claras e macias, como no adulto GM.
 - `proximas/26.1/.../entity/panda/{aggressive,lazy,playful,weak,worried}_panda_baby` · 23/12 · pandinhas de acessório, carinha branca do pandinha vermelho e cores do adulto de cada um: tapa-olho, máscara de dormir com babinha, língua e laço no rabo, bochecha rosada, óculos. Olhos sempre simples, só os pontinhos (nada de olho fechado ou piscadinha).
+- `proximas/26.1/.../entity/horse/horse_markings_blackdots_baby` · 23/12 · pintas escuras soltas, redondas e macias (preto da marca adulta GM); o manto escuro igual ao adulto não foi escolhido.
+- `proximas/26.1/.../entity/equipment/llama_body/trader_llama_baby` · 23/12 · lhaminha do mercador: manta azul de barra vermelha e franja, coleira com sininho, sem cabresto. Cores da roupa da lhama do mercador GM.
