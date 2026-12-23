@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 23/12: ícones das portas de mangue, bétula, acácia e pinheiro iguais às portas novas. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: escada de bambu com os bambus dos degraus sempre deitados, na frente e no piso, em qualquer direção, nas quinas e de cabeça pra baixo; lateral em pé como a parede. Mesmas cores. A de mosaico não muda. Aprovado; falta ver no jogo.
 - 23/12: descrição do pacote (`pack.mcmeta`) com o nome oficial e a versão do jogo na segunda linha. Aprovado; falta ver no jogo.
 - 23/12: allay com grão calmo, olho escuro e asa creme mais curta (par do vex). Antigo em `alternativos/`. Aprovado; falta ver no jogo.
@@ -59,7 +60,7 @@
 - 22/12: ladrilho de ardósia refeito: peças grandes deitadas, mesma luz em todas, rejunte escuro no tom da família. Antigo em `alternativos/`. 4 variações de tom sorteadas. Rachado refeito com cantos lascados. 8 variações do rachado. Aprovado; falta ver no jogo.
 - 22/12: porta de bétula com veio novo e argola fosca; alçapão de bétula com veio, contraste da porta e pegador de madeira (serve de janela). Antigos em `alternativos/`. Aprovado; falta ver no jogo. Janelinha da porta aumentada à mão pelo Gabriel.
 - 22/12: atril novo na madeira do baú: ripas do tampo na horizontal, cabeceiras finas nas pontas, base com tábuas claras e escuras, sombra sutil no corpo. Formato do jogo intacto; embaixo do tampo e da base a madeira é a do próprio atril (antes, tábua de carvalho). Antigo em `alternativos/`. Aprovado; falta ver no jogo.
-- 22/12: porta de mangue com tela em arco e veio fio a fio, finalizada à mão pelo Gabriel; topo do portal do End com retoque à mão. Antigos em `alternativos/`. Aprovado; falta ver no jogo e o ícone `item/mangrove_door`.
+- 22/12: porta de mangue com tela em arco e veio fio a fio, finalizada à mão pelo Gabriel; topo do portal do End com retoque à mão. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: basalto liso com 10% da cor e sem os furos. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: alçapão de mangue com veio fio a fio e nó. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: cobre lapidado (4 estágios, variações e encerados, 24 texturas) com o desenho 1 px para cima, rejunte no topo e na base. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
@@ -92,7 +93,7 @@
 - 08/12: calcita polida (aro das vitrificadas) aprovada, em `proximas/26.4/` (família da calcita chega no 26.4); plano das famílias calcita, enxofre, cinábrio e resina em `docs/plano-familias.md`. Laboratórios do Gabriel guardados em `experimentos/laboratorio_tijolos/` e `experimentos/gm_gostei/`; mapa de motivos por família em `experimentos/mapa-motivos-familias.png` (rascunho, a decidir).
 - 08/12: calcita refeita como base clara das cerâmicas vitrificadas: creme do fundo delas (#DBD4C1), grão fino e manchas leves, sem aro. Antiga em `alternativos/`. Aprovado; falta ver no jogo. Próximo: família (tijolos e polida).
 - 07/12: Steve do pacote = Steve da GM original (chapéu e camisa azul), convertido de 64x32 para 64x64 (braço e perna esquerdos espelhados do direito, como o jogo faz). Falta ver no jogo.
-- 07/12: porta de mangue virou porta com tela: madeira na cor da tábua de mangue GM, tela creme com borda, pincelada sutil e maçaneta. Alçapão de mangue virou sunoko girado (ripas deitadas em casca aquecida, serve de janela). Antigos e variante +10% em `alternativos/`. Aprovado; falta ver no jogo e o ícone `item/mangrove_door`.
+- 07/12: porta de mangue virou porta com tela: madeira na cor da tábua de mangue GM, tela creme com borda, pincelada sutil e maçaneta. Alçapão de mangue virou sunoko girado (ripas deitadas em casca aquecida, serve de janela). Antigos e variante +10% em `alternativos/`. Aprovado; falta ver no jogo.
 - 07/12: porta de cerejeira (shoji) com moldura vinho da casca da cerejeira GM, veio, e papel washi 8% mais escuro com trama cruzada. Alçapão de cerejeira virou tatami (palha com faixa vinho). Antigos e alçapões alternativos (engawa, sunoko) em `alternativos/`. Aprovado; falta ver no jogo.
 - 07/12: bancada de ferraria (contêiner) refeita: lateral do bloco como painel (ferro em cima, tábuas embaixo) descendo por cima do papel do inventário, martelo da bigorna GM, seta 5 da bigorna em marca d'água, sombra oval no lugar do manequim (sem caixa). Antigo em `alternativos/`. Aprovado; falta ver no jogo (texto "Inventário" fica em cima da madeira; conferir a posição do manequim).
 - 07/12: alto-forno (contêiner) refeito: painel com as faixas da frente do bloco por cima do papel, boca do bloco no lugar do combustível (fundo escuro e quente, o carvão aparece), chama em 3 traços ondulados, setas ">>>" da bigorna GM mais finas e slot de entrada GM. Antigos em `alternativos/`. Aprovado; falta ver no jogo e padronizar com os outros contêineres.
