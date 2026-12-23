@@ -31,15 +31,61 @@ def pintar(molde,arte,fam,tam=(32,32),seed=5,ruido=.009):
                     b=[q for q in o if not any(z is not None and (px[q]==z).all() for z in viz)] or list(o)
                     t[y,x]=[*px[R.choice(b[:4])],255]
     return t
-def prancha(ops,linhas,saida,adulto,mA,mF,ea=14,ef=26,fundo=((136,158,104),(122,143,92))):
+def prancha(ops,linhas,saida,adulto,mA,mF,ea=14,ef=26,fundo=((136,158,104),(122,143,92)),antigo=None):
     """linhas=[(raca,a,b)]; ops[n]=(Image,texto)."""
     F=lambda t:ImageFont.truetype(FONTE,t); W=1500; o=Image.new('RGB',(W,620*len(linhas)),fundo[0]); d=ImageDraw.Draw(o)
     cola=lambda m,cx,b:o.paste(m,(int(cx-m.width/2),int(b-m.height)),m)
     for l,(r,a,b) in enumerate(linhas):
-        y0=l*620; d.rectangle((0,y0,W,y0+620),fill=fundo[l%2]); d.text((20,y0+28),'o adulto, já na GM',font=F(24),fill='white')
-        cola(render(adulto(r),mA,38,20,ea),200,y0+400); cola(render(adulto(r),mA,0,14,ea*.7),200,y0+590)
+        y0=l*620; d.rectangle((0,y0,W,y0+620),fill=fundo[l%2]); d.text((20,y0+28),'o adulto no molde novo' if antigo else 'o adulto, já na GM',font=F(24),fill='white')
+        cola(render(adulto(r),mA,38,20,ea),200,y0+400)
+        if antigo:
+            cola(render(antigo[0](r),antigo[1],38,20,ea*.55),105,y0+565); cola(render(adulto(r),mA,215,28,ea*.6),285,y0+565)
+            for x,tx in((105,'como é hoje'),(285,'de costas')): d.text((x,y0+585),tx,font=F(18),fill='white',anchor='mm')
+        else: cola(render(adulto(r),mA,0,14,ea*.7),200,y0+590)
         for n,cx in((a,650),(b,1210)):
-            im,tx=ops[n]; d.text((cx-230,y0+12),str(n),font=F(44),fill='white'); d.text((cx-170,y0+28),tx,font=F(24),fill='white')
+            im,tx=ops[n]; d.text((cx-230,y0+12),str(n),font=F(44),fill='white'); d.text((cx-(170 if n<10 else 155),y0+28),tx,font=F(24),fill='white')
             cola(render(im,mF,38,20,ef),cx,y0+390)
             for dx,y in zip((-235,-110,65,215),(0,-90,90,215)): cola(render(im,mF,y,14 if y!=215 else 28,ef*.35),cx+dx,y0+590)
     o.save(saida)
+def arvore(partes):
+    """Molde igual ao do jogo, com pecas dentro de pecas. partes=[(nome,pai,(x,y,z),(rx,ry,rz),[(uv,origem,tamanho)])], medidas do Java."""
+    S=np.diag([1,-1,1,1.]); mats={None:np.eye(4)}; out=[]
+    for nome,pai,(x,y,z),(a,b,g),cx in partes:
+        ca,sa,cb,sb,cg,sg=np.cos(a),np.sin(a),np.cos(b),np.sin(b),np.cos(g),np.sin(g)
+        X=np.array([[1,0,0],[0,ca,-sa],[0,sa,ca]]); Y=np.array([[cb,0,sb],[0,1,0],[-sb,0,cb]]); Z=np.array([[cg,-sg,0],[sg,cg,0],[0,0,1]])
+        T=np.eye(4); T[:3,:3]=Z@Y@X; T[:3,3]=x,y,z; mats[nome]=mats[pai]@T
+        M=S@mats[nome]@S; M[1,3]+=24
+        out+=[dict(n=nome,o=(o[0],-(o[1]+s[1]),o[2]),s=s,uv=uv,M=M) for uv,o,s in cx]
+    return out
+
+def recorta(origem,molde_o,destino,mapa,tam,seed=2):
+    """Leva o pelo do adulto para outro molde, face por face, sem repetir pixel quando estica. mapa: {peca nova: peca velha}."""
+    t=np.zeros((*tam,4)); R=np.random.default_rng(seed); po={}; pal=np.unique(origem[opaco(origem)][:,:3],axis=0); lp=oklab(pal)
+    for c in molde_o: po.setdefault(c['n'],c)
+    for c in {d['n']:d for d in destino}.values():
+        for nf,((u,v),(w,h),*_),((a,b),(ww,hh),*_) in zip(FACES,faces(c),faces(po[mapa[c['n']]])):
+            ix=lambda n,m:np.arange(n) if n==m else np.minimum(((np.arange(n)+.5)*m/n).astype(int),m-1)
+            X,Y=ix(w,ww),ix(h,hh)
+            for j in range(h):
+                for i in range(w):
+                    p=origem[b+Y[j],a+X[i],:3]; rep=(i and X[i]==X[i-1]) or (j and Y[j]==Y[j-1])
+                    if rep:
+                        o=np.argsort(np.linalg.norm(lp-oklab(p),axis=1))[:5]; viz=[t[v+j,u+i-1,:3] if i else p,t[v+j-1,u+i,:3] if j else p]
+                        o=[q for q in o if not any((pal[q]==z).all() for z in viz)]; p=pal[R.choice(o)] if o else p
+                    t[v+j,u+i]=[*p,255]
+    return t
+def mescla(t,molde,arte,alvo,seed=4):
+    """Pinta por cima em degrade: arte[peca][face]=linhas de 0 (fica) a 9 (cor nova inteira). alvo = cores da GM. Lados da frente para tras."""
+    t=t.copy(); R=np.random.default_rng(seed); alvo=np.asarray(alvo,float)
+    for c in {d['n']:d for d in molde}.values():
+        a=arte.get(c['n']) or arte.get(c['n'][:-1])
+        if not a: continue
+        for nf,((u,v),(w,h),*_) in zip(FACES,faces(c)):
+            m=a.get(nf,a.get('dir') if nf=='esq' else None) if isinstance(a,dict) else a*h if len(a)==1 else a
+            if m is None: continue
+            if not isinstance(a,dict): m=[str(a[min(j,len(a)-1)])*w for j in range(h)]
+            assert len(m)==h and all(len(s)==w for s in m),(c['n'],nf,(w,h),m)
+            for j,s in enumerate(m):
+                for i,k in enumerate(s[::-1] if nf=='dir' else s):
+                    f=int(k)/9; t[v+j,u+i,:3]=t[v+j,u+i,:3]*(1-f)+alvo[R.integers(len(alvo))]*f
+    return t
