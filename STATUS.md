@@ -4,7 +4,7 @@
 
 ## ✅ Feito
 - 23/12: breeze num azul um pouco mais calmo, ainda chamativo (é o oposto do blaze). Mesmo desenho. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
-- 23/12: bancada de ferraria com as portinhas da bancada de trabalho (frente, lateral e base), sem os trechos pretos; mesmas ferramentas. Antigas em `alternativos/`. Aprovado; falta ver no jogo. Em revisão: tampo.
+- 23/12: bancada de ferraria com as portinhas da bancada de trabalho (frente, lateral e base), sem os trechos pretos; mesmas ferramentas. Antigas em `alternativos/`. Aprovado; falta ver no jogo. Tampo em chapa única escovada, com o mesmo grão na faixa de ferro das laterais e borda contínua.
 - 23/12: capa do pacote (`pack.png`) agora é a cara da abóbora esculpida, sem texto. Antiga em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: vidro colorido (16 cores) sem o véu esbranquiçado: mais transparente e com a cor mais funda. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: os pandas viraram uma turma de ursos: comum = panda clássico de bumbum preto e rabinho branco, preguiçoso = panda vermelho (sem acessório), preocupado = urso de óculos, bravo = urso do sol, brincalhão = urso pardo, dengoso = pardo escuro. Antigos (vermelhos com acessórios) em `alternativos/`. Aprovado; falta ver no jogo. O raro (`brown_panda`) é um ursinho de pelúcia, finalizado à mão pelo Gabriel. Os 7 pandinhas filhotes da 26.1 ainda são vermelhos e não combinam com os adultos novos.
