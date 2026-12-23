@@ -134,6 +134,8 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `proximas/26.1/.../entity/dolphin/dolphin_baby` · 23/12 · golfinho filhote igual ao adulto GM (43): rosa com a barra clara só embaixo, olho de 1 pixel no lado.
 - `proximas/26.1/.../entity/squid/squid_baby` · 23/12 · lulinha igual à lula adulta GM (1): mesmo degradê vermelho encolhido, olhos 2x2 com a pupila para cima, boca com dentinhos.
 - `entity/squid/glow_squid` e `proximas/26.1/.../entity/squid/glow_squid_baby` · 23/12 · olhos no mesmo lugar dos da lula vermelha, com a pupila para baixo e a sombrinha embaixo; filhote (5) igual à adulta. A antiga, de olhos embaixo do corpo, está em `alternativos/`.
+- `proximas/26.1/.../entity/bear/polarbear_baby` · 23/12 · ursinho polar (7): brancos do adulto GM, com o creme das patas subindo em degradê até a parte de baixo do corpo. Se o adulto for refeito, acertar junto.
+- `proximas/26.1/.../entity/goat/goat_baby` · 23/12 · cabritinho (9): marrom, faixa e focinho creme da cabra GM, com barriguinha creme em degradê.
 - `proximas/26.1/.../entity/horse/horse_zombie_baby` · 23/12 · potrinho zumbi: verdes, crina e olho branco do cavalo zumbi GM, sem machucado, com as costelas aparecendo de leve.
 - `proximas/26.1/.../entity/horse/horse_skeleton_baby` · 23/12 · potrinho esqueleto vazado, como o adulto: cinzas do cavalo esqueleto GM, órbita escura, pescoço e rabo em vértebras. O fechado não foi escolhido.
 - `proximas/26.1/.../entity/horse/horse_brown_baby` · 23/12 · potrinho marrom de barriga e focinho cor de mel (caramelos claros da lhama creme GM), em degradê até as patas.
