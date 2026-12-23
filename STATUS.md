@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 23/12: topo do alto-forno retocado à mão pelo Gabriel. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: contêineres do defumador e do alto-forno de volta à chapa clara simples, sem painel, cada um com o próprio fogo e a própria seta. Painéis em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: slime em gelatina limpa, sem moldura, com o miolo aceso por dentro, perto do tom de antes. Tom mais fundo e antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: respingo da gota que pinga no azul do Vanilla, com degradê macio (vale também para nadar e cair na água); no espirro da chuva, a gota de 3 pixels virou 2. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
