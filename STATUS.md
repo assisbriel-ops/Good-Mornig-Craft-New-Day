@@ -38,7 +38,7 @@
 - 23/12: potrinhos da 26.1 começaram em `proximas/26.1/`: branco, creme, castanho e cinza prontos, burrinho, mulinha e lhaminhas branca, creme e cinza e as marcas de risca e meias, manchas grandes, pintas claras e pintas pretas, a roupa da lhaminha do mercador e os potrinhos zumbi e esqueleto também; falta ver no jogo. Pata da lhama branca e meias do cavalo adulto corrigidas. Marrom, marrom escuro, preto e a lhaminha marrom prontos: potrinhos e lhaminhas completos.
 - 22/12: filhotes da 26.1 (Tiny Takeover) começaram em `proximas/26.1/`: patinho amarelinho (filho do pato branco), de capinha marrom (filho do pato-real) e branco de risca escura (filho do pato-de-cauda-longa). Aprovados; falta ver no jogo. As 3 vacas no molde novo e os 3 bezerros também prontos. Os 3 porquinhos prontos (rosa na lama, javali de listras sutis, cinza inteiro) e cordeiro de cabecinha preta pronto: fazenda completa. Cachorro caramelo filhote pronto (normal, manso, bravo e toquinha). Beagle, dálmata, castanho, listrado, ferrugem, preto, cinzento e neve filhotes prontos (normal, manso, bravo): 9 raças completas. Gatinhos: laranja de peitinho branco e preto e branco de smoking, siamês e jaguatirica prontos. Tricolor, rajado, Jellie, persa, ragdoll, britânico e branco prontos, adulto e filhote, todo preto e a coleira (lencinho xadrez): gatos completos, falta ver no jogo. Próximo: cavalos, burro, mula e lhamas filhotes.
 - 22/12: alçapão de pinheiro com tábuas largas deitadas, sem puxador e com luz igual dos dois lados; núcleo pesado em ferro forjado liso. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
-- 23/12: filhotes da floresta (26.1) começaram em `proximas/26.1/`: raposinhas laranja e da neve prontas, acordadas e dormindo. Coelhos cinza, bege, dourado, canela, branco, malhado, assassino e preto prontos, adulto (no molde novo da 26.1) e filhote. Abelhinhas prontas (normal, brava e com pólen). Falta ver no jogo. 7 pandinhas prontos. 5 axolotinhos, tartaruguinha, golfinho e as 2 lulinhas prontos, com a lula brilhante adulta de olhos no lugar dos da vermelha. Ursinho polar, cabritinho, tatuzinho, camelinho e stridinhos prontos. Próximo: hoglin adulto do zero, depois o filhote e o zoglin.
+- 23/12: filhotes da floresta (26.1) começaram em `proximas/26.1/`: raposinhas laranja e da neve prontas, acordadas e dormindo. Coelhos cinza, bege, dourado, canela, branco, malhado, assassino e preto prontos, adulto (no molde novo da 26.1) e filhote. Abelhinhas prontas (normal, brava e com pólen). Falta ver no jogo. 7 pandinhas prontos. 5 axolotinhos, tartaruguinha, golfinho e as 2 lulinhas prontos, com a lula brilhante adulta de olhos no lugar dos da vermelha. Ursinho polar, cabritinho, tatuzinho, camelinho e stridinhos prontos. Zoglin adulto refeito (javali do mundo real). Próximo: filhotes do hoglin e do zoglin.
 - 22/12: arenitos cinzelados (claro e vermelho) com nuance de camadas de areia; porta de pinheiro com veio suave e argola em ferro fosco. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: cercas de 10 madeiras (com carmesim e distorcido) com textura própria, recortada da tábua: poste sem emenda em pé, rejunte alinhado às travessas e uma divisão por travessa. Mesmas cores. Bambu não muda. Portão com desenho próprio em 8 madeiras: tábua em pé no meio, ripas inteiras; o do carmesim e o do distorcido ficam como eram. Aprovado; falta ver no jogo.
 - 22/12: alçapão de cerejeira (tatami) com a palha variando de leve em cada fio e a faixa vinho sem lado escuro. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
@@ -306,8 +306,6 @@
 - **Câmaras de provação (08/12):** gerador da provação (comum e sinistro) no par do cofre; chave sinistra com a fita amarela; fita também no efeito do presságio da provação; tijolo de tufo cinzelado: conferir se as cores combinam com o tijolo de tufo.
 - **Pendências de 07/12 (Gabriel):**
   - Sculk: ajustar/colocar animação nas peças.
-  - Porco do Nether (hoglin) próprio: hoje é o da Jolicraft recolorido.
-  - Zoglin (porco do Nether zumbi): conferir a orelha.
   - Água do cânone (vanilla) no pacote.
   - Terracota vitrificada preta: mais lisa e brilhante, superfície levemente reflexiva.
   - Besta: diferença sutil de cor em relação ao arco (hoje é o arco com um cabo).
@@ -326,7 +324,6 @@
 - Rodada 29/11 em espera (opções já mostradas): para-raios simplificado, cobre cortado com menos grão.
 - Ícones de slot vazio da armadura (`empty_armor_slot_*`, também no inventário) em contorno marrom, diferente dos outros cinza pintados: Gabriel decide depois.
 - Piglin bruto "sem uma orelha" no jogo: a textura tem as duas orelhas (iguais às do piglin); falta print para achar a causa.
-- Zoglin: ainda é o desenho antigo do hoglin em marrom (sem crina, mancha borrada no dorso, disco de nariz, presas mais brancas que o osso GM). Decidir se segue o hoglin novo.
 
 ## 📥 Inbox (imagens soltas para organizar)
 - `polished_deepslate/tuff/blackstone_slab_side_alt1`: laje dupla com a moldura recortada em cada metade (versão mecânica, alternativa).
