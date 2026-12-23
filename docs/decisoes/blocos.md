@@ -220,3 +220,4 @@ Regra das variações (25-11): toda variação = bloco principal intacto por bai
 - `block/cake_bottom` · 23-12 · mesmo desenho e cores do pão de ló, sem pixels repetidos. Antigo em `alternativos/` (`_antes_25`).
 - `block/cherry_door_top/bottom` · 23-12 · fica como está, fora da revisão de grão (decisão do Gabriel).
 - `block/blast_furnace_top` · 23-12 · mesmo desenho, retocado à mão pelo Gabriel: brilhos do aro mais calmos e sem os pontos escuros soltos. Antigo em `alternativos/` (`_antes_23-12`).
+- `block/*_stained_glass` (16 cores) · 23-12 · sem o véu esbranquiçado: miolo 20% mais transparente e cor mais funda (−10% de claridade, +12% de saturação), como vitral; o branco só ficou mais transparente. Mesma nuance diagonal, moldura e cantos. Antigos em `alternativos/` (`_antes_23-12`).

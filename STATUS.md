@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 23/12: vidro colorido (16 cores) sem o véu esbranquiçado: mais transparente e com a cor mais funda. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: panda clássico em `prototipos/pandas/` (fora do download): preto e branco, olho redondo, colete preto inteiro na frente e traseira toda branca. Aprovado; falta o Gabriel decidir em qual das 7 personalidades do jogo ele entra. Próximos: outros tipos de urso.
 - 23/12: cubo de magma novo, gelatina de lava irmã do slime, com lava acesa por dentro quando pula. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: topo do alto-forno retocado à mão pelo Gabriel. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
