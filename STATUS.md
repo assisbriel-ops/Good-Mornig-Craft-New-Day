@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 23/12: câmaras de provação: chave sinistra e efeito do presságio da provação com a fita amarela e preta do cofre (no efeito, uma faixa em cima e uma embaixo da caveira); tijolo de tufo cinzelado (lado e topo) nas cores do tijolo de tufo. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: vex com grão calmo e sem manchas; atacando ganhou cara brava, pele avermelhada e asas em fogo (antes era igual ao calmo). Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: obsidiana, obsidiana chorona e composto da composteira com grão leve. Mesmos desenhos e cores. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: gerador do desafio em cobre, com a abertura grande e a luz azul; sinistro com duas faixas de fita. Cofre (comum e sinistro) com cantoneiras nos lados e no topo. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
@@ -309,7 +310,6 @@
 ## 📋 Próximo
 - **Cavalo esqueleto (22/12):** simplificar. Tem informação demais: os ossos dos dois lados se embaralham quando se vê através dele.
 - **Ferramentas de cobre (16/12):** Gabriel vai dar uma olhada à mão nas 5 (`proximas/1.21.9/.../item/copper_*`).
-- **Câmaras de provação (08/12):** (gerador feito em 23/12); chave sinistra com a fita amarela; fita também no efeito do presságio da provação; tijolo de tufo cinzelado: conferir se as cores combinam com o tijolo de tufo.
 - **Pendências de 07/12 (Gabriel):**
   - Sculk: ajustar/colocar animação nas peças.
   - Água do cânone (vanilla) no pacote.
