@@ -135,3 +135,5 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `proximas/26.1/.../entity/squid/squid_baby` · 23/12 · lulinha igual à lula adulta GM (1): mesmo degradê vermelho encolhido, olhos 2x2 com a pupila para cima, boca com dentinhos.
 - `proximas/26.1/.../entity/horse/horse_zombie_baby` · 23/12 · potrinho zumbi: verdes, crina e olho branco do cavalo zumbi GM, sem machucado, com as costelas aparecendo de leve.
 - `proximas/26.1/.../entity/horse/horse_skeleton_baby` · 23/12 · potrinho esqueleto vazado, como o adulto: cinzas do cavalo esqueleto GM, órbita escura, pescoço e rabo em vértebras. O fechado não foi escolhido.
+- `proximas/26.1/.../entity/horse/horse_brown_baby` · 23/12 · potrinho marrom de barriga e focinho cor de mel (caramelos claros da lhama creme GM), em degradê até as patas.
+- `proximas/26.1/.../entity/horse/horse_darkbrown_baby` · 23/12 · potrinho marrom escuro igual ao adulto GM: focinho acinzentado, crina e rabo escuros.
