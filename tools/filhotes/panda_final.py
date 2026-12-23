@@ -1,5 +1,5 @@
 """Salva os cinco pandinhas de acessorio. 32 e 33 = 28 e 29 com olhos de pontinho, como o 24."""
-import sys; sys.path[:0]=['tools/filhotes','/mnt/project-files/filhotes/floresta/panda']
+import sys; sys.path[:0]=['/mnt/project-files/filhotes/floresta/panda']
 from panda2 import *
 B='proximas/26.1/assets/minecraft/textures/entity/panda/'
 for a in(soneca,gravata): a['cabeca']['frente'][0][2]=clara['cabeca']['frente'][0][2]
