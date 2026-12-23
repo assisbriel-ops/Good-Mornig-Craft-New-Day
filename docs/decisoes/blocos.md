@@ -221,3 +221,4 @@ Regra das variações (25-11): toda variação = bloco principal intacto por bai
 - `block/cherry_door_top/bottom` · 23-12 · fica como está, fora da revisão de grão (decisão do Gabriel).
 - `block/blast_furnace_top` · 23-12 · mesmo desenho, retocado à mão pelo Gabriel: brilhos do aro mais calmos e sem os pontos escuros soltos. Antigo em `alternativos/` (`_antes_23-12`).
 - `block/*_stained_glass` (16 cores) · 23-12 · sem o véu esbranquiçado: miolo 20% mais transparente e cor mais funda (−10% de claridade, +12% de saturação), como vitral; o branco só ficou mais transparente. Mesma nuance diagonal, moldura e cantos. Antigos em `alternativos/` (`_antes_23-12`).
+- `block/smithing_table_front/side/bottom` · 23-12 · madeira e moldura escura da `crafting_table` GM (duas portinhas com vão no meio), sem preto; ferramentas e faixa de ferro iguais, com variação leve. Antigos em `alternativos/` (`_antes_28`).

@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 23/12: bancada de ferraria com as portinhas da bancada de trabalho (frente, lateral e base), sem os trechos pretos; mesmas ferramentas. Antigas em `alternativos/`. Aprovado; falta ver no jogo. Em revisão: tampo.
 - 23/12: capa do pacote (`pack.png`) agora é a cara da abóbora esculpida, sem texto. Antiga em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: vidro colorido (16 cores) sem o véu esbranquiçado: mais transparente e com a cor mais funda. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: panda clássico em `prototipos/pandas/` (fora do download): preto e branco, olho redondo, colete preto inteiro na frente e traseira toda branca. Também o urso pardo (castanho de focinho mel, o preferido) e o pardo escuro (chocolate de focinho creme). Aprovados; falta o Gabriel decidir em qual das 7 personalidades do jogo cada um entra. Próximos: outros tipos de urso.
