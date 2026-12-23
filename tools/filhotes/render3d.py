@@ -25,6 +25,7 @@ def render(tex, cubos, yaw=35, pitch=22, e=20, luz=True):
         return x*e, -(p[1]*np.cos(b)-z*np.sin(b)*-1*-1)*e if False else (-(p[1]*np.cos(b)+z*np.sin(b))*e), z*np.cos(b)-p[1]*np.sin(b)
     for c in cubos:
         def rot(p,vec=False):
+            if 'M' in c: return c['M'][:3,:3]@p+(0 if vec else c['M'][:3,3])   # molde em arvore (pintor.arvore)
             for eixo,g,pv in c.get('giros',()):        # varios giros em ordem: (eixo 'x' ou 'z', graus, pivo)
                 r=np.radians(g); k=np.array(pv,float)*(0 if vec else 1); s=p-k; C,S=np.cos(r),np.sin(r)
                 p=(np.array([s[0],s[1]*C+s[2]*S,-s[1]*S+s[2]*C]) if eixo=='x' else np.array([s[0]*C+s[1]*S,-s[0]*S+s[1]*C,s[2]]))+k
@@ -152,3 +153,13 @@ BURRINHO=[dict(n='corpo',o=(-4,7,-7),s=(8,6,14),uv=(0,13)),dict(n='pescoco',o=(-
  dict(n='perna',o=(.75,0,3.75),s=(3,8,3),uv=(12,44)),dict(n='perna',o=(-3.9,0,3.9),s=(3,8,3),uv=(0,44)),
  dict(n='perna',o=(.9,0,-6.8),s=(3,8,3),uv=(12,33)),dict(n='perna',o=(-3.9,0,-6.9),s=(3,8,3),uv=(0,33)),
  dict(n='rabo',o=(-1.5,9.5,6),s=(3,3,8),uv=(24,33),rot=-57.5,pv=(0,11.5,6.5))]
+
+# lhama (Java 26.1). A textura do adulto tem 128x64; o rabinho e pintado na parte de tras do corpo
+_ll=lambda x,z:dict(n='perna',o=(x,0,z),s=(4,14,4),uv=(29,29))
+LHAMA=[dict(n='corpo',o=(-6,11,-5),s=(12,18,10),uv=(29,0),rot=90,pv=(0,19,2)),dict(n='pescoco',o=(-4,15,-12),s=(8,18,6),uv=(0,14)),
+ dict(n='cabeca',o=(-2,27,-16),s=(4,4,9),uv=(0,0)),dict(n='orelha',o=(-4,33,-10),s=(3,3,2),uv=(17,0)),dict(n='orelha',o=(1,33,-10),s=(3,3,2),uv=(17,0)),
+ _ll(-5.5,4),_ll(1.5,4),_ll(-5.5,-7),_ll(1.5,-7)]
+LHAMINHA=[dict(n='corpo',o=(-4,7,-6),s=(8,6,13),uv=(0,15)),dict(n='pescoco',o=(-3,10,-8),s=(6,11,4),uv=(0,0)),
+ dict(n='focinho',o=(-1.5,16,-11),s=(3,3,3),uv=(0,15)),dict(n='orelha',o=(.5,21,-7),s=(2,2,2),uv=(20,4)),dict(n='orelha',o=(-2.5,21,-7),s=(2,2,2),uv=(20,0)),
+ dict(n='perna',o=(-3.9,0,3),s=(3,8,3),uv=(0,45)),dict(n='perna',o=(.9,0,3),s=(3,8,3),uv=(12,45)),
+ dict(n='perna',o=(-3.9,0,-5),s=(3,8,3),uv=(0,34)),dict(n='perna',o=(.9,0,-5),s=(3,8,3),uv=(12,34))]
