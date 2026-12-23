@@ -3,7 +3,13 @@ import coelho1 as c1
 def pelo(r):                                            # tom medio do lombo e dos lados do adulto
     v=velho(r); p=v[10:14,2:22,:3].reshape(-1,3); L=oklab(p)[:,0]; return np.unique(p[abs(L-np.median(L))<.04],axis=0)
 def rabo_suave(t,r,molde):                              # claro so na ponta, em degrade ate a cor do corpo
-    d=[c for c in molde if c['n']=='rabo'][0]['s'][0]; g='7654' if d==4 else '764'
+    d=[c for c in molde if c['n']=='rabo'][0]['s'][0]
+    if r=='salt':                                       # rabo de duas cores: marrom em cima desce em degrade para o claro, sem quina
+        v=velho(r); t=mescla(t,molde,dict(rabo=[9]),np.unique(v[8:10,52:62,:3].reshape(-1,3),axis=0))
+        a=dict(cima=['6666','7777','8888','9999'],dir=['9876','8765','7654','7543'],tras=['6666','5555','4444','3333'],frente=['9999']*4,baixo=['3333','4444','5555','7777']) if d==4 else \
+          dict(cima=['666','777','999'],dir=['976','865','754'],tras=['666','555','444'],frente=['999']*3,baixo=['444','555','777'])
+        return mescla(t,molde,dict(rabo=a),pelo(r))
+    g='7654' if d==4 else '764'
     return mescla(t,molde,dict(rabo=dict(frente=['7'*d]*d,tras=['4'*d]*d,dir=[g]*d,cima=[k*d for k in g[::-1]],baixo=[k*d for k in g[::-1]])),pelo(r))
 ad=lambda r:rabo_suave(adulto(r),r,COELHO)
 fi=lambda f:lambda r:rabo_suave(f(r),r,COELHINHO)

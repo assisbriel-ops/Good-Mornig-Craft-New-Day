@@ -116,3 +116,5 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `entity/horse/horse_markings_white` · 23/12 · meias do cavalo adulto: saíram os quadrados rosados do alto da pata, a meia some em degradê de 3 fileiras. Estrela igual.
 - `proximas/26.1/.../entity/horse/horse_markings_white_baby` · 23/12 · marca do potrinho: risca branca da testa ao focinho e meias curtas em degradê, com os brancos da marca adulta GM.
 - `proximas/26.1/.../entity/llama/llama_gray_baby` · 23/12 · lhaminha cinza de carinha e patas de leite (branco da lhama branca GM), irmã da creme.
+- `proximas/26.1/.../entity/rabbit/rabbit_toast` + `rabbit_toast_baby` · 23/12 · coelho dourado GM no molde novo; filhote igual ao adulto, rabo suave.
+- `proximas/26.1/.../entity/rabbit/rabbit_salt` + `rabbit_salt_baby` · 23/12 · coelho canela GM no molde novo; filhote igual ao adulto. Rabo de duas cores: o marrom de cima desce em degradê para o claro, sem quina entre topo e lados.
