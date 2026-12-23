@@ -123,3 +123,5 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `proximas/26.1/.../entity/rabbit/rabbit_caerbannog` + `rabbit_caerbannog_baby` · 23/12 · coelho assassino rosa GM no molde novo; filhote com barriguinha, focinho e patas em rosa bem claro (cor do rabo dele).
 - `proximas/26.1/.../entity/bee/bee_baby` + `bee_angry_baby`, `bee_nectar_baby`, `bee_angry_nectar_baby` · 23/12 · abelhinha igual à adulta GM, listras grossas e bumbum preto; brava com o olho e a bochecha da adulta brava; pólen em tufos nas costas e patinhas.
 - `proximas/26.1/.../entity/panda/panda_baby` + `brown_panda_baby` · 23/12 · pandinhas vermelho e loiro (na GM o panda é o panda vermelho): cores do adulto de cada um, carinha mais branca, marquinha embaixo do olho, rabinho listrado pintado atrás.
+- `proximas/26.1/.../entity/horse/horse_markings_whitefield_baby` · 23/12 · manchas brancas grandes espalhadas, diferentes de cada lado, contínuas entre as faces e de borda macia (brancos da marca adulta GM).
+- `proximas/26.1/.../entity/horse/horse_markings_whitedots_baby` · 23/12 · poucas pintas claras e macias, como no adulto GM.
