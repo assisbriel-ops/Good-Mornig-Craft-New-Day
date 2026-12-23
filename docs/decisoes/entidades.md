@@ -132,5 +132,6 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `entity/slime/slime` · 23-12 · gelatina limpa: casca quase uniforme, sem moldura, degradê suave para baixo, no tom do musgo e da bola de slime GM; miolo aceso por dentro com bolhinhas; olhos em oliva escuro no lugar do cinza. Bola e bloco de slime não mudam. Tom mais fundo em `alternativos/` (`slime_tom_medio`), antigo em `slime_antes_23-12`.
 - `proximas/26.1/.../entity/turtle/turtle_baby` · 23/12 · tartaruguinha igual ao adulto GM (41): casco laranja com miolo claro, barriga creme, olho de 1 pixel no lado da cabeça.
 - `proximas/26.1/.../entity/dolphin/dolphin_baby` · 23/12 · golfinho filhote igual ao adulto GM (43): rosa com a barra clara só embaixo, olho de 1 pixel no lado.
+- `proximas/26.1/.../entity/squid/squid_baby` · 23/12 · lulinha igual à lula adulta GM (1): mesmo degradê vermelho encolhido, olhos 2x2 com a pupila para cima, boca com dentinhos.
 - `proximas/26.1/.../entity/horse/horse_zombie_baby` · 23/12 · potrinho zumbi: verdes, crina e olho branco do cavalo zumbi GM, sem machucado, com as costelas aparecendo de leve.
 - `proximas/26.1/.../entity/horse/horse_skeleton_baby` · 23/12 · potrinho esqueleto vazado, como o adulto: cinzas do cavalo esqueleto GM, órbita escura, pescoço e rabo em vértebras. O fechado não foi escolhido.
