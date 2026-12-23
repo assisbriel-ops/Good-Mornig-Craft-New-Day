@@ -14,8 +14,8 @@ def peso(k,p,f,i,j):                                    # quanto de creme claro:
         if f==0: return .95
         return float(np.interp(Z,(-12.5,-11.5,-10.5,-9.5,-8.5),(.92,.66,.38,.14,0)))
     return 0
-def degrade(t,leite,seed=5):
-    R=np.random.default_rng(seed); P=pool(); LP=oklab(P); m=oklab(leite).mean(0); o=t.copy(); fixo=[tuple(adulto('creamy')[0][k][0]) for k in 'En']; feito=set()
+def degrade(t,leite,seed=5,cor='creamy',peso=peso):
+    R=np.random.default_rng(seed); P=pool(); LP=oklab(P); m=oklab(leite).mean(0); o=t.copy(); fixo=[tuple(adulto(cor)[0][k][0]) for k in 'En']; feito=set()
     for q in POTRO:
         for F,((u,v),(w,h),a,di,dj,n) in enumerate(faces(q)):
             for j in range(h):

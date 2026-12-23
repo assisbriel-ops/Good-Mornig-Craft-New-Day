@@ -102,3 +102,5 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `entity/fish/pufferfish` · 22/12 · baiacu cheio: a barriga clara continua nas costas, com beirada irregular (cremes da própria barriga). Resto igual.
 - `proximas/26.1/.../entity/horse/horse_white_baby` · 23/12 · potrinho branco igual ao adulto: volume e cores do cavalo branco GM, crina curta e arrepiada pintada no pescoço, topete, focinho claro.
 - `proximas/26.1/.../entity/horse/horse_creamy_baby` · 23/12 · potrinho creme de barriga e focinho cor de leite (creme da lhama GM), passando em degradê macio até as patas. O Gabriel não quer borda serrilhada entre pelo claro e escuro.
+- `proximas/26.1/.../entity/horse/horse_chestnut_baby` · 23/12 · potrinho castanho igual ao adulto GM: crina, topete e rabo clarinhos, focinho acinzentado.
+- `proximas/26.1/.../entity/horse/horse_gray_baby` · 23/12 · potrinho cinza clareando: cara e patas em degradê para o branco do cavalo branco GM; crina, rabo e cascos escuros.
