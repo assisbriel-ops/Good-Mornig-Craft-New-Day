@@ -25,6 +25,9 @@ def render(tex, cubos, yaw=35, pitch=22, e=20, luz=True):
         return x*e, -(p[1]*np.cos(b)-z*np.sin(b)*-1*-1)*e if False else (-(p[1]*np.cos(b)+z*np.sin(b))*e), z*np.cos(b)-p[1]*np.sin(b)
     for c in cubos:
         def rot(p,vec=False):
+            for eixo,g,pv in c.get('giros',()):        # varios giros em ordem: (eixo 'x' ou 'z', graus, pivo)
+                r=np.radians(g); k=np.array(pv,float)*(0 if vec else 1); s=p-k; C,S=np.cos(r),np.sin(r)
+                p=(np.array([s[0],s[1]*C+s[2]*S,-s[1]*S+s[2]*C]) if eixo=='x' else np.array([s[0]*C+s[1]*S,-s[0]*S+s[1]*C,s[2]]))+k
             if 'rotz' in c:                            # giro de lado (orelha do potro), antes do giro em X
                 r=np.radians(c['rotz']); k=np.array(c['pvz'],float)*(0 if vec else 1); s=p-k
                 p=np.array([s[0]*np.cos(r)+s[1]*np.sin(r),-s[0]*np.sin(r)+s[1]*np.cos(r),s[2]])+k
@@ -137,3 +140,15 @@ POTRO=[dict(n='corpo',o=(-4,8,-7),s=(8,7,14),uv=(0,13)),dict(n='pescoco',o=(-2,1
  dict(n='perna',o=(.9,0,3.9),s=(3,9,3),uv=(12,46)),dict(n='perna',o=(-3.9,0,3.9),s=(3,9,3),uv=(0,46)),
  dict(n='perna',o=(.9,0,-6.9),s=(3,9,3),uv=(12,34)),dict(n='perna',o=(-3.9,0,-6.9),s=(3,9,3),uv=(0,34)),
  dict(n='rabo',o=(-1.5,11,6),s=(3,3,8),uv=(24,34),rot=-60,pv=(0,12.5,7))]
+
+# burro e mula (Java 26.1). Adulto: molde do cavalo com orelhas compridas; no jogo o burro sai a 87% e a mula a 92%
+def _oa(x,g): return dict(n='orelha',o=(x-1,30,-8),s=(2,7,1),uv=(0,12),giros=[('x',15,(x,30,-8)),('z',g,(x,30,-8)),('x',30,(0,20,-12))])
+BURRO=[c for c in CAVALO if c['n']!='orelha']+[_oa(1.25,15),_oa(-1.25,-15)]
+_bn=dict(rot=22.5,pv=(0,13,-5)); _bc=dict(rot=22.5,pv=(0,19,-7))
+BURRINHO=[dict(n='corpo',o=(-4,7,-7),s=(8,6,14),uv=(0,13)),dict(n='pescoco',o=(-2,11,-8),s=(4,8,4),uv=(30,9),**_bn),
+ dict(n='cabeca',o=(-3,18.6,-15.4),s=(6,4,9),uv=(0,0),**_bc),
+ dict(n='orelha',o=(1,21,-9.3),s=(2,7,1),uv=(0,0),giros=[('x',27.5,(3,21.5,-9)),('z',27.5,(3,21.5,-9))]),
+ dict(n='orelha',o=(-3,21,-9.3),s=(2,7,1),uv=(22,0),esp=1,giros=[('x',27.5,(-1,21.5,-9)),('z',-27.5,(-1,21.5,-9))]),
+ dict(n='perna',o=(.75,0,3.75),s=(3,8,3),uv=(12,44)),dict(n='perna',o=(-3.9,0,3.9),s=(3,8,3),uv=(0,44)),
+ dict(n='perna',o=(.9,0,-6.8),s=(3,8,3),uv=(12,33)),dict(n='perna',o=(-3.9,0,-6.9),s=(3,8,3),uv=(0,33)),
+ dict(n='rabo',o=(-1.5,9.5,6),s=(3,3,8),uv=(24,33),rot=-57.5,pv=(0,11.5,6.5))]

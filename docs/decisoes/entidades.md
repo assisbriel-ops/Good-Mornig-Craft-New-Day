@@ -104,3 +104,5 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `proximas/26.1/.../entity/horse/horse_creamy_baby` · 23/12 · potrinho creme de barriga e focinho cor de leite (creme da lhama GM), passando em degradê macio até as patas. O Gabriel não quer borda serrilhada entre pelo claro e escuro.
 - `proximas/26.1/.../entity/horse/horse_chestnut_baby` · 23/12 · potrinho castanho igual ao adulto GM: crina, topete e rabo clarinhos, focinho acinzentado.
 - `proximas/26.1/.../entity/horse/horse_gray_baby` · 23/12 · potrinho cinza clareando: cara e patas em degradê para o branco do cavalo branco GM; crina, rabo e cascos escuros.
+- `proximas/26.1/.../entity/horse/donkey_baby` · 23/12 · burrinho igual ao burro GM: focinho branco e barriga clara em degradê, crina curta e escura, orelhas compridas claras por dentro. A versão com a cruz nas costas não foi escolhida.
+- `proximas/26.1/.../entity/horse/mule_baby` · 23/12 · mulinha igual à mula GM: barriga caramelo em degradê, volta do olho clara, crina escura.
