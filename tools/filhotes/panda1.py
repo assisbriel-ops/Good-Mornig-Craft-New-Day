@@ -2,9 +2,9 @@ from panda_molde import *
 def fam(r):                                             # so cores do panda adulto da mesma personalidade
     v=abrir(A+r+'.png'); u=lambda x0,x1,y0,y1:v[y0:y1,x0:x1][opaco(v[y0:y1,x0:x1])][:,:3]; lab=lambda p:oklab(p)[:,0]; med=lambda p:float(np.median(lab(p)))
     D=u(15,30,42,62); costas=u(45,64,38,64); lado=np.r_[u(0,7,38,64),u(37,45,38,64)]; lim=med(D)+.08; lado=lado[lab(lado)>lim]; cor=np.r_[costas,lado]
-    rabo=u(38,44,26,34); rabo=rabo[lab(rabo)>lim]; q=np.quantile(lab(rabo),.2); W=u(45,63,18,23); W=W[(lab(W)>.8)&(np.hypot(*oklab(W)[:,1:].T)<.03)]
-    ore=u(53,58,26,30); T=ore[lab(ore)<med(ore)+.0]; N=u(47,52,18,20); N=N[lab(N)<.4]; esc=float(np.quantile(lab(cor),.08))
-    return dict(R=(cor,med(costas)),r=(cor,(med(costas)+esc)/2),q=(cor,esc),D=(D,med(D)),W=(W,.88),S=(rabo[lab(rabo)<=q+.01],q-.01),T=(T,med(T)),N=(N,.27),E=(N,.27))
+    rabo=u(38,44,26,34); rabo=rabo[lab(rabo)>lim]; q=np.quantile(lab(rabo),.2); W=u(45,63,18,23); W=W[(lab(W)>.74)&(np.hypot(*oklab(W)[:,1:].T)<.03)]
+    ore=u(53,58,26,30); T=ore[lab(ore)<med(ore)+.0]; N=u(47,52,18,20); N=N[lab(N)<.262]; esc=float(np.quantile(lab(cor),.08))
+    return dict(R=(cor,med(costas)),r=(cor,(med(costas)+esc)/2),q=(cor,esc),D=(D,med(D)),W=(W,min(.88,float(np.quantile(lab(W),.7)))),S=(rabo[lab(rabo)<=q+.01],q-.01),T=(T,med(T)),N=(N,.27),E=(N,.27))
 S6=(.01,0,-.01,-.02,-.03,-.04); S7=(.0,-.01,-.02,-.02,-.0,-.0,-.01); pl=lambda k,w,h:[k*w]*h
 def panda(testa,frente,lado,foc,flanco,peito,tras,pata,sobr=True):
     o=dict(frente=['WTT']*3,tras=pl('R',3,3),dir=pl('R',1,3),cima=['WWW'],baixo=['RRR']); oe=dict(o,frente=['TTW']*3)   # so a fileira de cima e a beirada aparecem
