@@ -230,3 +230,5 @@ Regra das variações (25-11): toda variação = bloco principal intacto por bai
 - `block/obsidian` + `crying_obsidian` · 23-12 · mesmo desenho e cores, grão leve nas pedras e no escuro entre elas; a chorona é a obsidiana nova com as mesmas pedras acesas. Antigos em `alternativos/` (`_antes_5`).
 - `block/composter_compost` · 23-12 · mesmo desenho e cores, com o grão da `composter_ready`. Antigo em `alternativos/` (`_antes_7`).
 - `block/chiseled_tuff_bricks`, `chiseled_tuff_bricks_top` · 23-12 · mesmo motivo nas cores do `tuff_bricks`: friso no tom do rejunte, sulco no tom das peças, e as três peças de baixo são as do próprio tijolo. Antigos em `alternativos/` (`_antes_23-12`).
+- `block/bedrock` · 23-12 · mesmo desenho, grão leve nas pedras e nas fendas (sem preto chapado). Antigo em `alternativos/` (`_antes_8`).
+- `block/cracked_polished_blackstone_bricks` · 23-12 · mesmos buracos, com o fundo áspero da `blackstone` GM bem escurecido. Antigo em `alternativos/` (`_antes_10`).
