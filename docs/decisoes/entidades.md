@@ -118,3 +118,5 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `proximas/26.1/.../entity/llama/llama_gray_baby` · 23/12 · lhaminha cinza de carinha e patas de leite (branco da lhama branca GM), irmã da creme.
 - `proximas/26.1/.../entity/rabbit/rabbit_toast` + `rabbit_toast_baby` · 23/12 · coelho dourado GM no molde novo; filhote igual ao adulto, rabo suave.
 - `proximas/26.1/.../entity/rabbit/rabbit_salt` + `rabbit_salt_baby` · 23/12 · coelho canela GM no molde novo; filhote igual ao adulto. Rabo de duas cores: o marrom de cima desce em degradê para o claro, sem quina entre topo e lados.
+- `proximas/26.1/.../entity/rabbit/rabbit_white` + `rabbit_white_baby` · 23/12 · coelho branco GM no molde novo; filhote igual ao adulto.
+- `proximas/26.1/.../entity/rabbit/rabbit_white_splotched` + `rabbit_white_splotched_baby` · 23/12 · coelho malhado GM no molde novo, manchas refeitas à mão, contínuas entre as faces; filhote com as duas orelhas, bochechas e bumbum cinza e risca branca na testa.
