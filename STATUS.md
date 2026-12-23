@@ -4,7 +4,7 @@
 
 ## ✅ Feito
 - 23/12: vidro colorido (16 cores) sem o véu esbranquiçado: mais transparente e com a cor mais funda. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
-- 23/12: panda clássico em `prototipos/pandas/` (fora do download): preto e branco, olho redondo, colete preto inteiro na frente e traseira toda branca. Aprovado; falta o Gabriel decidir em qual das 7 personalidades do jogo ele entra. Próximos: outros tipos de urso.
+- 23/12: panda clássico em `prototipos/pandas/` (fora do download): preto e branco, olho redondo, colete preto inteiro na frente e traseira toda branca. Também o urso pardo (castanho de focinho mel, o preferido) e o pardo escuro (chocolate de focinho creme). Aprovados; falta o Gabriel decidir em qual das 7 personalidades do jogo cada um entra. Próximos: outros tipos de urso.
 - 23/12: cubo de magma novo, gelatina de lava irmã do slime, com lava acesa por dentro quando pula. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: topo do alto-forno retocado à mão pelo Gabriel. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: contêineres do defumador e do alto-forno de volta à chapa clara simples, sem painel, cada um com o próprio fogo e a própria seta. Painéis em `alternativos/`. Aprovado; falta ver no jogo.
