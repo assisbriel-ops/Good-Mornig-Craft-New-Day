@@ -25,6 +25,9 @@ def render(tex, cubos, yaw=35, pitch=22, e=20, luz=True):
         return x*e, -(p[1]*np.cos(b)-z*np.sin(b)*-1*-1)*e if False else (-(p[1]*np.cos(b)+z*np.sin(b))*e), z*np.cos(b)-p[1]*np.sin(b)
     for c in cubos:
         def rot(p,vec=False):
+            if 'rotz' in c:                            # giro de lado (orelha do potro), antes do giro em X
+                r=np.radians(c['rotz']); k=np.array(c['pvz'],float)*(0 if vec else 1); s=p-k
+                p=np.array([s[0]*np.cos(r)+s[1]*np.sin(r),-s[0]*np.sin(r)+s[1]*np.cos(r),s[2]])+k
             if 'rot' not in c: return p
             r=np.radians(c['rot']); k=np.array(c.get('pv',(0,0,0)),float)*(0 if vec else 1); s=p-k
             return np.array([s[0],s[1]*np.cos(r)+s[2]*np.sin(r),-s[1]*np.sin(r)+s[2]*np.cos(r)])+k
@@ -118,3 +121,19 @@ GATINHO=[dict(n='corpo',o=(-2,2,-3),s=(4,3,7),uv=(0,8)),dict(n='cabeca',o=(-2.5,
  dict(n='perna',o=(-1.5,0,-2.5),s=(1,2,2),uv=(12,18)),dict(n='perna',o=(.5,0,-2.5),s=(1,2,2),uv=(18,18)),
  dict(n='perna',o=(-1.5,0,1.5),s=(1,2,2),uv=(12,22)),dict(n='perna',o=(.5,0,1.5),s=(1,2,2),uv=(18,22)),
  dict(n='rabo',o=(-.5,4,4),s=(1,1,5),uv=(0,18),rot=-32.5,pv=(0,4.893,3.915))]
+
+
+# cavalo (medidas do jogo Java 26.1; o adulto aparece no jogo 10% maior que o molde; no filhote a crina e pintada no pescoco)
+_h=dict(rot=30,pv=(0,20,-12)); _hb=dict(rot=30,pv=(0,14,-6))
+CAVALO=[dict(n='corpo',o=(-5,11,-12),s=(10,10,22),uv=(0,32)),dict(n='pescoco',o=(-2.05,14,-14),s=(4,12,7),uv=(0,35),**_h),
+ dict(n='cabeca',o=(-3,26,-14),s=(6,5,7),uv=(0,13),**_h),dict(n='crina',o=(-1,15,-6.99),s=(2,16,2),uv=(56,36),**_h),
+ dict(n='focinho',o=(-2,26,-19),s=(4,5,5),uv=(0,25),**_h),dict(n='orelha',o=(.55,30,-8),s=(2,3,1),uv=(19,16),**_h),dict(n='orelha',o=(-2.55,30,-8),s=(2,3,1),uv=(19,16),**_h),
+ dict(n='perna',o=(1,0,6),s=(4,11,4),uv=(48,21),esp=1),dict(n='perna',o=(-5,0,6),s=(4,11,4),uv=(48,21)),
+ dict(n='perna',o=(1,0,-11.9),s=(4,11,4),uv=(48,21),esp=1),dict(n='perna',o=(-5,0,-11.9),s=(4,11,4),uv=(48,21)),
+ dict(n='rabo',o=(-1.5,4,7),s=(3,14,4),uv=(42,36),rot=30,pv=(0,18,7))]
+POTRO=[dict(n='corpo',o=(-4,8,-7),s=(8,7,14),uv=(0,13)),dict(n='pescoco',o=(-2,12,-8),s=(4,8,4),uv=(30,0),**_hb),
+ dict(n='cabeca',o=(-3,20,-13),s=(6,4,9),uv=(0,0),**_hb),
+ dict(n='orelha',o=(1,23.8,-5.15),s=(2,3,1),uv=(0,4),rotz=15,pvz=(2,24.3,-4.35),**_hb),dict(n='orelha',o=(-3,23.8,-5.15),s=(2,3,1),uv=(0,0),rotz=-15,pvz=(-2,24.3,-4.65),**_hb),
+ dict(n='perna',o=(.9,0,3.9),s=(3,9,3),uv=(12,46)),dict(n='perna',o=(-3.9,0,3.9),s=(3,9,3),uv=(0,46)),
+ dict(n='perna',o=(.9,0,-6.9),s=(3,9,3),uv=(12,34)),dict(n='perna',o=(-3.9,0,-6.9),s=(3,9,3),uv=(0,34)),
+ dict(n='rabo',o=(-1.5,11,6),s=(3,3,8),uv=(24,34),rot=-60,pv=(0,12.5,7))]
