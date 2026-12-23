@@ -217,3 +217,5 @@ Regra das variações (25-11): toda variação = bloco principal intacto por bai
 - `block/andesite` · 22-12 · mesmo desenho, grão de ±1% nos pontos repetidos, cinza puro, emenda dos quatro lados. Polido sem mudança. Em `alternativos/`: `_antes_17` (antigo) e `_cristais` (cristais com volume e pintas escuras).
 - `block/nether_wart_block`, `nether_wart_block1–4` · 23-12 · mesmo desenho; grão leve no fundo e no aro, pintas sem branco puro nem chapado. Quadradas, sem arredondar. Antigos em `alternativos/` (`_antes_19`).
 - `block/composter_ready` · 23-12 · mesmo desenho e cores, grão leve na terra e nos torrões. Antigo em `alternativos/` (`_antes_21`).
+- `block/cake_bottom` · 23-12 · mesmo desenho e cores do pão de ló, sem pixels repetidos. Antigo em `alternativos/` (`_antes_25`).
+- `block/cherry_door_top/bottom` · 23-12 · fica como está, fora da revisão de grão (decisão do Gabriel).
