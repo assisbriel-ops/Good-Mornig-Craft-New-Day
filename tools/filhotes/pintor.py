@@ -13,6 +13,8 @@ RAPOSINHA=[dict(n='cabeca',o=(-3,3,-5),s=(6,5,5),uv=(0,0)),dict(n='focinho',o=(-
  _p('perna1',-2.5,3,22,4),_p('perna2',.5,3,22,0),_p('perna1',-2.5,-1,22,4),_p('perna2',.5,-1,22,0),
  dict(n='corpo',o=(-2.5,2,-1),s=(5,4,6),uv=(0,10)),dict(n='rabo',o=(-1.5,2.98,4),s=(3,3,6),uv=(0,20))]
 FACES=('frente','dir','esq','tras','cima','baixo')
+def nomes(c):                                           # nomes das faces que existem (peca chata nao tem todas)
+    w,h,d=c['s']; return [n for n,(a,b) in zip(FACES,((w,h),(d,h),(d,h),(w,h),(w,d),(w,d))) if a and b]
 def pintar(molde,arte,fam,tam=(32,32),seed=5,ruido=.009):
     """arte[nome][face]=linhas (ou linhas,luz por linha). fam[letra]=(cores GM, claridade)."""
     t=np.zeros((*tam,4)); R=np.random.default_rng(seed); ja=set()
@@ -20,12 +22,13 @@ def pintar(molde,arte,fam,tam=(32,32),seed=5,ruido=.009):
     for c in molde:
         if c['n'] in ja: continue
         ja.add(c['n'])
-        for nf,((u,v),(w,h),*_) in zip(FACES,faces(c)):
+        for nf,((u,v),(w,h),*_) in zip(nomes(c),faces(c)):
             a=arte[c['n']]; a=a.get(nf,a.get('dir') if nf=='esq' else None); luz=(0,)
             if isinstance(a,tuple): a,luz=a
             assert len(a)==h and all(len(s)==w for s in a),(c['n'],nf,(w,h),a)
             for j,s in enumerate(a):
                 for i,k in enumerate(s[::-1] if nf=='dir' else s):
+                    if k=='.': continue                 # ponto = vazio
                     px,L=fam[k]; alvo=L+luz[min(j,len(luz)-1)]+R.normal(0,ruido); y,x=v+j,u+i
                     o=np.argsort(abs(lab[k]-alvo))[:6]; viz=[t[y,x-1,:3] if i else None,t[y-1,x,:3] if j else None]
                     b=[q for q in o if not any(z is not None and (px[q]==z).all() for z in viz)] or list(o)
@@ -80,7 +83,7 @@ def mescla(t,molde,arte,alvo,seed=4):
     for c in {d['n']:d for d in molde}.values():
         a=arte.get(c['n']) or arte.get(c['n'][:-1])
         if not a: continue
-        for nf,((u,v),(w,h),*_) in zip(FACES,faces(c)):
+        for nf,((u,v),(w,h),*_) in zip(nomes(c),faces(c)):
             m=a.get(nf,a.get('dir') if nf=='esq' else None) if isinstance(a,dict) else a*h if len(a)==1 else a
             if m is None: continue
             if not isinstance(a,dict): m=[str(a[min(j,len(a)-1)])*w for j in range(h)]
