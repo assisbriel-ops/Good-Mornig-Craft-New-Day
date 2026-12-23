@@ -136,6 +136,7 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `entity/squid/glow_squid` e `proximas/26.1/.../entity/squid/glow_squid_baby` · 23/12 · olhos no mesmo lugar dos da lula vermelha, com a pupila para baixo e a sombrinha embaixo; filhote (5) igual à adulta. A antiga, de olhos embaixo do corpo, está em `alternativos/`.
 - `proximas/26.1/.../entity/bear/polarbear_baby` · 23/12 · ursinho polar (7): brancos do adulto GM, com o creme das patas subindo em degradê até a parte de baixo do corpo. Se o adulto for refeito, acertar junto.
 - `proximas/26.1/.../entity/goat/goat_baby` · 23/12 · cabritinho (9): marrom, faixa e focinho creme da cabra GM, com barriguinha creme em degradê.
+- `proximas/26.1/.../entity/strider/strider_baby` e `strider_cold_baby` · 23/12 · stridinhos (15 e 17): cores do adulto GM, o quente sorrindo e o friorento tristinho, olho de 1x2; topetinho arrepiado nas 3 folhas de cerda, que o adulto GM não usa.
 - `proximas/26.1/.../entity/armadillo/armadillo_baby` · 23/12 · tatuzinho (11): casco do tatu GM ficando rosado para baixo, em degradê, com o rosa das patas; bolinha com o mesmo desenho; verso das orelhas transparente.
 - `proximas/26.1/.../entity/camel/camel_baby` · 23/12 · camelinho (13): areia do camelo GM, com o creme do focinho nas pernas e na barriga, em degradê.
 - `proximas/26.1/.../entity/horse/horse_zombie_baby` · 23/12 · potrinho zumbi: verdes, crina e olho branco do cavalo zumbi GM, sem machucado, com as costelas aparecendo de leve.
