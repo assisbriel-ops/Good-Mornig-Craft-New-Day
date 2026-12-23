@@ -71,7 +71,7 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 
 ## 26.4 (família da calcita, Snapshot 7)
 - Calcita polida (`block/polished_calcite`): padrão dos polidos, casado com a laje: aro 6,5% mais escuro (igual à lateral da laje) e linha clara +2% logo dentro (estrutura da pedra lisa GM), grão da laje. Antiga (aro das vitrificadas) em `alternativos/`. A calcita bruta (1.21.1) já está no pacote.
-- Tijolos de calcita polida (`block/polished_calcite_bricks`): motivo 18 (lajes em fiadas) no creme da calcita polida, rejunte suave (~12% mais escuro que a face), brilhos casados com o pilar. Alternativa: motivo 16 (irregular) no mesmo ajuste, em `alternativos/`.
+- Tijolos de calcita polida (`block/polished_calcite_bricks`): motivo 50 (fiadas compridas, sem rejunte) no creme da calcita polida, com o grão da calcita (23/12). Em `alternativos/`: a versão suave (`_suave`), as lajes antigas (`_antes_23-12`) e o motivo 16 (irregular).
 - Pilar de calcita (`block/calcite_pillar_side` + `_top`): lado = três sulcos iguais, simétrico, no creme da calcita polida (23/12; o canelado largo antigo está em `alternativos/`); topo = calcita polida com aro reforçado (borda −7%, 2ª linha −4%), girado 180°.
 - Lado da laje de calcita polida (`block/polished_calcite_slab_side`): padrão da laje de pedra lisa GM (borda clara, sulco, face e rodapé escuro por metade), grão e creme da calcita polida, contraste suave. Degraus, lajes e muros usam as texturas dos blocos.
 - Família fechada. Falta ver no jogo. Código: `tools/calcita_familia/` (os scripts leem rascunhos de `/tmp/cal`, servem de registro).
