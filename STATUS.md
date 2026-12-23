@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 23/12: bloco de fungo do Nether (e as 4 variações) sem branco puro nas pintas, e composteira pronta, com grão leve. Mesmos desenhos e cores. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: vara do End e andesito com grão leve, sem pixels repetidos. Mesmos desenhos e cores; andesito polido não muda. Antigos e andesito "cristais com volume" em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: baiacu cheio com a barriga clara contínua nas costas. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: cavalo esqueleto de pé de novo: pernas em osso vazado ligadas ao corpo pelo ombro e pela anca, costelas alinhadas, rabo de vértebras. Antigo em `alternativos/`. Aprovado com pendência (ver Próximo); falta ver no jogo.

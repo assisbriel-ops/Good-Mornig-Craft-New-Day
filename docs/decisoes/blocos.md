@@ -215,3 +215,5 @@ Regra das variações (25-11): toda variação = bloco principal intacto por bai
 - `block/bee_nest_top` · 22-12 · mesmo domo liso, sem detalhe nenhum (o Gabriel não quis camadas nem favo), meio uns 10% mais escuro, L 0,65; borda = 1ª fileira da `bee_nest_side`. Antigo em `alternativos/` (`_antes_14`).
 - `block/end_rod` · 22-12 · mesmo desenho e cores, variação leve de claridade na vara, na ponta e na base. Antigo em `alternativos/` (`_antes_15`).
 - `block/andesite` · 22-12 · mesmo desenho, grão de ±1% nos pontos repetidos, cinza puro, emenda dos quatro lados. Polido sem mudança. Em `alternativos/`: `_antes_17` (antigo) e `_cristais` (cristais com volume e pintas escuras).
+- `block/nether_wart_block`, `nether_wart_block1–4` · 23-12 · mesmo desenho; grão leve no fundo e no aro, pintas sem branco puro nem chapado. Quadradas, sem arredondar. Antigos em `alternativos/` (`_antes_19`).
+- `block/composter_ready` · 23-12 · mesmo desenho e cores, grão leve na terra e nos torrões. Antigo em `alternativos/` (`_antes_21`).
