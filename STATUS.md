@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 23/12: obsidiana, obsidiana chorona e composto da composteira com grão leve. Mesmos desenhos e cores. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: gerador do desafio em cobre, com a abertura grande e a luz azul; sinistro com duas faixas de fita. Cofre (comum e sinistro) com cantoneiras nos lados e no topo. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: aldeão zumbi completo (era vanilla): 7 regiões e 14 profissões; nível dos aldeões, vivos e zumbis, virou faixa em volta do braço (fita antiga em `alternativos/`). Aprovado; falta ver no jogo.
 - 23/12: pedra-negra dourada com o fundo da pedra-negra bruta (antes era de tijolo), mesmas pepitas; grade de cobre manchada (e encerada) com as mesmas manchas, sem salpicos soltos. Antigas em `alternativos/`. Aprovado; falta ver no jogo.
