@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/gm_bamboo_stairs",
+  "textures": {
+    "particle": "minecraft:block/bamboo_planks",
+    "tabua": "minecraft:block/bamboo_planks",
+    "frente": "minecraft:block/bamboo_planks_deitada",
+    "piso_a": "minecraft:block/bamboo_planks_deitada",
+    "piso_b": "minecraft:block/bamboo_planks"
+  }
+}

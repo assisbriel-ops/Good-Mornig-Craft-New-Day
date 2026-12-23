@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 23/12: escada de bambu com os bambus dos degraus sempre deitados, na frente e no piso, em qualquer direção, nas quinas e de cabeça pra baixo; lateral em pé como a parede. Mesmas cores. A de mosaico não muda. Aprovado; falta ver no jogo.
 - 23/12: descrição do pacote (`pack.mcmeta`) com o nome oficial e a versão do jogo na segunda linha. Aprovado; falta ver no jogo.
 - 23/12: allay com grão calmo, olho escuro e asa creme mais curta (par do vex). Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: rocha-matriz com grão leve e tijolos de pedra-negra polida rachados com fundo áspero nos buracos. Mesmos desenhos. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
