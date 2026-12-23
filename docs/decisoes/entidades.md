@@ -113,3 +113,6 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `proximas/26.1/.../entity/llama/llama_creamy_baby` · 23/12 · lhaminha creme de carinha e patas de leite (branco da lhama branca GM), em degradê.
 - `proximas/26.1/.../entity/rabbit/rabbit_brown` + `rabbit_brown_baby` · 23/12 · coelho cinza GM levado ao molde novo da 26.1 (coxa pintada no corpo); filhote de barriguinha, focinho e patas brancas. Rabo suave: claro só na ponta, em degradê até a cor do corpo (vale para todos os coelhos).
 - `proximas/26.1/.../entity/rabbit/rabbit_gold` + `rabbit_gold_baby` · 23/12 · coelho bege GM no molde novo; filhote de corpo claro, orelhas e patas cor de canela em degradê (marrons do adulto). Mesmo rabo suave.
+- `entity/horse/horse_markings_white` · 23/12 · meias do cavalo adulto: saíram os quadrados rosados do alto da pata, a meia some em degradê de 3 fileiras. Estrela igual.
+- `proximas/26.1/.../entity/horse/horse_markings_white_baby` · 23/12 · marca do potrinho: risca branca da testa ao focinho e meias curtas em degradê, com os brancos da marca adulta GM.
+- `proximas/26.1/.../entity/llama/llama_gray_baby` · 23/12 · lhaminha cinza de carinha e patas de leite (branco da lhama branca GM), irmã da creme.
