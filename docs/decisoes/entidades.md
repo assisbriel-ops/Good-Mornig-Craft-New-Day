@@ -153,3 +153,4 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `entity/panda/aggressive_panda` · 23/12 · urso do sol: pelo na sombra do cavalo marrom escuro GM; focinho, orelha e lua torta do peito no mesmo mel do cavalo creme.
 - `entity/panda/playful_panda` · 23/12 · urso pardo: castanho do cavalo marrom GM, focinho mel do cavalo creme, patas do marrom escuro.
 - `entity/panda/weak_panda` · 23/12 · urso pardo escuro: chocolate do cavalo marrom escuro GM, focinho creme da ovelha e claro em volta dos olhos.
+- `entity/panda/brown_panda` · 23/12 · o panda raro é um ursinho de pelúcia: caramelo do cachorro GM, feltro no creme da ovelha, olho de botão, costura que dá a volta inteira, laço vermelho e remendos (coração, jeans e xadrez). Finalizado à mão pelo Gabriel.
