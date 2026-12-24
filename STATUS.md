@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 24/12: as 16 almofadas (26.3, `entity/cushion` em `proximas/26.3/`), um modelo por cor. Aprovado; faltam os ícones de inventário e ver no jogo.
 - 24/12: pingente de gelo completo (26.4) em `proximas/`: franja de cobertura escorrendo em volta do bloco, ponta com ponta, topo e item. E o disco Flurry: disco de gelo com rótulo de neve. Aprovado; falta ver no jogo.
 - 24/12: cristal de gelo (26.4) em `proximas/`, bloco e item: retinho, um alto e um baixinho. Aprovado; falta ver no jogo.
 - 24/12: ícone do efeito de congelamento (26.4) em `proximas/`: picolé pingando. Aprovado; falta ver no jogo.
@@ -120,7 +121,7 @@
 - 22/12: 18 plantas de teste do Gabriel guardadas em `prototipos/plantas/` (fora do download): 14 novas e 4 em `folhas_do_jogo/` (carvalho escuro, azaleia florida, planta plataforma, mangue), candidatas a entrar no pacote.
 - 19/12: cogumelo prateleira (26.3, em `proximas/26.3/`, 2 tamanhos): anéis em volume, laranja da abóbora dominante, marrom do bloco de cogumelo perto do tronco, borda e poros caqui. Aprovado; falta a partícula e ver no jogo.
 - 18/12: bioma de outono (26.3, floresta salpicada) começou em `proximas/26.3/`: folhas de choupo vermelha, laranja e amarela (maçã, abóbora, mel no desenho da folha de carvalho GM, puxando pra grama ferrugem do jogo) e tronco de carvalho GM −35% de saturação; folhas no chão (`leaf_litter`, 1.21.5) em bolinhas a partir de 2x2. Aprovado; falta ver no jogo. Arbusto vermelho pulado (laboratório em espera).
-- 16/12: cama de palha do 26.3 (`proximas/26.3/`): enxergão com capa do tatami, costura e tufos do feno, travesseiro de linho sépia e pano de estopa no chão (placas da palha do molde). Aprovado; falta ver no jogo. Próximo: almofadas (26.3).
+- 16/12: cama de palha do 26.3 (`proximas/26.3/`): enxergão com capa do tatami, costura e tufos do feno, travesseiro de linho sépia e pano de estopa no chão (placas da palha do molde). Aprovado; falta ver no jogo.
 - 16/12: grade de cobre (elos alternados) e para-raios com os 3 estágios de oxidação + 4 encerados (1.21.9, em `proximas/1.21.9/`). Aprovado; falta ver no jogo. Próximo: golem, corrente, lanterna, baú.
 - 16/12: resina (1.21.4, em `proximas/1.21.4/`): rampa própria de seiva (pinho com toque coral), bloco com gotas que emendam entre blocos, tijolos no desenho do pedregulho GM com grão liso. Faltam cinzelado, `resin_clump`, item do tijolo e ver no jogo.
 - 16/12: ferramentas de cobre (1.21.9, em `proximas/1.21.9/`): cabo da pedra com parte escura em cobre escuro, lâminas do ferro em cobre (machado na forma da pedra). Aprovado; Gabriel vai revisar à mão; falta ver no jogo.
