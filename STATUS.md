@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 24/12: janelinha de trocar o modo de jogo (F3 + F4) com plaquinha de madeira em cima e fundo escuro transparente (era Vanilla). Aprovado; falta ver no jogo.
 - 24/12: contêineres das próximas versões prontos em `proximas/` (1.21.2, 1.21.4, 1.21.11 e 26.4), com a tela do náutilo na floresta de algas. Ícones da lança e da armadura do náutilo provisórios. Aprovado; falta ver no jogo.
 - 24/12: alga seca virou nori: item em folhas e bloco de folhas empilhadas, amarrado com corda. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: barril aberto sem a tampa inteira, combinando com o fechado, finalizado à mão pelo Gabriel. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
