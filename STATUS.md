@@ -4,7 +4,7 @@
 
 ## ✅ Feito
 - 24/12: detritos ancestrais (minério da netherita) com desenho próprio: as lascas do nosso fragmento soltas na rocha do Nether, diferentes do quartzo; lado e topo. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
-- 24/12: lanças (1.21.11) em `proximas/`: madeira, pedra, cobre, ferro, ouro e diamante, cada uma com seu desenho, no inventário e na mão. Falta a de netherita e o ícone de espaço vazio. Aprovado; falta ver no jogo.
+- 24/12: lanças (1.21.11) em `proximas/`: madeira, pedra, cobre, ferro, ouro, diamante e netherita, cada uma com seu desenho, no inventário e na mão. Ícone de espaço vazio refeito, provisório em `alternativos/`. Aprovado; falta ver no jogo.
 - 24/12: baú de cobre, simples e duplo (1.21.9) em `proximas/`: caixa de ferramentas, com tapete e alça na tampa e fundo grafite. Os 4 estágios de oxidação prontos. Aprovado; falta ver no jogo.
 - 24/12: barcos revistos: baú da jangada com uma linha só na tampa, ícones dos barcos com baú na cor do nosso baú, e fundo dos barcos em tábuas iguais às das laterais (o de carvalho segue com a casca do tronco). Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 24/12: armadura de cobre vestida (1.21.9) em `proximas/1.21.9/`: inventor, com touca de aviador, óculos de cobre, avental e engrenagem. Oficial para teste no jogo; hoplita e inventor de manga curta em `alternativos/`. Faltam os ícones das peças e a de bebê.
@@ -42,7 +42,7 @@
 - 24/12: revisão dos contêineres completa (encantamento, baús, caixa de shulker, fabricador, cortador, poções, X do rebolo e da bigorna, abas de baixo do criativo). Aprovado; falta ver no jogo.
 - 24/12: inventário com os quadradinhos no lugar e tela do aldeão refeita no papel do inventário. Aprovado; falta ver no jogo.
 - 24/12: inventário criativo com a armadura e o escudo no lugar exato, elmo e botas centralizados (também em `proximas/1.21.4`). Aprovado; falta ver no jogo.
-- 24/12: contêineres das próximas versões prontos em `proximas/` (1.21.2, 1.21.4, 1.21.11 e 26.4), com a tela do náutilo na floresta de algas. Ícone da lança provisório. Aprovado; falta ver no jogo.
+- 24/12: contêineres das próximas versões prontos em `proximas/` (1.21.2, 1.21.4, 1.21.11 e 26.4), com a tela do náutilo na floresta de algas. Aprovado; falta ver no jogo.
 - 24/12: alga seca virou nori: item em folhas e bloco de folhas empilhadas, amarrado com corda. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: barril aberto sem a tampa inteira, combinando com o fechado, finalizado à mão pelo Gabriel. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: bloco de comando comum de volta ao verde da GM original, o de corrente ficou laranja (trocaram de cor). Antigos em `alternativos/`. Aprovado; falta ver no jogo.
