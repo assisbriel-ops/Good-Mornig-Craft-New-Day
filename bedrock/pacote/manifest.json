@@ -6,13 +6,13 @@
     "uuid": "b62c12f7-3c42-4484-8620-e32d988668a2",
     "version": [
       0,
-      6,
+      7,
       0
     ],
     "min_engine_version": [
       1,
       21,
-      0
+      120
     ]
   },
   "modules": [
@@ -21,9 +21,12 @@
       "uuid": "eb8af855-7f42-4785-9436-46ab5fc200f2",
       "version": [
         0,
-        6,
+        7,
         0
       ]
     }
+  ],
+  "capabilities": [
+    "pbr"
   ]
 }

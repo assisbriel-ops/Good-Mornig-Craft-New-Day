@@ -1,0 +1,153 @@
+{
+ "format_version": "1.21.120",
+ "minecraft:local_light_settings": {
+  "minecraft:torch": {
+   "light_color": "#FFBD66",
+   "light_type": "point_light"
+  },
+  "minecraft:lantern": {
+   "light_color": "#FFBD66",
+   "light_type": "point_light"
+  },
+  "minecraft:candle": {
+   "light_color": "#FFBD66",
+   "light_type": "point_light"
+  },
+  "minecraft:soul_torch": {
+   "light_color": "#CA90FF",
+   "light_type": "point_light"
+  },
+  "minecraft:soul_lantern": {
+   "light_color": "#CA90FF",
+   "light_type": "point_light"
+  },
+  "minecraft:redstone_torch": {
+   "light_color": "#FF5D5D",
+   "light_type": "point_light"
+  },
+  "minecraft:copper_torch": {
+   "light_color": "#90C0FF",
+   "light_type": "point_light"
+  },
+  "minecraft:copper_lantern": {
+   "light_color": "#90C0FF",
+   "light_type": "point_light"
+  },
+  "minecraft:end_rod": {
+   "light_color": "#FDFCFF",
+   "light_type": "point_light"
+  },
+  "minecraft:sea_pickle": {
+   "light_color": "#FFF0A9",
+   "light_type": "point_light"
+  },
+  "minecraft:fire": {
+   "light_color": "#FFBD66",
+   "light_type": "static_light"
+  },
+  "minecraft:campfire": {
+   "light_color": "#FFBD66",
+   "light_type": "static_light"
+  },
+  "minecraft:lit_pumpkin": {
+   "light_color": "#FFBD66",
+   "light_type": "static_light"
+  },
+  "minecraft:lit_furnace": {
+   "light_color": "#FFBD66",
+   "light_type": "static_light"
+  },
+  "minecraft:lit_blast_furnace": {
+   "light_color": "#FFBD66",
+   "light_type": "static_light"
+  },
+  "minecraft:lit_smoker": {
+   "light_color": "#FFBD66",
+   "light_type": "static_light"
+  },
+  "minecraft:soul_fire": {
+   "light_color": "#CA90FF",
+   "light_type": "static_light"
+  },
+  "minecraft:soul_campfire": {
+   "light_color": "#CA90FF",
+   "light_type": "static_light"
+  },
+  "minecraft:lava": {
+   "light_color": "#FF6510",
+   "light_type": "static_light"
+  },
+  "minecraft:flowing_lava": {
+   "light_color": "#FF6510",
+   "light_type": "static_light"
+  },
+  "minecraft:magma": {
+   "light_color": "#FF6510",
+   "light_type": "static_light"
+  },
+  "minecraft:glowstone": {
+   "light_color": "#FFC455",
+   "light_type": "static_light"
+  },
+  "minecraft:respawn_anchor": {
+   "light_color": "#FFC455",
+   "light_type": "static_light"
+  },
+  "minecraft:lit_redstone_lamp": {
+   "light_color": "#FFD46E",
+   "light_type": "static_light"
+  },
+  "minecraft:shroomlight": {
+   "light_color": "#C1F9FF",
+   "light_type": "static_light"
+  },
+  "minecraft:sea_lantern": {
+   "light_color": "#E8F2FF",
+   "light_type": "static_light"
+  },
+  "minecraft:copper_bulb": {
+   "light_color": "#BFF9FF",
+   "light_type": "static_light"
+  },
+  "minecraft:exposed_copper_bulb": {
+   "light_color": "#BFF9FF",
+   "light_type": "static_light"
+  },
+  "minecraft:weathered_copper_bulb": {
+   "light_color": "#BFF9FF",
+   "light_type": "static_light"
+  },
+  "minecraft:oxidized_copper_bulb": {
+   "light_color": "#BFF9FF",
+   "light_type": "static_light"
+  },
+  "minecraft:waxed_copper_bulb": {
+   "light_color": "#BFF9FF",
+   "light_type": "static_light"
+  },
+  "minecraft:waxed_exposed_copper_bulb": {
+   "light_color": "#BFF9FF",
+   "light_type": "static_light"
+  },
+  "minecraft:waxed_weathered_copper_bulb": {
+   "light_color": "#BFF9FF",
+   "light_type": "static_light"
+  },
+  "minecraft:waxed_oxidized_copper_bulb": {
+   "light_color": "#BFF9FF",
+   "light_type": "static_light"
+  },
+  "minecraft:ochre_froglight": {
+   "light_color": "#FFE9A5",
+   "light_type": "static_light"
+  },
+  "minecraft:pearlescent_froglight": {
+   "light_color": "#FFF8F6",
+   "light_type": "static_light"
+  },
+  "minecraft:verdant_froglight": {
+   "light_color": "#F6FFBB",
+   "light_type": "static_light"
+  }
+ }
+}

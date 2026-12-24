@@ -49,3 +49,6 @@ Continua sendo um pacote só (`pacote/`). Cada frente entrega em `interface-bedr
 
 ## Antes de publicar
 `ferramentas/empacotar.py` confere e monta; `ferramentas/auditar.py` procura no arquivo final o que costuma quebrar (nomes, herança de telas, blocos sem textura). Em 24/12, na 0.5.0: só avisos conhecidos (png e tga juntos existem também no original; tiras de animação mais longas têm entrada no flipbook).
+
+## Vibrant Visuals (0.7.0)
+`textures/**/*_mers.tga` e `*.texture_set.json`, `lighting/`, `color_grading/`, `local_lighting/` e `pbr/` vêm de `vibrant/` (gerador próprio). Se uma textura mudar de tamanho, refazer com `vibrant/montar.sh`. O manifest tem `"capabilities": ["pbr"]` e versão mínima 1.21.120.
