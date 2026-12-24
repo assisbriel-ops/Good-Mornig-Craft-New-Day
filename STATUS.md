@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 24/12: armadura de cobre vestida (1.21.9) em `proximas/1.21.9/`: inventor, com touca de aviador, óculos de cobre, avental e engrenagem. Oficial para teste no jogo; hoplita e inventor de manga curta em `alternativos/`. Faltam os ícones das peças e a de bebê.
 - 24/12: as 16 almofadas (26.3, `entity/cushion` em `proximas/26.3/`), um modelo por cor. Ícones de inventário prontos, com a almofada de pé. Aprovado; falta ver no jogo.
 - 24/12: pingente de gelo completo (26.4) em `proximas/`: franja de cobertura escorrendo em volta do bloco, ponta com ponta, topo e item. E o disco Flurry: disco de gelo com rótulo de neve. Aprovado; falta ver no jogo.
 - 24/12: cristal de gelo (26.4) em `proximas/`, bloco e item: retinho, um alto e um baixinho. Aprovado; falta ver no jogo.
