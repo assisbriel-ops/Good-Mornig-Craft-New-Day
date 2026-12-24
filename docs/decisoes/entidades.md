@@ -176,3 +176,4 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `painting/skeleton`, `wither` · 24/12 · moinho no entardecer (4x3) no lugar do canônico da trilha na mata; barquinho de papel perto (2x2) no lugar do gato na janela. Decisão do Gabriel.
 - `painting/changing`, `fighters`, `sea` · 24/12 · floresta densa e trenzinho a vapor refeitos em 4x2 (eram 3x2, tamanho que não existe no jogo); trem sem carinha, com três vagões. Cerâmicas (2x1) no lugar do lago e montanhas.
 - `painting/backyard` · 24/12 · balão do porquinho (3x4) no lugar da beira do penhasco; rosto e mão ajustados à mão pelo Gabriel na Bancada.
+- `painting/baroque`, `earth` · 24/12 · refeitos: papagaio pirata de frente, maior, com a parede 30% menos saturada para ele se destacar; foguete no amanhecer, na base de lançamento refletida na água, sem os bonequinhos.
