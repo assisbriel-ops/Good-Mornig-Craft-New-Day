@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 24/12: madeira do choupo (26.3) em `proximas/`: branca, com fumaça leve só nas frestas. Tábua, topo do tronco e tronco descascado com o topo dele. Aprovado; falta ver no jogo.
 - 24/12: azaleia com verde próprio, o da casca da melancia, diferente do musgo: arbusto, vasos e folhas da árvore, com e sem flor. Mesmo desenho. Antigos em `alternativos/` (`_antes_24-12`). Aprovado; falta ver no jogo.
 - 24/12: detritos ancestrais (minério da netherita) com desenho próprio: as lascas do nosso fragmento soltas na rocha do Nether, diferentes do quartzo; lado e topo. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 24/12: lanças (1.21.11) em `proximas/`: madeira, pedra, cobre, ferro, ouro, diamante e netherita, cada uma com seu desenho, no inventário e na mão. Ícone de espaço vazio refeito, provisório em `alternativos/`. Aprovado; falta ver no jogo.
