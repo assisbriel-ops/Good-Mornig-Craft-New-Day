@@ -77,6 +77,9 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Bruto (`cinnabar`): grão da pedra GM espelhado + grão da andesita GM, achatado, no tom do polido. Tijolos (`cinnabar_bricks`): formato 44 com a receita da ametista. Cinzelado (`chiseled_cinnabar`): cobogó 29 (círculo e cantos), faces casadas com os tijolos, vão 2,5% mais escuro e 8° mais frio que o rejunte, borda = rejunte dos tijolos; alternativa cobogó 33 em `alternativos/proximas/26.2/`. Polido (`polished_cinnabar`): padrão dos polidos com brilho diagonal até o 2º mais claro da rampa (lapidado). Lado da laje do polido (`polished_cinnabar_slab_side`): padrão da laje GM, contraste médio.
 - Falta (cinábrio): ver no jogo; modelo da laje usar `polished_cinnabar_slab_side` (como as lajes polidas GM); lado da laje dos tijolos, se quiser. Código: `tools/cinabrio_familia/` (registro; leem rascunhos de `/tmp/cin`).
 
+## 26.2 (placas)
+- Tela de escrever na placa (`gui/signs/<madeira>`, 24x26) e placas do mundo no molde novo (`block/<madeira>_sign`, `_hanging_sign`, 32x32, no lugar de `entity/signs/`): as placas GM de hoje, pixel a pixel, nas 11 madeiras. Faltam carvalho pálido e choupo (26.3), quando essas madeiras existirem na GM, e ver no jogo. Código: `tools/telas_novas/`.
+
 ## 26.4 (contêineres)
 - Realce dos slots do livro de receitas (`gui/sprites/recipe_book/slot_highlight_back`, `_front`): forma do slot do livro GM, brilho igual ao dos outros slots. Falta ver no jogo.
 - Conferido de 1.21.1 a 26.4.1 (24/12): 1.21.5, 1.21.6, 1.21.9, 26.1, 26.2 e 26.3 não pedem mudança nos contêineres.
