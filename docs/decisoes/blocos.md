@@ -266,3 +266,4 @@ Regra das variações (25-11): toda variação = bloco principal intacto por bai
 - `block/chain` · 24-12 · corrente de elos ovais curtos, os da grade de cobre, nos 4 cinzas da corrente GM antiga (guardada em `alternativos/`). Mesmo desenho nas correntes de cobre (`proximas/1.21.9`). Ícone sem mudança.
 - `block/pale_moss_block`, `pale_moss_carpet`, `pale_moss_carpet_side_small/tall` (1.21.4) · 24-12 · desenho do `moss_block` GM na matiz da `cyan_terracotta`, saturação −42%; na parede, fios ondulados de 1 e 2 px que sobem do tapete.
 - `block/pale_hanging_moss`, `pale_hanging_moss_tip` (1.21.4) · 24-12 · fios de 1 px que terminam em caracol (o do capim GM), na cor do `gravel`, a mesma da casca do carvalho pálido.
+- `block/acacia_shelf`, `dark_oak_shelf` (1.21.9) · 24-12 · acácia = ripas largas sobrepostas, que seguem pela lateral; carvalho escuro = cornija em degraus, três vãos entre colunas e almofada na lateral. Tons da tábua de cada uma. Em `proximas/1.21.9/`.
