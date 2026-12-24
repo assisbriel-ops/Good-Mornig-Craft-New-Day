@@ -44,3 +44,4 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `item/guster_banner_pattern` · 23-12 · dois ventinhos enrolados, como no estandarte, nos marrons dos outros moldes. Antigo em `alternativos/`.
 - `item/globe_banner_pattern` · 23-12 · globo com contorno leve e dois continentes cheios, como no estandarte, nos marrons dos outros moldes. Antigo em `alternativos/`.
 - `item/dried_kelp`, `block/dried_kelp_side/top/bottom` · 24-12 · alga seca = nori: item com duas folhas e a ponta levantada; bloco de folhas retas empilhadas, amarrado com corda torcida (cruz no topo e no fundo). Cor entre o marrom do item do Minecraft e a alga viva GM (`item/kelp`); corda nas cores do `item/string` + sombra da corda antiga (#B9B2AD). Antigos em `alternativos/`.
+- `proximas/26.4/.../item/ice_ball` · 24/12 · bola de gelo = cubo de gelo derretendo (10): cantos redondos, face de cima no gelo GM, corpo no gelo compactado GM, brilho em L e bolhinhas.
