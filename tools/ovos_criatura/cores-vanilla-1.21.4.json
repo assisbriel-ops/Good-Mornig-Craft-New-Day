@@ -1,0 +1,326 @@
+{
+"piglin": [
+"#995F40",
+"#F9F3A4"
+],
+"trader_llama": [
+"#EAA430",
+"#456296"
+],
+"guardian": [
+"#5A8272",
+"#F17D30"
+],
+"pufferfish": [
+"#F6B201",
+"#37C3F2"
+],
+"tadpole": [
+"#6D533D",
+"#160A00"
+],
+"evoker": [
+"#959B9B",
+"#1E1C1A"
+],
+"rabbit": [
+"#995F40",
+"#734831"
+],
+"witch": [
+"#340000",
+"#51A03E"
+],
+"parrot": [
+"#0DA70B",
+"#FF0000"
+],
+"donkey": [
+"#534539",
+"#867566"
+],
+"slime": [
+"#51A03E",
+"#7EBF6E"
+],
+"frog": [
+"#D07444",
+"#FFC77C"
+],
+"wandering_trader": [
+"#456296",
+"#EAA430"
+],
+"axolotl": [
+"#FBC1E3",
+"#A62D74"
+],
+"stray": [
+"#617677",
+"#DDEAEA"
+],
+"pillager": [
+"#532F36",
+"#959B9B"
+],
+"creeper": [
+"#0DA70B",
+"#000000"
+],
+"fox": [
+"#D5B69F",
+"#CC6920"
+],
+"horse": [
+"#C09E7D",
+"#EEE500"
+],
+"shulker": [
+"#946794",
+"#4D3852"
+],
+"vex": [
+"#7A90A4",
+"#E8EDF1"
+],
+"skeleton_horse": [
+"#68684F",
+"#E5E5D8"
+],
+"wither": [
+"#141414",
+"#4D72A0"
+],
+"glow_squid": [
+"#095656",
+"#85F1BC"
+],
+"iron_golem": [
+"#DBCDC2",
+"#74A332"
+],
+"phantom": [
+"#43518A",
+"#88FF00"
+],
+"ghast": [
+"#F9F9F9",
+"#BCBCBC"
+],
+"spider": [
+"#342D27",
+"#A80E0E"
+],
+"sheep": [
+"#E7E7E7",
+"#FFB5B5"
+],
+"zombie": [
+"#00AFAF",
+"#799C65"
+],
+"husk": [
+"#797061",
+"#E6CC94"
+],
+"cow": [
+"#443626",
+"#A1A1A1"
+],
+"salmon": [
+"#A00F10",
+"#0E8474"
+],
+"armadillo": [
+"#AD716D",
+"#824848"
+],
+"cat": [
+"#EFC88E",
+"#957256"
+],
+"tropical_fish": [
+"#EF6915",
+"#FFF9EF"
+],
+"breeze": [
+"#AF94DF",
+"#9166DF"
+],
+"strider": [
+"#9C3436",
+"#4D494D"
+],
+"sniffer": [
+"#871E09",
+"#25AB70"
+],
+"magma_cube": [
+"#340000",
+"#FCFC00"
+],
+"mule": [
+"#1B0200",
+"#51331D"
+],
+"mooshroom": [
+"#A00F10",
+"#B7B7B7"
+],
+"snow_golem": [
+"#D9F2F2",
+"#81A4A4"
+],
+"creaking": [
+"#5F5F5F",
+"#FC7812"
+],
+"ocelot": [
+"#EFDE7D",
+"#564434"
+],
+"camel": [
+"#FCC369",
+"#CB9337"
+],
+"allay": [
+"#00DAFF",
+"#00ADFF"
+],
+"ender_dragon": [
+"#1C1C1C",
+"#E079FA"
+],
+"cod": [
+"#C1A76A",
+"#E5C48B"
+],
+"zombified_piglin": [
+"#EA9393",
+"#4C7129"
+],
+"blaze": [
+"#F6B201",
+"#FFF87E"
+],
+"zoglin": [
+"#C66E55",
+"#E6E6E6"
+],
+"villager": [
+"#563C33",
+"#BD8B72"
+],
+"wolf": [
+"#D7D3D3",
+"#CEAF96"
+],
+"bee": [
+"#EDC343",
+"#43241B"
+],
+"bat": [
+"#4C3E30",
+"#0F0F0F"
+],
+"zombie_horse": [
+"#315234",
+"#97C284"
+],
+"skeleton": [
+"#C1C1C1",
+"#494949"
+],
+"turtle": [
+"#E7E7E7",
+"#00AFAF"
+],
+"vindicator": [
+"#959B9B",
+"#275E61"
+],
+"warden": [
+"#0F4649",
+"#39D6E0"
+],
+"squid": [
+"#223B4D",
+"#708899"
+],
+"ravager": [
+"#757470",
+"#5B5049"
+],
+"polar_bear": [
+"#EEEEDE",
+"#D5D6CD"
+],
+"goat": [
+"#A5947C",
+"#55493E"
+],
+"hoglin": [
+"#C66E55",
+"#5F6464"
+],
+"zombie_villager": [
+"#563C33",
+"#799C65"
+],
+"silverfish": [
+"#6E6E6E",
+"#303030"
+],
+"elder_guardian": [
+"#CECCBA",
+"#747693"
+],
+"pig": [
+"#F0A5A2",
+"#DB635F"
+],
+"dolphin": [
+"#223B4D",
+"#F9F9F9"
+],
+"wither_skeleton": [
+"#141414",
+"#474D4D"
+],
+"enderman": [
+"#161616",
+"#000000"
+],
+"piglin_brute": [
+"#592A10",
+"#F9F3A4"
+],
+"llama": [
+"#C09E7D",
+"#995F40"
+],
+"drowned": [
+"#8FF1D7",
+"#799C65"
+],
+"chicken": [
+"#A1A1A1",
+"#FF0000"
+],
+"panda": [
+"#E7E7E7",
+"#1B1B22"
+],
+"endermite": [
+"#161616",
+"#6E6E6E"
+],
+"cave_spider": [
+"#0C424E",
+"#A80E0E"
+],
+"bogged": [
+"#8A9C72",
+"#314D1B"
+]
+}

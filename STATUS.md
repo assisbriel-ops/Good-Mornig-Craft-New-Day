@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 24/12: ovos de criatura em `proximas/` (89, da 1.21.5 à 26.4): o ovo da GM para todos, sem cara de bicho, nas cores do Vanilla. Até a 1.21.4 o jogo colore sozinho. Aprovado; falta ver no jogo.
 - 24/12: gelo quebradiço (26.4) em `proximas/`: placas soltando em 4 estágios, como lago congelado; e os floquinhos de quem está congelando. Aprovado; falta ver no jogo.
 - 24/12: bola de gelo (26.4) em `proximas/`: virou um cubo de gelo de cantos derretidos. Aprovado; falta ver no jogo.
 - 24/12: náutilo adulto e filhote (1.21.11) em `proximas/`: náutilo de verdade, com listras de tigre nas cores da nossa concha e olhos da nossa lula; o filhote tem a concha do pai e é clarinho de bochecha rosada. Aprovado; faltam o zumbi, a sela e as armaduras, e ver no jogo.
