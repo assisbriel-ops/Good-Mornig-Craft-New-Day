@@ -181,3 +181,4 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `entity/creeper/creeper_armor` · 24/12 · creeper energizado (era Vanilla): espirais do céu do portal GM (`end_portal`), no verde do próprio creeper GM. Repete sem emenda, porque o jogo faz deslizar. Antigo em `alternativos/`.
 - `entity/wither/wither_armor` · 24/12 · escudo do wither (era Vanilla): ramos de espinhos ondulados, conceito da rosa do wither, nos lilases do `end_crystal` GM. Repete sem emenda. Antigo em `alternativos/`.
 - `entity/end_gateway_beam` (na 26.1 `end_portal/end_gateway_beam`) · 24/12 · faltava no pacote: o mesmo feixe do farol GM (`beacon_beam`) em cinza, todo opaco; o jogo tinge de roxo ao atravessar e de magenta quando o portal nasce.
+- `painting/lowmist`, `plant` · 24/12 · arrozal ao amanhecer (4x2, novo) no lugar do pinguim: terraços alagados que espelham o céu, cabana de palha, lavradora e búfalo; caracol na chuva (1x1, novo) no lugar do galho no verão.
