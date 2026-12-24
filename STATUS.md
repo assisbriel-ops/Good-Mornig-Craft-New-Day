@@ -3,7 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
-- 24/12: as 16 almofadas (26.3, `entity/cushion` em `proximas/26.3/`), um modelo por cor. Ícones de inventário prontos, com a almofada de pé. Aprovado; falta limpar a cinza claro (almofada e ícone) e ver no jogo.
+- 24/12: as 16 almofadas (26.3, `entity/cushion` em `proximas/26.3/`), um modelo por cor. Ícones de inventário prontos, com a almofada de pé. Aprovado; falta ver no jogo.
 - 24/12: pingente de gelo completo (26.4) em `proximas/`: franja de cobertura escorrendo em volta do bloco, ponta com ponta, topo e item. E o disco Flurry: disco de gelo com rótulo de neve. Aprovado; falta ver no jogo.
 - 24/12: cristal de gelo (26.4) em `proximas/`, bloco e item: retinho, um alto e um baixinho. Aprovado; falta ver no jogo.
 - 24/12: ícone do efeito de congelamento (26.4) em `proximas/`: picolé pingando. Aprovado; falta ver no jogo.
