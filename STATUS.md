@@ -4,6 +4,7 @@
 
 ## ✅ Feito
 - 24/12: prateleiras (1.21.9) em `proximas/`, um modelo por madeira: carvalho (caixote), pinheiro (cabana) e bétula (arquinhos), com lateral própria. Faltam as outras madeiras. Aprovado; falta ver no jogo.
+- 24/12: corrente nova, de elos ovais, no ferro (já neste pacote) e no cobre, e lanterna de cobre com a luz azul da tocha, nos 4 estágios (1.21.9, em `proximas/`). Corrente antiga em `alternativos/`. Aprovado; falta ver no jogo.
 - 24/12: muda do choupo (26.3) em `proximas/`: em forma de chama, do amarelo ao vermelho em degradê. Aprovado; falta ver no jogo.
 - 24/12: madeira do choupo (26.3) em `proximas/`: branca, com fumaça leve só nas frestas. Tábua, topo do tronco e tronco descascado com o topo dele. Aprovado; falta ver no jogo.
 - 24/12: mudas novas: cerejeira em bonsai com três nuvens de flor (antiga em `alternativos/`) e carvalho pálido com barbas de folha (1.21.4, em `proximas/`). Aprovado; falta ver no jogo.
