@@ -32,6 +32,7 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - **Revisar depois:** topo do ghast (e do feliz) e do ghast seco, para emendar melhor com as laterais.
 - Barra localizadora (`gui/sprites/hud/locator_bar_*`): trilho da barra de experiência GM sem as divisórias, com entalhes de régua (centro marcado); bolinhas em 4 tamanhos, brancas porque o jogo pinta com a cor do jogador; setas em creme no traço da GM. Fundo em 182x5, com `.mcmeta` próprio. Falta ver no jogo.
 - Aviso de música (`gui/sprites/toast/now_playing`, 160x30, e `icon/music_notes`, 8 quadros): madeira do aviso de conquista GM −38% com a caixa de som redonda do bloco musical GM (tela trançada e aro dourado); duas notinhas pulando, brancas porque o jogo troca a cor. Falta ver no jogo.
+- Botão de alerta (`gui/sprites/dialog/warning_button`, `_highlighted`, `_disabled`): botão de madeira GM com o triângulo âmbar do ícone de denunciar. Falta ver no jogo.
 
 ## 1.21.7
 - Quadro Dennis (`painting/dennis`, 3x3, 96x96): o cachorro caramelo GM de toquinha xadrez na neve. Único quadro novo do jogo até a 26.4.1. Falta ver no jogo.
@@ -72,6 +73,7 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Filhote do porco cinza (`entity/pig/pig_cold_baby`, 32x32): cinza inteiro, sem o branco do adulto, focinho mais claro para não assustar. O adulto (`1.21.5/entity/pig/cold_pig`) encaixa no molde novo; na 26.1 chama `pig_cold`. Os 3 porquinhos prontos; falta ver no jogo.
 - Cordeiro (`entity/sheep/sheep_baby` + `sheep_wool_baby`, 64x32): "cabecinha preta": cabeça e pernas pretas da ovelha GM, lã dela só no corpo com a borda picotada, olhos brancos e nariz rosa. A lã é camada separada (o jogo tinge). Falta ver no jogo.
 - Prévia em 3D: `tools/filhotes/render3d.py` (moldes da galinha adulta e do filhote).
+- Caixinha de digitação de outros idiomas (`gui/sprites/widget/preedit`): papel GM com beirinha de madeira, borda 3 no `.mcmeta`. Falta ver no jogo.
 
 ## 26.2 (famílias do enxofre e do cinábrio)
 - Botão de reportar bug (`gui/sprites/pause_menu/bug`, 13x13): joaninha vista de cima no lugar do besouro. Vale da 26.2 em diante. Falta ver no jogo.
@@ -86,7 +88,7 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 
 ## 26.2 (placas)
 - Tela de escrever na placa (`gui/signs/<madeira>`, 24x26) e placas do mundo no molde novo (`block/<madeira>_sign`, `_hanging_sign`, 32x32, no lugar de `entity/signs/`): as placas GM de hoje, pixel a pixel, nas 11 madeiras. Faltam carvalho pálido e choupo (26.3), quando essas madeiras existirem na GM, e ver no jogo. Código: `tools/telas_novas/`.
-- Lista de amigos (`gui/sprites/friends/*`, em `26.2` e refeita na `26.4`): mural de madeira, moldura do botão GM e fundo de tronco de carvalho escurecido, o mesmo de `gui/menu_list_background`; abas de madeira; ícones creme centralizados na plaquinha; fogueira com dois tocos quando não há amigos, na grama da GM. A janelinha de confirmar usa o mesmo mural e o aviso de amigo usa a tábua do aviso de música. A `26.4` traz a pasta completa: não copiar a da `26.2` junto. Falta: pontinhos de carregando (`widget/loading`) e ver no jogo. Código: `tools/telas_novas/`.
+- Lista de amigos (`gui/sprites/friends/*`, em `26.2` e refeita na `26.4`): mural de madeira, moldura do botão GM e fundo de tronco de carvalho escurecido, o mesmo de `gui/menu_list_background`; abas de madeira; ícones creme centralizados na plaquinha; fogueira com dois tocos quando não há amigos, na grama da GM. A janelinha de confirmar usa o mesmo mural e o aviso de amigo usa a tábua do aviso de música. A `26.4` traz a pasta completa: não copiar a da `26.2` junto. Pontinhos de carregando em creme (`friends/loading` na 26.2, `widget/loading` na 26.4). Falta ver no jogo. Código: `tools/telas_novas/`.
 - Menu de pausa (`gui/sprites/pause_menu/player_reporting`, `social_interactions`; na `26.4`, `feedback` e `other_players`): bonecos em creme como na lista de amigos, os de trás mais escuros; opinião = o balão de `icon/language`. A joaninha (`bug`) da `26.2` vale também para a `26.4`. Falta ver no jogo.
 
 ## 26.4 (contêineres)
@@ -112,4 +114,5 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Floresta salpicada (outono, choupo), paleta da horta GM (prancha `docs/referencias/outono-paleta.png`): folhas vermelha (maçã), laranja (abóbora) e amarela (mel) no desenho da folha de carvalho GM, matiz andando 30% para a grama do bioma; tronco `poplar_log` = tronco de carvalho GM −35% de saturação. A grama do bioma é travada pelo jogo (#DF6827) e ficou como o jogo pinta. Cogumelo prateleira (`block/shelf_mushroom_stage0`, `_stage1`, 32x32, prancha `docs/referencias/outono-cogumelo-prateleira.png`): anéis em volume saindo do tronco, laranja da abóbora dominante, marrom do bloco de cogumelo GM só perto do tronco, borda e poros no caqui do miolo do cogumelo GM; laterais continuam os anéis do topo. Faltam `shelf_mushroom_particle`, topo do tronco, descascado, tábuas, muda e ver no jogo.
 - Arbusto vermelho (`block/red_shrub`): desenho do Gabriel (`prototipos/plantas/arbusto_selva_66`) no vermelho da folha de choupo vermelha, ponta mais clara puxando para o laranja da folha de choupo; sem madeira. Aprovado 22-12; falta ver no jogo.
 - Cama de palha (`block/straw_bed` + `straw_bed_particle`): enxergão GM no modelo do jogo (colchão no chão, sem pés). As placas de palha solta do molde viraram um pano de estopa embaixo do colchão; as placas ao lado e acima do travesseiro ficam vazias. Falta ver no jogo. Almofadas (`cushion`) a fazer.
-- Botão do Realms (`gui/sprites/widget/realms_button`, `_highlighted`, `_disabled`): lã roxa GM em fios curtos, pontas redondas (borda 10 no `.mcmeta`); apagado = lã cinza. Falta ver no jogo, e faltam os três desenhos `gui/realms/friends`, `minigames`, `private_server`.
+- Botão do Realms (`gui/sprites/widget/realms_button`, `_highlighted`, `_disabled`): lã roxa GM em fios curtos, pontas redondas (borda 10 no `.mcmeta`); apagado = lã cinza. Falta ver no jogo.
+- Tela do Realms (`gui/realms/*`, 64x36): `minigames` pronto = barraca de quermesse com toldo de lã listrado e o alvo GM. `private_server` (casa própria) em aprovação; `friends` só quando existirem as skins da GM. Código: `tools/telas_novas/`.
