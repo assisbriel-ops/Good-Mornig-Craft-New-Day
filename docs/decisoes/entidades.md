@@ -167,3 +167,4 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `entity/endermite` · 23/12 · mesmo bicho, agora com relevo: do roxo do enderman ao purpur GM, dorso claro e barriga escura, segmentos marcados, olhos claros da pérola do End. Antigo em `alternativos/`.
 - `entity/llama/spit` (na 26.1 `llama_spit`) · 23/12 · faltava no pacote: baba clarinha nos cinzas do osso GM, com um toque do verde da gosma GM embaixo.
 - `entity/illager/evoker_fangs` · 23/12 · faltava no pacote: livro que morde sobre uma pilha de livros (o invocador GM é um estudioso de óculos). Couro liso do livro GM, folhas e fita do livro encantado, azul e dourado da estante; a capa abraça as folhas por fora e cada livro da pilha tem a lombada em um lado.
+- `entity/conduit/wind`, `wind_vertical` · 24/12 · faltavam no pacote: correnteza em duas fitas de vento onduladas (tons do `trident_riptide` GM), 22 quadros, entra e sai vazia.
