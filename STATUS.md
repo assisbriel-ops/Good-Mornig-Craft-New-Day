@@ -138,6 +138,7 @@
 - 24/12: seiva no tronco (`resin_clump`) e coração do creaking (lateral e topo), em `proximas/1.21.4/` e `1.21.5/`. Aprovados; falta ver no jogo.
 - 24/12: flor que abre à noite do Jardim Pálido (margarida com miolo de seiva, em `proximas/1.21.4/`). Aprovada; falta ver no jogo.
 - 24/12: flor de cacto (mandacaru branca, em `proximas/1.21.5/`). Aprovada; falta ver no jogo.
+- 24/12: capim seco baixo e alto (em `proximas/1.21.5/`), na cor do arbusto seco. Aprovado; falta ver no jogo.
 - 24/12: casca, topo, tábua, descascado, porta (com ícone) e alçapão do carvalho pálido (3 listras cor do cascalho, madeira osso, em `proximas/1.21.4/`). Aprovada; falta ver no jogo.
 - 24/12: bloco de resina refeito (goteira do espeleotema, em `proximas/1.21.4/`). Aprovado; falta ver no jogo. Tijolos refeitos no mesmo dia (barra de fôrma). Cinzelado em anéis, sem rejunte, também aprovado, e os itens (pelota em pingo e tijolo). Família fechada.
 - 16/12: resina (1.21.4, em `proximas/1.21.4/`): rampa própria de seiva (pinho com toque coral), bloco com gotas que emendam entre blocos, tijolos no desenho do pedregulho GM com grão liso. Faltam cinzelado, `resin_clump`, item do tijolo e ver no jogo.
