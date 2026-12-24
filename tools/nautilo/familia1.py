@@ -66,7 +66,7 @@ def coroa(p,n,g,lat,topo,fr,tr):
         return tom(OUR,.70+.10*g-.10*(yi-12)+(.35 if yi==h-1 else 0))
     if ai in(-1,0) : return tom(OUR,.55+.12*g)                # arco que sobe ate o alto
     return tom(VEL,.50+.045*(y-13)+.09*g-(.18 if yi==h else 0))
-PECA={10:escafandro,11:coroa};FUNDO={10:COBE,11:VEL}
+BASE_={10:COB,11:VEL};PECA={10:escafandro,11:coroa};FUNDO={10:COBE,11:VEL}
 def veste(op):
     r=np.random.default_rng(op);AL_=boca(AL);out=np.zeros((128,128,4),np.uint8)
     for c in NAUTILO[:3]:
@@ -74,7 +74,7 @@ def veste(op):
             for j in range(h):
                 for i in range(w):
                     if not AL_[v+j,u+i]: continue
-                    p=o+di*(i+.5)+dj*(j+.5);g=r.normal(0,1);base_={10:COB,11:VEL}[op]
+                    p=o+di*(i+.5)+dj*(j+.5);g=r.normal(0,1);base_=BASE_[op]
                     if c['n']=='fundo': L=tom(FUNDO[op],.10+.03*p[1]+.08*g)
                     elif n[1]<-.5: L=tom(base_,.16+.08*g)
                     else: L=PECA[op](p,n,g,abs(n[0])>.5,n[1]>.5,n[2]>.5,n[2]<-.5)
