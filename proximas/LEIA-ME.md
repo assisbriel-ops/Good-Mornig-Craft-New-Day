@@ -3,12 +3,15 @@
 Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o pacote mudar de versão, copiar a pasta `assets/` da versão para a raiz.
 
 ## 1.21.2
+- Realce do slot sob o mouse (`gui/sprites/container/slot_highlight_back`, `_front`): vale para todos os contêineres; mesma forma do realce do saco. Falta ver no jogo.
 - Sacos coloridos (`item/<cor>_bundle`, 16): saco GM tingido inteiro com a lã média da cor (dose 0,5).
 - Saco aberto (`item/bundle_open_back` / `_front` + as 16 cores): saco GM esticado para 16 px, boca reta na linha 8, dentro 16% mais escuro. O item escolhido aparece entre o fundo e a frente.
 - Caixinha de descrição de todos os itens (`gui/sprites/tooltip/background`, `frame`): fundo dos efeitos GM sem o baixo relevo, esticando com a gradação; sem moldura roxa.
 - Contêiner do saco (`gui/sprites/container/bundle/*`): barra no padrão da barra de chefe GM, 5 px na base, vazada (azul enchendo, vermelho cheio); slots = slot genérico GM. Falta ver no jogo.
 
 ## 1.21.4
+- Contêineres: os ícones de slot vazio mudaram de pasta e nome para `gui/sprites/container/slot/` (antes `item/empty_armor_slot_*`, `item/empty_slot_*`, `container/loom/*_slot`, `container/horse/*_slot`); mesmos desenhos. Sela e armadura das montarias seguem sem desenho: a peça só completa o tom por cima do slot comum. Suporte de poções (`gui/container/brewing_stand`) com os slots vazios, porque o fogo e o frasco viraram `slot/brewing_fuel` e `slot/potion`; visual igual. Falta ver no jogo.
+- Avisos: `gui/sprites/toast/system` em 160x64 e os `.mcmeta` novos de `toast/tutorial` e `advancements/box_*`; mesmo visual.
 - Resina (`block/resin_block`, `block/resin_bricks`): seiva na rampa pinho com toque coral. Bloco com gotas grossas que emendam entre blocos; tijolos com o desenho do pedregulho GM e o grão liso do bloco, sem rejunte. Faltam `chiseled_resin_bricks`, `resin_clump` (bloco e item), `item/resin_brick` e ver no jogo.
 
 ## 1.21.5
@@ -42,6 +45,11 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Peças que oxidam em 4 estágios nesta versão: para-raios ✅, grade ✅, golem, corrente, lanterna e baú (ordem combinada 16/12).
 - Código e pranchas: `tools/idade_do_cobre/` (os scripts leem rascunhos de `/tmp/w`, servem de registro).
 
+## 1.21.11
+- Tela do náutilo (`gui/container/nautilus`): papel e polaroide do contêiner do cavalo, sem o painel do baú, com foto de floresta de algas montada com os blocos GM (cascalho, areia, algas). Falta ver no jogo.
+- Fundo dos efeitos ao lado do inventário (`gui/sprites/container/inventory/effect_background`, `_ambient`): substitui os antigos `_large` e `_small`; círculo e tom do `_large` GM, estica com o texto; o do farol tem o círculo azulado. Falta ver no jogo.
+- **Provisórios:** ícones de slot vazio da lança (`slot/spear`) e da armadura do náutilo (`slot/nautilus_armor`, a concha GM em cinza). Refazer quando os itens lança e armadura do náutilo existirem na GM.
+
 ## 26.1 (Tiny Takeover: filhotes)
 - Cada filhote tem molde e textura próprios (o adulto não encaixa). Moldes vanilla em `vanilla/26.1/textures/entity/`.
 - Patinho do pato branco (`entity/chicken/chicken_temperate_baby`, 16x16): amarelinho liso, no amarelo claro do bico e da perna do pato GM (#CDB245 a #E1CD7B), bico e patas do adulto, olho 1 px.
@@ -68,6 +76,10 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - **Cinábrio** (refinado). Rampa própria: escuros da cor do teste do Gabriel (laboratório 13 a 15) girando de leve pro roxo até o meio, claros 6° pro roxo (#983127 a #E28682). Receita da ametista nas peças com rejunte: claros extras do ícone de regeneração GM (#ED9393, #F5B4B4) e rejunte frio da pele do hoglin GM (#572F3A).
 - Bruto (`cinnabar`): grão da pedra GM espelhado + grão da andesita GM, achatado, no tom do polido. Tijolos (`cinnabar_bricks`): formato 44 com a receita da ametista. Cinzelado (`chiseled_cinnabar`): cobogó 29 (círculo e cantos), faces casadas com os tijolos, vão 2,5% mais escuro e 8° mais frio que o rejunte, borda = rejunte dos tijolos; alternativa cobogó 33 em `alternativos/proximas/26.2/`. Polido (`polished_cinnabar`): padrão dos polidos com brilho diagonal até o 2º mais claro da rampa (lapidado). Lado da laje do polido (`polished_cinnabar_slab_side`): padrão da laje GM, contraste médio.
 - Falta (cinábrio): ver no jogo; modelo da laje usar `polished_cinnabar_slab_side` (como as lajes polidas GM); lado da laje dos tijolos, se quiser. Código: `tools/cinabrio_familia/` (registro; leem rascunhos de `/tmp/cin`).
+
+## 26.4 (contêineres)
+- Realce dos slots do livro de receitas (`gui/sprites/recipe_book/slot_highlight_back`, `_front`): forma do slot do livro GM, brilho igual ao dos outros slots. Falta ver no jogo.
+- Conferido de 1.21.1 a 26.4.1 (24/12): 1.21.5, 1.21.6, 1.21.9, 26.1, 26.2 e 26.3 não pedem mudança nos contêineres.
 
 ## 26.4 (família da calcita, Snapshot 7)
 - Calcita polida (`block/polished_calcite`): padrão dos polidos, casado com a laje: aro 6,5% mais escuro (igual à lateral da laje) e linha clara +2% logo dentro (estrutura da pedra lisa GM), grão da laje. Antiga (aro das vitrificadas) em `alternativos/`. A calcita bruta (1.21.1) já está no pacote.
