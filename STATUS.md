@@ -127,7 +127,7 @@
 - 16/12: cama de palha do 26.3 (`proximas/26.3/`): enxergão com capa do tatami, costura e tufos do feno, travesseiro de linho sépia e pano de estopa no chão (placas da palha do molde). Aprovado; falta ver no jogo.
 - 16/12: grade de cobre (elos alternados) e para-raios com os 3 estágios de oxidação + 4 encerados (1.21.9, em `proximas/1.21.9/`). Aprovado; falta ver no jogo. Próximo: golem, corrente, lanterna, baú.
 - 24/12: seiva no tronco (`resin_clump`) e coração do creaking (lateral e topo), em `proximas/1.21.4/` e `1.21.5/`. Aprovados; falta ver no jogo.
-- 24/12: casca do carvalho pálido (3 listras, cor do cascalho, em `proximas/1.21.4/`). Aprovada; falta ver no jogo.
+- 24/12: casca, topo e tábua do carvalho pálido (3 listras cor do cascalho, madeira osso, em `proximas/1.21.4/`). Aprovada; falta ver no jogo.
 - 24/12: bloco de resina refeito (goteira do espeleotema, em `proximas/1.21.4/`). Aprovado; falta ver no jogo. Tijolos refeitos no mesmo dia (barra de fôrma). Cinzelado em anéis, sem rejunte, também aprovado, e os itens (pelota em pingo e tijolo). Família fechada.
 - 16/12: resina (1.21.4, em `proximas/1.21.4/`): rampa própria de seiva (pinho com toque coral), bloco com gotas que emendam entre blocos, tijolos no desenho do pedregulho GM com grão liso. Faltam cinzelado, `resin_clump`, item do tijolo e ver no jogo.
 - 16/12: ferramentas de cobre (1.21.9, em `proximas/1.21.9/`): cabo da pedra com parte escura em cobre escuro, lâminas do ferro em cobre (machado na forma da pedra). Aprovado; Gabriel vai revisar à mão; falta ver no jogo.
