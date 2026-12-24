@@ -108,7 +108,7 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 
 ## 26.4 (Deep Freeze: gelo e neve)
 - Gelo quebradiço (`block/brittle_ice_0` a `_3`): gelo GM −5% de claridade, transparente, com trinca branca que cresce até fechar as placas; emenda entre blocos. Falta ver no jogo.
-- Floquinhos do congelamento (`particle/freezing_0` a `_5`): floco nas cores do gelo GM, derretendo em 6 quadros. Falta o ícone do efeito e ver no jogo.
+- Floquinhos do congelamento (`particle/freezing_0` a `_5`): floco nas cores do gelo GM, derretendo em 6 quadros. Ícone do efeito (`mob_effect/freezing`, 18x18): picolé pingando. Falta ver no jogo.
 - Bola de gelo (`item/ice_ball`): cubo de gelo de cantos derretidos, com bolhinhas. Falta ver no jogo.
 - Zumbi congelado (`entity/zombie/frostbite` + `frostbite_outer_layer`, 64x64): explorador polar; o capuz, os punhos, a neve e os pingentes ficam na camada de fora. Bebê (`frostbite_baby`): pijama de pinguim, capuz com bico na camada do chapéu. Código: `tools/gelo/`. Falta ver no jogo.
 - Conceito base de gelo e neve aprovado (16-12): `docs/regras/05-cor.md` §5.7 + prancha `docs/referencias/gelo-neve-conceito.png`.
