@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 24/12: muda do choupo (26.3) em `proximas/`: em forma de chama, do amarelo ao vermelho em degradê. Aprovado; falta ver no jogo.
 - 24/12: madeira do choupo (26.3) em `proximas/`: branca, com fumaça leve só nas frestas. Tábua, topo do tronco e tronco descascado com o topo dele. Aprovado; falta ver no jogo.
 - 24/12: mudas novas: cerejeira em bonsai com três nuvens de flor (antiga em `alternativos/`) e carvalho pálido com barbas de folha (1.21.4, em `proximas/`). Aprovado; falta ver no jogo.
 - 24/12: azaleia com verde próprio, o da casca da melancia, diferente do musgo: arbusto, vasos e folhas da árvore, com e sem flor. Mesmo desenho. Antigos em `alternativos/` (`_antes_24-12`). Aprovado; falta ver no jogo.
