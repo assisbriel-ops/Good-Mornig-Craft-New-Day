@@ -5,7 +5,7 @@
 ## ✅ Feito
 - 24/12: barcos revistos: baú da jangada com uma linha só na tampa, ícones dos barcos com baú na cor do nosso baú, e fundo dos barcos em tábuas iguais às das laterais (o de carvalho segue com a casca do tronco). Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 24/12: armadura de cobre vestida (1.21.9) em `proximas/1.21.9/`: inventor, com touca de aviador, óculos de cobre, avental e engrenagem. Oficial para teste no jogo; hoplita e inventor de manga curta em `alternativos/`. Faltam os ícones das peças e a de bebê.
-- 24/12: armaduras de bebê (26.1) com manga curta em todas as camisas, e armadura de cavalo de netherita (1.21.11), samurai de lâminas escuras e manta de laca vermelha, com o pescoço livre. Em `proximas/`; antigas em `alternativos/`. Aprovado; falta ver no jogo e o ícone da de cavalo.
+- 24/12: armaduras de bebê (26.1) com manga curta em todas as camisas, e armadura de cavalo de netherita (1.21.11), samurai de lâminas escuras e manta de laca vermelha, com o pescoço livre. Em `proximas/`; antigas em `alternativos/`. Aprovado; falta ver no jogo. Ícone da de cavalo pronto, no cavalete como os outros.
 - 24/12: as 16 almofadas (26.3, `entity/cushion` em `proximas/26.3/`), um modelo por cor. Ícones de inventário prontos, com a almofada de pé. Aprovado; falta ver no jogo.
 - 24/12: pingente de gelo completo (26.4) em `proximas/`: franja de cobertura escorrendo em volta do bloco, ponta com ponta, topo e item. E o disco Flurry: disco de gelo com rótulo de neve. Aprovado; falta ver no jogo.
 - 24/12: cristal de gelo (26.4) em `proximas/`, bloco e item: retinho, um alto e um baixinho. Aprovado; falta ver no jogo.
