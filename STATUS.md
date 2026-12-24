@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 24/12: cinco quadros que eram pequenos sobre tábuas agora têm o tamanho da vaga: telhados de manhã (`passage`), lago das carpas (`bouquet`), piscininha (`pool`), cerejeira (`creebet`) e bom dia (`sunset`). Antigos em `alternativos/` (`_tabuas`). Aprovado; falta ver no jogo.
 - 24/12: barra localizadora (1.21.6), trilho de madeira com entalhes de régua, e bolha de ar vazia (1.21.2), em `proximas/`. Aprovado; falta ver no jogo.
 - 24/12: joaninha no botão de reportar bug do menu de pausa, em `proximas/26.2`. Aprovado; falta ver no jogo.
 - 24/12: placas da 26.2 em `proximas/`: tela de escrever e placas do mundo no molde novo, 11 madeiras, mesmo visual. Aprovado; falta ver no jogo.
