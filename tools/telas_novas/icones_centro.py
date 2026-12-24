@@ -127,11 +127,13 @@ ck='''
 ..................
 ..................'''
 c=L(ck,18);IC['accept_highlighted']=c;IC['accept']=esc2(c,.84)
+# olho aberto: o Gabriel prefere o desenho anterior (24/12). Tem 7 fileiras; com a sombra fica no meio da plaquinha
+IC['presence_all']=ANTES['presence_all'].copy()
 def meio(a,l=200):
   ys,xs=np.nonzero(a[...,3]>l);return (xs.min()+xs.max())/2,(ys.min()+ys.max())/2
 def erro(a):
   h,w=a.shape[:2];mx,my=meio(a);return 10-w//2+mx-9.5,10-h//2+my-9.5
 if __name__=='__main__':
   for k in IC:
-    if k.startswith('profile'):continue
+    if k.startswith('profile') or k=='presence_all':continue
     e=erro(IC[k]);print(k,'antes',erro(ANTES[k]),'agora',e);assert e==(0,0),k

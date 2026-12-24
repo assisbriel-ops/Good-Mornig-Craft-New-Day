@@ -1,6 +1,6 @@
 import os,sys,colorsys,numpy as np
 from PIL import Image,ImageDraw,ImageFilter
-R='/home/user/assisbriel-ops/good-mornig-craft-new-day/assets/minecraft/textures/';O='/mnt/project-files/telas-novas/localizadora/'
+R='/home/user/good-mornig-craft-new-day/assets/minecraft/textures/';O='/mnt/project-files/telas-novas/localizadora/'
 g=lambda n:np.array(Image.open(R+n+'.png').convert('RGBA')).astype(float)
 def art(rows,pal):
   a=np.zeros((len(rows),len(rows[0]),4))
