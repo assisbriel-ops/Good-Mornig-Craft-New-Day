@@ -116,8 +116,11 @@ def arvore(o,folha,tronco='block/oak_log'):
         dx,dy=x+.5-cx,y+.5-cy;e=(dx*dx+dy*dy)**.5/R0
         if e<=1:
           l=(-dx*.5-dy)/R0;q=k+l*.42+r.uniform(-.06,.06);o[y,x,:3]=F_[int((len(F_)-1)*np.clip(q,0,1))]*(1 if l>-.55 or e<.7 else .80);o[y,x,3]=255
+DX=1
 def girassol(o):
-  cola_(o,g('block/sunflower_bottom'),46,12);cola_(o,g('block/sunflower_front'),46,0)
+  # centro da flor espelhado com o centro do sol (casa no meio)
+  f=g('block/sunflower_front');b=g('block/sunflower_bottom');xs=np.nonzero(f[...,3].max(0))[0];X=63-int(xs.max())
+  cola_(o,b,X-DX,13);cola_(o,f,X-DX,1)
 def casa(planta='carvalho'):
   o=nova();ilha(o)
   cola_(o,disco_(14,'sol'),1,1)
@@ -143,10 +146,10 @@ def casa(planta='carvalho'):
         if not 0<=x<64 or y+0>35:continue
         q=(.8,.6,.4,.08)[w]+rng.uniform(-.1,.1);o[y,x,:3]=tel[int((len(tel)-1)*np.clip(q,0,1))]*(1 if s<0 else .9);o[y,x,3]=255
   # chamine, encostada no telhado
-  for y in range(2,12):
-    for x in range(38,41):
+  for y in range(1,12):
+    for x in range(36,39):
       if o[y,x,3]==0:
-        q=.8 if x==38 else .55 if x==39 else .3;o[y,x,:3]=tel[int((len(tel)-1)*q)]*(1.12 if y==2 else .86 if y%3==1 else 1);o[y,x,3]=255
+        q=.8 if x==36 else .55 if x==37 else .3;o[y,x,:3]=tel[int((len(tel)-1)*q)]*(1.12 if y==1 else .86 if y%3==1 else 1);o[y,x,3]=255
   # porta e janela acesa
   dr=np.array(sorted(g('block/oak_door_bottom').reshape(-1,4)[:,:3].tolist(),key=sum));Q=lambda f:dr[int((len(dr)-1)*f)]
   for y in range(18,28):
@@ -163,10 +166,10 @@ def casa(planta='carvalho'):
   for x in(31,32):
     for y in(10,11):o[y,x,:3]=y0 if y==10 else y1
   # cerca: terreno so seu
-  for a_,b_ in((2,20),(44,62)):
+  for a_,b_,p_ in((2,20,2),(44,62,45)):
     for x in range(a_,b_):
       for y in(22,25):o[y,x]=esc_(tb[1:2,x%16:x%16+1],(1.12 if y==22 else .95,)*3)[0,0]
-    for x in range(a_,b_,5):
+    for x in range(p_,b_,5):
       for d in(0,1):
         for y in range(20,28):
           if x+d<b_:o[y,x+d]=esc_(tb[2:3,(x*3+y)%16:(x*3+y)%16+1],((1.25,1.0)[d],)*3)[0,0]

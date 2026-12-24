@@ -6,6 +6,7 @@ def sv(v,n,a,meta=None):
   p=f'{sys.argv[1]}/proximas/{v}/assets/minecraft/textures/gui/{n}.png';os.makedirs(os.path.dirname(p),exist_ok=True);im(a).save(p);print(p,a.shape)
   if meta:json.dump(meta,open(p+'.mcmeta','w'),indent=2)
 sv('26.3','realms/minigames',RE['minigames'])
+sv('26.3','realms/private_server',casa('girassol'))
 for q in('','_highlighted','_disabled'):sv('1.21.6','sprites/dialog/warning_button'+q,alerta(q))
 an={'animation':{'width':5,'height':2,'frametime':6}}
 sv('26.2','sprites/friends/loading',pontos(),an);sv('26.4','sprites/widget/loading',pontos(),an)
