@@ -1,0 +1,294 @@
+{
+ "parent": "block/block",
+ "textures": {
+  "all": "minecraft:block/bamboo_shelf",
+  "extra": "minecraft:block/bamboo_shelf_extra",
+  "particle": "minecraft:block/stripped_bamboo_block"
+ },
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    225,
+    0
+   ],
+   "translation": [
+    2.5,
+    -1.5,
+    0
+   ],
+   "scale": [
+    0.625,
+    0.625,
+    0.625
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    -4
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "on_shelf": {
+   "rotation": [
+    0,
+    180,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    4
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    135,
+    0
+   ],
+   "translation": [
+    0,
+    -2,
+    0
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "thirdperson_righthand": {
+   "rotation": [
+    75,
+    135,
+    0
+   ],
+   "translation": [
+    -3,
+    1,
+    0
+   ],
+   "scale": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  }
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    13
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "east": {
+     "uv": [
+      8.0,
+      0.0,
+      9.5,
+      8.0
+     ],
+     "texture": "#extra",
+     "cullface": "east"
+    },
+    "south": {
+     "uv": [
+      8.0,
+      0.0,
+      16.0,
+      8.0
+     ],
+     "texture": "#all",
+     "cullface": "south"
+    },
+    "west": {
+     "uv": [
+      11.5,
+      0.0,
+      13.0,
+      8.0
+     ],
+     "texture": "#extra",
+     "cullface": "west"
+    },
+    "up": {
+     "uv": [
+      8.0,
+      1.5,
+      0.0,
+      0.0
+     ],
+     "texture": "#extra",
+     "cullface": "up"
+    },
+    "down": {
+     "uv": [
+      8.0,
+      5.0,
+      0.0,
+      3.5
+     ],
+     "texture": "#extra",
+     "cullface": "down"
+    },
+    "north": {
+     "uv": [
+      0,
+      0,
+      8,
+      8
+     ],
+     "texture": "#all"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    0,
+    11
+   ],
+   "to": [
+    16,
+    4,
+    13
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.0,
+      6.0,
+      8.0,
+      8.0
+     ],
+     "texture": "#all"
+    },
+    "east": {
+     "uv": [
+      9.5,
+      6.0,
+      10.5,
+      8.0
+     ],
+     "texture": "#extra",
+     "cullface": "east"
+    },
+    "west": {
+     "uv": [
+      10.5,
+      6.0,
+      11.5,
+      8.0
+     ],
+     "texture": "#extra",
+     "cullface": "west"
+    },
+    "up": {
+     "uv": [
+      0.0,
+      5.0,
+      8.0,
+      6.0
+     ],
+     "texture": "#extra"
+    },
+    "down": {
+     "uv": [
+      8.0,
+      3.5,
+      0.0,
+      2.5
+     ],
+     "texture": "#extra",
+     "cullface": "down"
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    12,
+    11
+   ],
+   "to": [
+    16,
+    16,
+    13
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.0,
+      0.0,
+      8.0,
+      2.0
+     ],
+     "texture": "#all"
+    },
+    "east": {
+     "uv": [
+      9.5,
+      0.0,
+      10.5,
+      2.0
+     ],
+     "texture": "#extra",
+     "cullface": "east"
+    },
+    "west": {
+     "uv": [
+      10.5,
+      0.0,
+      11.5,
+      2.0
+     ],
+     "texture": "#extra",
+     "cullface": "west"
+    },
+    "up": {
+     "uv": [
+      8.0,
+      2.5,
+      0.0,
+      1.5
+     ],
+     "texture": "#extra",
+     "cullface": "up"
+    },
+    "down": {
+     "uv": [
+      0.0,
+      6.0,
+      8.0,
+      7.0
+     ],
+     "texture": "#extra"
+    }
+   }
+  }
+ ]
+}
