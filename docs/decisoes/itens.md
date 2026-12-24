@@ -42,3 +42,4 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `item/mangrove_door`, `birch_door`, `acacia_door`, `spruce_door` · 23-12 · ícones refeitos a partir das portas de 22-12, só com pixels delas: mangue com tela em arco, bétula com janelinha e argola, acácia com puxador comprido, pinheiro com argola. Antigos em `alternativos/`.
 - `item/bamboo_sign`, `bamboo_hanging_sign`, `bamboo_raft`, `bamboo_chest_raft` · 23-12 · mesmos desenhos, repintados na rampa da placa e do barco de bambu (#715036 a #F9EED2); jangada com as ripas deitadas. Antigos em `alternativos/`.
 - `item/guster_banner_pattern` · 23-12 · dois ventinhos enrolados, como no estandarte, nos marrons dos outros moldes. Antigo em `alternativos/`.
+- `item/globe_banner_pattern` · 23-12 · globo com contorno leve e dois continentes cheios, como no estandarte, nos marrons dos outros moldes. Antigo em `alternativos/`.

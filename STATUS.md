@@ -4,7 +4,7 @@
 
 ## ✅ Feito
 - 23/12: bloco de comando comum de volta ao verde da GM original, o de corrente ficou laranja (trocaram de cor). Antigos em `alternativos/`. Aprovado; falta ver no jogo.
-- 23/12: ícones das placas e jangadas de bambu na cor do bambu novo; molde da rajada com os ventinhos do estandarte. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
+- 23/12: ícones das placas e jangadas de bambu na cor do bambu novo; moldes da rajada e do globo com o desenho do estandarte. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: ícones das portas de mangue, bétula, acácia e pinheiro iguais às portas novas. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: escada de bambu com os bambus dos degraus sempre deitados, na frente e no piso, em qualquer direção, nas quinas e de cabeça pra baixo; lateral em pé como a parede. Mesmas cores. A de mosaico não muda. Aprovado; falta ver no jogo.
 - 23/12: descrição do pacote (`pack.mcmeta`) com o nome oficial e a versão do jogo na segunda linha. Aprovado; falta ver no jogo.
