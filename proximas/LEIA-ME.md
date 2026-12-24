@@ -17,6 +17,7 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Resina, seiva de árvore, refeita do zero em 24/12. `block/resin_block`: goteira do espeleotema GM nas cores da abóbora, lã laranja, feno e favo, com brilho na ponta de dois pingos (antigo em `alternativos/`). `block/resin_bricks`: barra de fôrma com uma pocinha no meio (antigo em `alternativos/`). `block/resin_clump`: seiva escorrendo de dois cortes na madeira. `block/chiseled_resin_bricks`: anéis dos cinzelados GM com a pocinha no centro. `item/resin_clump`: pingo grosso. `item/resin_brick`: a forma do tijolo GM. Falta ver no jogo.
 - Coração do creaking (`block/creaking_heart`, `creaking_heart_active`; na 1.21.5 `creaking_heart_dormant` e `_awake`): costelas de seiva na casca do carvalho pálido. Falta o apagado da 1.21.5 (hoje usa o dormindo) e ver no jogo.
 - Flor do Jardim Pálido (`block/closed_eyeblossom`, `open_eyeblossom`, `open_eyeblossom_emissive`): margarida de miolo de seiva, fechada de dia e aberta à noite. Falta ver no jogo, também no vaso.
+- Musgo pálido (`block/pale_moss_block`, `pale_moss_carpet`, `_side_small`, `_side_tall`, `pale_hanging_moss`, `_tip`): musgo GM em verde lavado; pendente de fio fino com caracol na ponta, na cor da casca. Falta ver no jogo.
 
 ## 1.21.5
 - Flor de cacto (`block/cactus_flower`, serve também de ícone): mandacaru branca, encostada no topo do cacto. Falta ver no jogo.
