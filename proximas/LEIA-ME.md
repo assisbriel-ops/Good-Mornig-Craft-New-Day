@@ -32,6 +32,9 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - **Revisar depois:** topo do ghast (e do feliz) e do ghast seco, para emendar melhor com as laterais.
 - Barra localizadora (`gui/sprites/hud/locator_bar_*`): trilho da barra de experiência GM sem as divisórias, com entalhes de régua (centro marcado); bolinhas em 4 tamanhos, brancas porque o jogo pinta com a cor do jogador; setas em creme no traço da GM. Fundo em 182x5, com `.mcmeta` próprio. Falta ver no jogo.
 
+## 1.21.7
+- Quadro Dennis (`painting/dennis`, 3x3, 96x96): o cachorro caramelo GM de toquinha xadrez na neve. Único quadro novo do jogo até a 26.4.1. Falta ver no jogo.
+
 ## 1.21.9 (Idade do Cobre)
 - Grade de cobre (`block/copper_bars` + `exposed_`, `weathered_`, `oxidized_` + 4 `waxed_*`): elos ovais iguais (6x8) encadeados, uma coluna meio elo abaixo da outra; barras de 1 px nas bordas e 2 px no meio. Argolas variadas e volutas em `alternativos/`. Estágios = rampa da grelha + bloco de cobre GM de cada estágio; desgastado com pátina só nas juntas e no pé das barras; encerados com o véu padrão (40% no normal, 70% nos outros).
 - Para-raios (`block/exposed_`, `weathered_`, `oxidized_lightning_rod` + 4 `waxed_*`): mesmo padrão da grade sobre o para-raios GM; pátina no pescoço, no mastro e uma mancha no canto da cabeça. `lightning_rod_on` igual para todos.
