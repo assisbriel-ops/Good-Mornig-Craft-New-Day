@@ -174,3 +174,4 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `painting/humble` · 24/12 · cogumelos no musgo com joaninha (2x2, novo), no lugar do sapo que repetia o `fern`.
 - `proximas/1.21.7/.../painting/dennis` · 24/12 · o lobo da GM é o cachorro caramelo: retrato de frente, toquinha xadrez, na neve; pelo e touca nas cores do `wolf_tame`.
 - `painting/skeleton`, `wither` · 24/12 · moinho no entardecer (4x3) no lugar do canônico da trilha na mata; barquinho de papel perto (2x2) no lugar do gato na janela. Decisão do Gabriel.
+- `painting/changing`, `fighters`, `sea` · 24/12 · floresta densa e trenzinho a vapor refeitos em 4x2 (eram 3x2, tamanho que não existe no jogo); trem sem carinha, com três vagões. Cerâmicas (2x1) no lugar do lago e montanhas.
