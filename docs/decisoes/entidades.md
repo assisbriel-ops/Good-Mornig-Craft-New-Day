@@ -178,3 +178,5 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `painting/backyard` · 24/12 · balão do porquinho (3x4) no lugar da beira do penhasco; rosto e mão ajustados à mão pelo Gabriel na Bancada.
 - `painting/baroque`, `earth` · 24/12 · refeitos: papagaio pirata de frente, maior, com a parede 30% menos saturada para ele se destacar; foguete no amanhecer, na base de lançamento refletida na água, sem os bonequinhos.
 - `painting/pointer`, `finding` · 24/12 · casa no morro (4x4) refeita: mesma casinha azul de janelas redondas, agora em 128 px, com caminho, macieira e cabrinha acima das nuvens; biblioteca na chuva (4x2, novo) no lugar da raposa, com o gato laranja dos telhados de manhã.
+- `entity/creeper/creeper_armor` · 24/12 · creeper energizado (era Vanilla): espirais do céu do portal GM (`end_portal`), no verde do próprio creeper GM. Repete sem emenda, porque o jogo faz deslizar. Antigo em `alternativos/`.
+- `entity/wither/wither_armor` · 24/12 · escudo do wither (era Vanilla): ramos de espinhos ondulados, conceito da rosa do wither, nos lilases do `end_crystal` GM. Repete sem emenda. Antigo em `alternativos/`.

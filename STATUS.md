@@ -50,6 +50,7 @@
 - 23/12: baiacu cheio com a barriga clara contínua nas costas e os olhos 1 px mais para o centro. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: cachorros castanho, beagle e cinzento acertados de costas (a capa dá a volta e casa com as laterais). Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: endermite com relevo, no roxo do enderman e olhos claros. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
+- 24/12: brilho do creeper energizado (espirais verdes) e escudo do wither (ramos de espinhos), que eram Vanilla. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 24/12: conduíte com a caixa de ouro do lado certo e o coração do mar no miolo, apagado e aceso. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 24/12: raio do guardião (anéis de sonar) e correnteza do conduíte (fitas de vento), que faltavam no pacote. Aprovado; falta ver no jogo.
 - 23/12: presas do invocador (livro que morde) e cuspe da lhama, que faltavam no pacote. Aprovado; falta ver no jogo.
