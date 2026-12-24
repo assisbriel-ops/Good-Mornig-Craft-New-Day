@@ -4,7 +4,7 @@
 
 ## ✅ Feito
 - 24/12: lanças (1.21.11) em `proximas/`: madeira, pedra, cobre, ferro, ouro e diamante, cada uma com seu desenho, no inventário e na mão. Falta a de netherita e o ícone de espaço vazio. Aprovado; falta ver no jogo.
-- 24/12: baú de cobre, simples e duplo (1.21.9) em `proximas/`: caixa de ferramentas, com tapete e alça na tampa e fundo grafite. Exposto e oxidado prontos; falta o desgastado. Aprovado; falta ver no jogo.
+- 24/12: baú de cobre, simples e duplo (1.21.9) em `proximas/`: caixa de ferramentas, com tapete e alça na tampa e fundo grafite. Os 4 estágios de oxidação prontos. Aprovado; falta ver no jogo.
 - 24/12: barcos revistos: baú da jangada com uma linha só na tampa, ícones dos barcos com baú na cor do nosso baú, e fundo dos barcos em tábuas iguais às das laterais (o de carvalho segue com a casca do tronco). Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 24/12: armadura de cobre vestida (1.21.9) em `proximas/1.21.9/`: inventor, com touca de aviador, óculos de cobre, avental e engrenagem. Oficial para teste no jogo; hoplita e inventor de manga curta em `alternativos/`. Faltam os ícones das peças e a de bebê.
 - 24/12: armaduras de bebê (26.1) com manga curta em todas as camisas, e armadura de cavalo de netherita (1.21.11), samurai de lâminas escuras e manta de laca vermelha, com o pescoço livre. Em `proximas/`; antigas em `alternativos/`. Aprovado; falta ver no jogo. Ícone da de cavalo pronto, no cavalete como os outros.
