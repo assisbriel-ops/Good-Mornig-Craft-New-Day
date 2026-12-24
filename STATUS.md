@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 24/12: barcos revistos: baú da jangada com uma linha só na tampa, e ícones dos barcos com baú na cor do nosso baú. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 24/12: armadura de cobre vestida (1.21.9) em `proximas/1.21.9/`: inventor, com touca de aviador, óculos de cobre, avental e engrenagem. Oficial para teste no jogo; hoplita e inventor de manga curta em `alternativos/`. Faltam os ícones das peças e a de bebê.
 - 24/12: armaduras de bebê (26.1) com manga curta em todas as camisas, e armadura de cavalo de netherita (1.21.11), samurai de lâminas escuras e manta de laca vermelha, com o pescoço livre. Em `proximas/`; antigas em `alternativos/`. Aprovado; falta ver no jogo e o ícone da de cavalo.
 - 24/12: as 16 almofadas (26.3, `entity/cushion` em `proximas/26.3/`), um modelo por cor. Ícones de inventário prontos, com a almofada de pé. Aprovado; falta ver no jogo.
