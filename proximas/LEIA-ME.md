@@ -54,6 +54,7 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Ideias do baú que ficaram de fora: caixa de correio (fenda na tampa, plaquinha e portinhola, conversa com o golem, que leva e traz itens dos baús de cobre) e arca com ferragens (cobre martelado, cantoneiras e fecho com as volutas da grade alternativa).
 - Ideias da tocha que ficaram de fora: tocha GM (cabo de graveto, anéis e taça de cobre) e lamparina de pavio em pé.
 - Peças que oxidam em 4 estágios nesta versão: para-raios ✅, grade ✅, golem, corrente, lanterna e baú ✅ (ordem combinada 16/12).
+- Prateleiras (`block/<madeira>_shelf`, 32x32): cada madeira tem um modelo próprio, nas cores da tábua GM dela. Feitas: `oak` (caixote de ripas, sem prego), `spruce` (cabana, apoios grossos e cavilhas), `birch` (três arquinhos). O topo lê as linhas 7 a 11 das costas. Código em `tools/prateleiras/`. Falta ver no jogo.
 - Código e pranchas: `tools/idade_do_cobre/` (os scripts leem rascunhos de `/tmp/w`, servem de registro).
 
 ## 1.21.11
