@@ -1,0 +1,140 @@
+{
+  "namespace": "beacon_pocket",
+  "background_image": {
+    "ignored": true
+  },
+  "beacon_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_tudo@pocket_containers.gm_painel": {
+              "size": [
+                "85%",
+                "85%"
+              ],
+              "layer": -3
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "inventory_content/scrolling_panel": {
+    "$scroll_background_image_control": "pocket_containers.gm_nada"
+  },
+  "inventory_and_beacon_panel/inventory_half_screen": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_lado@pocket_containers.gm_painel": {}
+          }
+        ]
+      }
+    ]
+  },
+  "inventory_and_beacon_panel/beacon_half_screen": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_lado@pocket_containers.gm_painel": {
+              "$gm_chao": "textures/ui/gm/celular/chao_papel"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "beacon_buttons_panel/beacon_background": {
+    "ignored": true
+  },
+  "beacon_button_left_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_caixa": {
+              "type": "image",
+              "texture": "textures/ui/gm/celular/caixa",
+              "size": [
+                "100%",
+                "100%"
+              ],
+              "layer": 0
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "beacon_button_right_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_caixa": {
+              "type": "image",
+              "texture": "textures/ui/gm/celular/caixa",
+              "size": [
+                "100%",
+                "100%"
+              ],
+              "layer": 0
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "beacon_button_left_panel/panel/pyramids_and_buttons/level1": {
+    "$image_texture": "textures/ui/gm/celular/piramide_1"
+  },
+  "beacon_button_left_panel/panel/pyramids_and_buttons/level2": {
+    "$image_texture": "textures/ui/gm/celular/piramide_2"
+  },
+  "beacon_button_left_panel/panel/pyramids_and_buttons/level3": {
+    "$image_texture": "textures/ui/gm/celular/piramide_3"
+  },
+  "beacon_button_right_panel/panel/buttons_and_pyramid/level4": {
+    "$image_texture": "textures/ui/gm/celular/piramide_4"
+  },
+  "usable_items_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_sombras": {
+              "type": "image",
+              "texture": "textures/ui/gm/celular/sombras",
+              "size": [
+                104,
+                18
+              ],
+              "anchor_from": "left_middle",
+              "anchor_to": "left_middle",
+              "offset": [
+                0,
+                0
+              ],
+              "layer": 0
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

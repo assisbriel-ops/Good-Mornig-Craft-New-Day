@@ -1,0 +1,102 @@
+{
+  "namespace": "furnace_pocket",
+  "inventory_half_screen/bg": {
+    "visible": false
+  },
+  "inventory_half_screen": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_livro@pocket_containers.gm_painel": {
+              "$gm_chao": "textures/ui/gm/celular/chao_pagina",
+              "bindings": [
+                {
+                  "binding_type": "global",
+                  "binding_name": "(not #is_left_tab_inventory)",
+                  "binding_name_override": "#visible"
+                }
+              ]
+            }
+          },
+          {
+            "gm_papel@pocket_containers.gm_painel": {
+              "$gm_chao": "textures/ui/gm/celular/chao_chapa",
+              "bindings": [
+                {
+                  "binding_type": "global",
+                  "binding_name": "#is_left_tab_inventory",
+                  "binding_name_override": "#visible"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "furnace_half_screen/bg": {
+    "visible": false
+  },
+  "furnace_half_screen": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_chapa@pocket_containers.gm_painel": {
+              "$gm_chao": "textures/ui/gm/celular/chao_chapa"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "furnace_content/flame_empty": {
+    "texture": "$gm_forno_fogo",
+    "$gm_forno_fogo|default": "textures/ui/gm/fornalha/fogo",
+    "size": [
+      14,
+      14
+    ],
+    "color": [
+      0.25,
+      0.24,
+      0.24
+    ],
+    "alpha": 0.45
+  },
+  "furnace_content/flame_full": {
+    "texture": "$gm_forno_fogo",
+    "$gm_forno_fogo|default": "textures/ui/gm/fornalha/fogo",
+    "size": [
+      14,
+      14
+    ]
+  },
+  "furnace_content/empty_arrow": {
+    "texture": "$gm_forno_seta",
+    "$gm_forno_seta|default": "textures/ui/gm/fornalha/seta",
+    "size": [
+      24,
+      17
+    ],
+    "color": [
+      0.25,
+      0.24,
+      0.24
+    ],
+    "alpha": 0.45
+  },
+  "furnace_content/full_arrow": {
+    "texture": "$gm_forno_seta",
+    "$gm_forno_seta|default": "textures/ui/gm/fornalha/seta",
+    "size": [
+      24,
+      17
+    ]
+  }
+}

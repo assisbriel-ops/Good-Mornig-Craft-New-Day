@@ -1,0 +1,120 @@
+{
+  "namespace": "crafting_pocket",
+  "left_panel/left_background": {
+    "visible": false
+  },
+  "left_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_livro@pocket_containers.gm_painel": {
+              "$gm_chao": "textures/ui/gm/celular/chao_pagina",
+              "bindings": [
+                {
+                  "binding_type": "global",
+                  "binding_name": "(not #is_left_tab_inventory)",
+                  "binding_name_override": "#visible"
+                }
+              ]
+            }
+          },
+          {
+            "gm_papel@pocket_containers.gm_painel": {
+              "bindings": [
+                {
+                  "binding_type": "global",
+                  "binding_name": "#is_left_tab_inventory",
+                  "binding_name_override": "#visible"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "right_panel/right_background": {
+    "$dialog_background": "pocket_containers.gm_painel",
+    "$gm_chao": "textures/ui/gm/celular/chao_papel"
+  },
+  "right_tab_content/bg": {
+    "$dialog_background": "pocket_containers.gm_nada"
+  },
+  "crafting_arrow_down": {
+    "texture": "textures/ui/gm/celular/seta_baixo",
+    "size": [
+      20,
+      22
+    ]
+  },
+  "crafting_grid_3x3_with_label": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_folha": {
+              "type": "image",
+              "texture": "textures/ui/gm/celular/folha",
+              "size": [
+                104,
+                104
+              ],
+              "anchor_from": "top_middle",
+              "anchor_to": "top_middle",
+              "offset": [
+                0,
+                4
+              ],
+              "layer": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "crafting_grid_2x2_with_label": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_folha": {
+              "type": "image",
+              "texture": "textures/ui/gm/celular/folha",
+              "size": [
+                76,
+                76
+              ],
+              "anchor_from": "top_middle",
+              "anchor_to": "top_middle",
+              "offset": [
+                0,
+                4
+              ],
+              "layer": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "hotbar_grid_item": {
+    "$background_images": "pocket_containers.gm_redondo"
+  },
+  "pocket_armor_tab_content/equipment_and_renderer/armor_panel/armor_and_player/player_preview_border": {
+    "texture": "textures/ui/gm/celular/vazio"
+  },
+  "pocket_armor_tab_content/equipment_and_renderer/armor_panel/armor_and_player/player_preview_border/player_bg": {
+    "texture": "textures/ui/gm/celular/foto_jogador",
+    "size": [
+      96,
+      138
+    ]
+  }
+}

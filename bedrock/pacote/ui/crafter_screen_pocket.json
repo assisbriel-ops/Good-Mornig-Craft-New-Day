@@ -1,0 +1,114 @@
+{
+  "namespace": "crafter_pocket",
+  "left_screen": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_lado@pocket_containers.gm_painel": {}
+          }
+        ]
+      }
+    ]
+  },
+  "right_screen": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_lado@pocket_containers.gm_painel": {}
+          }
+        ]
+      }
+    ]
+  },
+  "panel/bg": {
+    "ignored": true
+  },
+  "panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_tudo@pocket_containers.gm_painel": {
+              "layer": -3
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "inventory_panel/scrolling_panel": {
+    "$scroll_background_image_control": "pocket_containers.gm_nada"
+  },
+  "inventory_panel": {
+    "size": [
+      "100% - 12px",
+      "95%"
+    ]
+  },
+  "right_screen_background": {
+    "visible": true,
+    "alpha": 0
+  },
+  "panel_crafter/root_panel/redstone_screen_inventory/crafting_grid": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_quadro": {
+              "type": "image",
+              "texture": "textures/ui/gm/celular/quadro_fabricador",
+              "size": [
+                98,
+                98
+              ],
+              "anchor_from": "center",
+              "anchor_to": "center",
+              "offset": [
+                3,
+                4
+              ],
+              "layer": 0
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "panel_crafter/root_panel/redstone_screen_inventory": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_fio": {
+              "type": "image",
+              "texture": "textures/ui/gm/celular/fio",
+              "size": [
+                4,
+                60
+              ],
+              "anchor_from": "center",
+              "anchor_to": "center",
+              "offset": [
+                3,
+                30
+              ],
+              "layer": 0
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

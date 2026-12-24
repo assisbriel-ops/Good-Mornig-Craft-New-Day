@@ -1,0 +1,95 @@
+{
+  "namespace": "brewing_stand_pocket",
+  "background_image": {
+    "ignored": true
+  },
+  "brewing_stand_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_tudo@pocket_containers.gm_painel": {
+              "size": [
+                "85%",
+                "85%"
+              ],
+              "layer": -3
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "inventory_content/scrolling_panel": {
+    "$scroll_background_image_control": "pocket_containers.gm_nada"
+  },
+  "inventory_and_brewing_panel/inventory_half_screen": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_lado@pocket_containers.gm_painel": {}
+          }
+        ]
+      }
+    ]
+  },
+  "inventory_and_brewing_panel/brewing_half_screen": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_lado@pocket_containers.gm_painel": {
+              "$gm_chao": "textures/ui/gm/celular/chao_papel"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "output_slot": {
+    "$background_images": "pocket_containers.gm_redondo_grande"
+  },
+  "bottle_empty_image": {
+    "texture": "textures/ui/gm/celular/garrafa",
+    "size": [
+      18,
+      20
+    ]
+  },
+  "slots_panel/brewing_pipes": {
+    "texture": "textures/ui/gm/celular/canos"
+  },
+  "slots_panel/brewing_fuel_pipes": {
+    "texture": "textures/ui/gm/celular/cano_po",
+    "size": [
+      26,
+      16
+    ],
+    "layer": 0,
+    "offset": [
+      0,
+      30
+    ]
+  },
+  "slots_panel/brewing_fuel_bar_panel/brewing_fuel_bar_empty_image": {
+    "texture": "textures/ui/gm/celular/po_vazio",
+    "size": [
+      20,
+      6
+    ]
+  },
+  "slots_panel/brewing_fuel_bar_panel/brewing_fuel_bar_full_image": {
+    "texture": "textures/ui/gm/celular/po",
+    "size": [
+      18,
+      4
+    ]
+  }
+}

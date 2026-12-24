@@ -1,0 +1,99 @@
+{
+  "namespace": "grindstone_pocket",
+  "background_image": {
+    "ignored": true
+  },
+  "grindstone_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_tudo@pocket_containers.gm_painel": {
+              "size": [
+                "85%",
+                "85%"
+              ],
+              "layer": -3
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "inventory_content/scrolling_panel": {
+    "$scroll_background_image_control": "pocket_containers.gm_nada"
+  },
+  "inventory_and_grindstone_panel/inventory_half_screen": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_lado@pocket_containers.gm_painel": {}
+          }
+        ]
+      }
+    ]
+  },
+  "inventory_and_grindstone_panel/grindstone_half_screen": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_lado@pocket_containers.gm_painel": {
+              "$gm_chao": "textures/ui/gm/celular/chao_chapa"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "grindstone_middle_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_roda": {
+              "type": "image",
+              "texture": "textures/ui/gm/celular/rebolo",
+              "size": [
+                56,
+                96
+              ],
+              "anchor_from": "top_middle",
+              "anchor_to": "top_middle",
+              "offset": [
+                0,
+                -8
+              ],
+              "layer": 0
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "slots_panel/arrow": {
+    "texture": "textures/ui/gm/celular/seta",
+    "size": [
+      22,
+      18
+    ]
+  },
+  "slots_panel/arrow/cross_out": {
+    "texture": "textures/ui/gm/celular/erro"
+  },
+  "grindstone_contents_panel/repair_title_label": {
+    "offset": [
+      0,
+      -54
+    ]
+  }
+}

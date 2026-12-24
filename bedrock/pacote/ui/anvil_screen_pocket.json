@@ -1,0 +1,123 @@
+{
+  "namespace": "anvil_pocket",
+  "background_image": {
+    "ignored": true
+  },
+  "anvil_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_tudo@pocket_containers.gm_painel": {
+              "size": [
+                "85%",
+                "85%"
+              ],
+              "layer": -3
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "inventory_content/scrolling_panel": {
+    "$scroll_background_image_control": "pocket_containers.gm_nada"
+  },
+  "inventory_and_anvil_panel/inventory_half_screen": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_lado@pocket_containers.gm_painel": {}
+          }
+        ]
+      }
+    ]
+  },
+  "inventory_and_anvil_panel/anvil_half_screen": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_lado@pocket_containers.gm_painel": {
+              "$gm_chao": "textures/ui/gm/celular/chao_papel"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "anvil_contents_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_martelo": {
+              "type": "image",
+              "texture": "textures/ui/gm/celular/martelo",
+              "size": [
+                35,
+                35
+              ],
+              "anchor_from": "top_right",
+              "anchor_to": "top_right",
+              "offset": [
+                0,
+                -37
+              ],
+              "layer": 2
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "slots_panel/plus_sign": {
+    "visible": false
+  },
+  "slots_panel/arrow": {
+    "texture": "textures/ui/gm/celular/seta",
+    "size": [
+      22,
+      18
+    ]
+  },
+  "slots_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_mais": {
+              "type": "image",
+              "texture": "textures/ui/gm/celular/mais",
+              "size": [
+                18,
+                18
+              ],
+              "anchor_from": "left_middle",
+              "anchor_to": "left_middle",
+              "offset": [
+                31,
+                0
+              ],
+              "layer": 1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "slots_panel/arrow/cross_out": {
+    "texture": "textures/ui/gm/celular/erro"
+  }
+}

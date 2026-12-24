@@ -1,0 +1,189 @@
+{
+  "namespace": "enchanting_pocket",
+  "background_image": {
+    "ignored": true
+  },
+  "enchanting_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_tudo@pocket_containers.gm_painel": {
+              "size": [
+                "85%",
+                "85%"
+              ],
+              "layer": -3
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "inventory_content/scrolling_panel": {
+    "$scroll_background_image_control": "pocket_containers.gm_nada"
+  },
+  "inventory_and_enchanting_panel/inventory_half_screen": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_lado@pocket_containers.gm_painel": {}
+          }
+        ]
+      }
+    ]
+  },
+  "inventory_and_enchanting_panel/enchanting_half_screen": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "gm_lado@pocket_containers.gm_painel": {
+              "$gm_chao": "textures/ui/gm/celular/chao_papel"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "gm_tira": {
+    "type": "image",
+    "texture": "textures/ui/gm/celular/enchantment_slot"
+  },
+  "gm_tira_dica": {
+    "type": "image",
+    "texture": "textures/ui/gm/celular/enchantment_slot_highlighted",
+    "controls": [
+      {
+        "hover_text@common.hover_text": {
+          "bindings": [
+            {
+              "binding_name": "#hover_text",
+              "binding_collection_name": "#enchant_buttons",
+              "binding_type": "collection"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "gm_apagada": {
+    "type": "image",
+    "texture": "textures/ui/gm/celular/enchantment_slot_disabled"
+  },
+  "gm_apagada_dica": {
+    "type": "image",
+    "texture": "textures/ui/gm/celular/enchantment_slot_disabled",
+    "controls": [
+      {
+        "hover_text@common.hover_text": {
+          "bindings": [
+            {
+              "binding_name": "#hover_text",
+              "binding_collection_name": "#enchant_buttons",
+              "binding_type": "collection"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "inactive_background": {
+    "texture": "textures/ui/gm/celular/enchantment_slot_disabled"
+  },
+  "selectable_button": {
+    "controls": [
+      {
+        "default@enchanting_pocket.gm_tira": {}
+      },
+      {
+        "hover@enchanting_pocket.gm_tira_dica": {}
+      },
+      {
+        "pressed@enchanting_pocket.gm_tira_dica": {}
+      },
+      {
+        "enchant_cost@enchanting.success_cost": {
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "offset": [
+            -5,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  "unselectable_button": {
+    "controls": [
+      {
+        "default@enchanting_pocket.gm_apagada": {}
+      },
+      {
+        "hover@enchanting_pocket.gm_apagada_dica": {}
+      },
+      {
+        "pressed@enchanting_pocket.gm_apagada": {}
+      },
+      {
+        "enchant_cost@enchanting.fail_cost": {
+          "anchor_from": "right_middle",
+          "anchor_to": "right_middle",
+          "offset": [
+            -5,
+            0
+          ]
+        }
+      }
+    ]
+  },
+  "enchant_selection_panel/grid/button1": {
+    "$texture_selectable": "textures/ui/gm/encantamento/level_1",
+    "$texture_unselectable": "textures/ui/gm/encantamento/level_1_disabled"
+  },
+  "enchant_selection_panel/grid/button2": {
+    "$texture_selectable": "textures/ui/gm/encantamento/level_2",
+    "$texture_unselectable": "textures/ui/gm/encantamento/level_2_disabled"
+  },
+  "enchant_selection_panel/grid/button3": {
+    "$texture_selectable": "textures/ui/gm/encantamento/level_3",
+    "$texture_unselectable": "textures/ui/gm/encantamento/level_3_disabled"
+  },
+  "enchant_button_panel/dust": {
+    "size": [
+      16,
+      16
+    ],
+    "offset": [
+      2,
+      0
+    ]
+  },
+  "enchanting_confirm_button/arrow_active": {
+    "texture": "textures/ui/gm/celular/seta",
+    "size": [
+      22,
+      18
+    ],
+    "color": [
+      1,
+      1,
+      1
+    ]
+  },
+  "enchanting_confirm_button/arrow_inactive": {
+    "texture": "textures/ui/gm/celular/seta",
+    "size": [
+      22,
+      18
+    ],
+    "alpha": 0.5
+  }
+}
