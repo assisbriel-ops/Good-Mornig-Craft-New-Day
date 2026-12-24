@@ -1,0 +1,450 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "half": "bottom"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_face"
+      }
+    },
+    {
+      "when": {
+        "half": "top"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_face_top"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "inner_left"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_inner",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "top",
+        "shape": "inner_left"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_inner_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "inner_right"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_inner"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "top",
+        "shape": "inner_right"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_inner_top"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "outer_left"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_outer",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "top",
+        "shape": "outer_left"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_outer_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "outer_right"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_outer"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "top",
+        "shape": "outer_right"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_outer_top"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_step"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "half": "top",
+        "shape": "straight"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_top"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "inner_left"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_inner",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "top",
+        "shape": "inner_left"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_inner_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "inner_right"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_inner",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "top",
+        "shape": "inner_right"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_inner_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "outer_left"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_outer",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "top",
+        "shape": "outer_left"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_outer_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "outer_right"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_outer",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "top",
+        "shape": "outer_right"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_outer_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_step",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "half": "top",
+        "shape": "straight"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_top",
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "inner_left"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_inner"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "top",
+        "shape": "inner_left"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_inner_top"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "inner_right"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_inner",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "top",
+        "shape": "inner_right"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_inner_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "outer_left"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_outer"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "top",
+        "shape": "outer_left"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_outer_top"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "outer_right"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_outer",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "top",
+        "shape": "outer_right"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_outer_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_step",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "half": "top",
+        "shape": "straight"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "inner_left"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_inner",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "top",
+        "shape": "inner_left"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_inner_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "inner_right"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_inner",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "top",
+        "shape": "inner_right"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_inner_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "outer_left"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_outer",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "top",
+        "shape": "outer_left"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_outer_top",
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "outer_right"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_outer",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "top",
+        "shape": "outer_right"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_outer_top",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "straight"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_step",
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "half": "top",
+        "shape": "straight"
+      },
+      "apply": {
+        "model": "minecraft:block/red_sandstone_stairs_top",
+        "y": 180
+      }
+    }
+  ]
+}
