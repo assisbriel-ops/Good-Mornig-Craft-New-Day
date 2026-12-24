@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 23/12: barril aberto sem a tampa inteira, combinando com o fechado, finalizado à mão pelo Gabriel. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: bloco de comando comum de volta ao verde da GM original, o de corrente ficou laranja (trocaram de cor). Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: ícones das placas e jangadas de bambu na cor do bambu novo; moldes da rajada e do globo com o desenho do estandarte. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: ícones das portas de mangue, bétula, acácia e pinheiro iguais às portas novas. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
