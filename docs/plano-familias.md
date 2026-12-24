@@ -22,7 +22,7 @@ Onde salvar: peças de versões futuras em `proximas/<versão>/assets/minecraft/
 - Em aberto: `cinnabar` (bruto, o Gabriel tem dificuldade com a forma) e `polished_cinnabar`. Propor depois dos tijolos.
 
 ## 3. Enxofre (26.2) · rústico · ✅ FEITA 08/12 (ver `proximas/LEIA-ME.md`)
-- Falta: ícone `item/sulfur_spike`, cubo de enxofre (adulto e filhote ✅ 24/12; faltam balde, ovo, partícula), lado das lajes (opcional), ver no jogo.
+- Falta: ícone `item/sulfur_spike`, cubo de enxofre (adulto, filhote e balde ✅ 24/12; falta a partícula; o ovo vai com os ovos de criatura), lado das lajes (opcional), ver no jogo.
 - Base pronta: `block/sulfur` (no pacote). Cor sai dele.
 - **Tijolos** (`sulfur_bricks`): motivo **52** (tijolo de areia 18).
 - **Cinzelado** (`chiseled_sulfur`): **53** (tijolo de areia 19) ou **31** (cobogó cruz e cantos).
