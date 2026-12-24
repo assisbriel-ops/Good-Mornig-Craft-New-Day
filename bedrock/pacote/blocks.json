@@ -1,0 +1,882 @@
+{
+ "format_version": "1.21.40",
+ "acacia_leaves": {
+  "ambient_occlusion_exponent": 0.8,
+  "carried_textures": "acacia_leaves_carried",
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "grass",
+  "textures": "acacia_leaves"
+ },
+ "azalea_leaves": {
+  "ambient_occlusion_exponent": 0.8,
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "azalea_leaves",
+  "textures": "azalea_leaves"
+ },
+ "azalea_leaves_flowered": {
+  "ambient_occlusion_exponent": 0.8,
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "azalea_leaves",
+  "textures": "azalea_leaves_flowered"
+ },
+ "birch_leaves": {
+  "ambient_occlusion_exponent": 0.8,
+  "carried_textures": "birch_leaves_carried",
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "grass",
+  "textures": "birch_leaves"
+ },
+ "camera": {
+  "isotropic": false,
+  "textures": {
+   "down": "camera_top",
+   "east": "camera_side",
+   "north": "camera_back",
+   "south": "camera_front",
+   "up": "camera_top",
+   "west": "camera_side"
+  }
+ },
+ "chiseled_red_sandstone": {
+  "ambient_occlusion_exponent": 1.0,
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "stone",
+  "textures": {
+   "down": "gm_chiseled_red_sandstone_top",
+   "side": "chiseled_red_sandstone",
+   "up": "gm_chiseled_red_sandstone_top"
+  }
+ },
+ "chiseled_sandstone": {
+  "ambient_occlusion_exponent": 1.0,
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "stone",
+  "textures": {
+   "down": "gm_chiseled_sandstone_top",
+   "side": "chiseled_sandstone",
+   "up": "gm_chiseled_sandstone_top"
+  }
+ },
+ "clay": {
+  "isotropic": false,
+  "sound": "gravel",
+  "textures": "clay"
+ },
+ "coarse_dirt": {
+  "isotropic": false,
+  "sound": "gravel",
+  "textures": "coarse_dirt"
+ },
+ "crimson_nylium": {
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "nylium",
+  "textures": {
+   "down": "netherrack",
+   "east": "crimson_nylium_side",
+   "north": "crimson_nylium_side",
+   "south": "crimson_nylium_side",
+   "up": "crimson_nylium_top",
+   "west": "crimson_nylium_side"
+  }
+ },
+ "crying_obsidian": {
+  "ambient_occlusion_exponent": 2.0,
+  "isotropic": false,
+  "sound": "stone",
+  "textures": "crying_obsidian"
+ },
+ "cut_red_sandstone": {
+  "ambient_occlusion_exponent": 1.0,
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "stone",
+  "textures": {
+   "down": "flattened_redsandstone_top",
+   "side": "cut_red_sandstone",
+   "up": "gm_cut_red_sandstone_top"
+  }
+ },
+ "cut_sandstone": {
+  "ambient_occlusion_exponent": 1.0,
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "stone",
+  "textures": {
+   "down": "flattened_sandstone_top",
+   "side": "cut_sandstone",
+   "up": "gm_cut_sandstone_top"
+  }
+ },
+ "dark_oak_leaves": {
+  "ambient_occlusion_exponent": 0.8,
+  "carried_textures": "big_oak_leaves_carried",
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "grass",
+  "textures": "big_oak_leaves"
+ },
+ "deepslate": {
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "deepslate",
+  "textures": {
+   "down": "deepslate_top",
+   "side": "deepslate",
+   "up": "deepslate_top"
+  }
+ },
+ "dirt": {
+  "isotropic": false,
+  "sound": "gravel",
+  "textures": "flattened_dirt"
+ },
+ "glowstone": {
+  "isotropic": false,
+  "sound": "glass",
+  "textures": "glowstone"
+ },
+ "grass": {
+  "carried_textures": {
+   "down": "grass_carried_bottom",
+   "side": "grass_carried",
+   "up": "grass_carried_top"
+  },
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "grass",
+  "textures": {
+   "down": "grass_bottom",
+   "side": "grass_side",
+   "up": "grass_top"
+  }
+ },
+ "hardened_clay": {
+  "isotropic": false,
+  "sound": "terracotta",
+  "textures": "hardened_clay"
+ },
+ "infested_deepslate": {
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "deepslate",
+  "textures": {
+   "down": "deepslate_top",
+   "side": "deepslate",
+   "up": "deepslate_top"
+  }
+ },
+ "jungle_leaves": {
+  "ambient_occlusion_exponent": 0.8,
+  "carried_textures": "jungle_leaves_carried",
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "grass",
+  "textures": "jungle_leaves"
+ },
+ "leaves": {
+  "ambient_occlusion_exponent": 0.8,
+  "carried_textures": "leaves_carried",
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "grass",
+  "textures": "leaves"
+ },
+ "leaves2": {
+  "ambient_occlusion_exponent": 0.8,
+  "carried_textures": "leaves_carried2",
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "grass",
+  "textures": "leaves2"
+ },
+ "magma": {
+  "isotropic": false,
+  "sound": "stone",
+  "textures": "magma"
+ },
+ "mycelium": {
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "grass",
+  "textures": {
+   "down": "mycelium_bottom",
+   "side": "mycelium_side",
+   "up": "mycelium_top"
+  }
+ },
+ "netherrack": {
+  "isotropic": false,
+  "sound": "netherrack",
+  "textures": "netherrack"
+ },
+ "oak_leaves": {
+  "ambient_occlusion_exponent": 0.8,
+  "carried_textures": "oak_leaves_carried",
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "grass",
+  "textures": "oak_leaves"
+ },
+ "obsidian": {
+  "ambient_occlusion_exponent": 2.0,
+  "isotropic": false,
+  "sound": "stone",
+  "textures": "obsidian"
+ },
+ "red_sand": {
+  "ambient_occlusion_exponent": 0.55,
+  "isotropic": false,
+  "sound": "sand",
+  "textures": "red_sand"
+ },
+ "red_sandstone": {
+  "ambient_occlusion_exponent": 1.0,
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "stone",
+  "textures": {
+   "down": "flattened_redsandstone_bottom",
+   "side": "flattened_redsandstone",
+   "up": "flattened_redsandstone_top"
+  }
+ },
+ "red_sandstone_stairs": {
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "textures": {
+   "down": "redsandstone_bottom",
+   "side": "redsandstone_side",
+   "up": "redsandstone_top"
+  }
+ },
+ "sand": {
+  "ambient_occlusion_exponent": 0.55,
+  "isotropic": false,
+  "sound": "sand",
+  "textures": "flattened_sand"
+ },
+ "sandstone": {
+  "ambient_occlusion_exponent": 1.0,
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "stone",
+  "textures": {
+   "down": "flattened_sandstone_bottom",
+   "side": "flattened_sandstone",
+   "up": "flattened_sandstone_top"
+  }
+ },
+ "sandstone_stairs": {
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "textures": {
+   "down": "sandstone_bottom",
+   "side": "sandstone_side",
+   "up": "sandstone_top"
+  }
+ },
+ "smooth_red_sandstone": {
+  "ambient_occlusion_exponent": 1.0,
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "stone",
+  "textures": {
+   "down": "flattened_redsandstone_top",
+   "side": "smooth_red_sandstone",
+   "up": "flattened_redsandstone_top"
+  }
+ },
+ "smooth_sandstone": {
+  "ambient_occlusion_exponent": 1.0,
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "stone",
+  "textures": {
+   "down": "flattened_sandstone_top",
+   "side": "smooth_sandstone",
+   "up": "flattened_sandstone_top"
+  }
+ },
+ "snow": {
+  "ambient_occlusion_exponent": 1.0,
+  "isotropic": false,
+  "sound": "snow",
+  "textures": "snow"
+ },
+ "snow_layer": {
+  "ambient_occlusion_exponent": 1.0,
+  "isotropic": false,
+  "sound": "snow",
+  "textures": "snow"
+ },
+ "sponge": {
+  "isotropic": false,
+  "sound": "sponge",
+  "textures": {
+   "up": "gm_sponge_top",
+   "down": "gm_sponge_bottom",
+   "side": "flattened_sponge"
+  }
+ },
+ "spruce_leaves": {
+  "ambient_occlusion_exponent": 0.8,
+  "carried_textures": "spruce_leaves_carried",
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "grass",
+  "textures": "spruce_leaves"
+ },
+ "stained_hardened_clay": {
+  "isotropic": false,
+  "sound": "stone",
+  "textures": "stained_clay"
+ },
+ "warped_nylium": {
+  "isotropic": {
+   "down": false,
+   "up": false
+  },
+  "sound": "nylium",
+  "textures": {
+   "down": "netherrack",
+   "east": "warped_nylium_side",
+   "north": "warped_nylium_side",
+   "south": "warped_nylium_side",
+   "up": "warped_nylium_top",
+   "west": "warped_nylium_side"
+  }
+ },
+ "wet_sponge": {
+  "isotropic": false,
+  "sound": "wet_sponge",
+  "textures": {
+   "up": "gm_wet_sponge_top",
+   "down": "gm_wet_sponge_bottom",
+   "side": "wet_sponge"
+  }
+ },
+ "waxed_chiseled_copper": {
+  "sound": "copper",
+  "textures": "gm_waxed_chiseled_copper"
+ },
+ "waxed_copper": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_copper_block"
+ },
+ "waxed_copper_bars": {
+  "sound": "copper",
+  "textures": "gm_waxed_copper_bars"
+ },
+ "waxed_copper_bulb": {
+  "isotropic": false,
+  "sound": "copper_bulb",
+  "textures": "gm_waxed_copper_bulb"
+ },
+ "waxed_copper_door": {
+  "sound": "copper",
+  "textures": {
+   "down": "gm_waxed_copper_door_bottom",
+   "side": "gm_waxed_copper_door_top",
+   "up": "gm_waxed_copper_door_bottom"
+  }
+ },
+ "waxed_copper_golem_statue": {
+  "sound": "copper_golem_statue",
+  "textures": "gm_waxed_copper_block"
+ },
+ "waxed_copper_grate": {
+  "sound": "copper_grate",
+  "textures": "gm_waxed_copper_grate"
+ },
+ "waxed_copper_trapdoor": {
+  "sound": "copper",
+  "textures": "gm_waxed_copper_trapdoor"
+ },
+ "waxed_cut_copper": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_cut_copper"
+ },
+ "waxed_cut_copper_slab": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_cut_copper"
+ },
+ "waxed_cut_copper_stairs": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_cut_copper"
+ },
+ "waxed_double_cut_copper_slab": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_cut_copper"
+ },
+ "waxed_exposed_chiseled_copper": {
+  "sound": "copper",
+  "textures": "gm_waxed_exposed_chiseled_copper"
+ },
+ "waxed_exposed_copper": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_exposed_copper"
+ },
+ "waxed_exposed_copper_bars": {
+  "sound": "copper",
+  "textures": "gm_waxed_exposed_copper_bars"
+ },
+ "waxed_exposed_copper_bulb": {
+  "isotropic": false,
+  "sound": "copper_bulb",
+  "textures": "gm_waxed_exposed_copper_bulb"
+ },
+ "waxed_exposed_copper_door": {
+  "sound": "copper",
+  "textures": {
+   "down": "gm_waxed_exposed_copper_door_bottom",
+   "side": "gm_waxed_exposed_copper_door_top",
+   "up": "gm_waxed_exposed_copper_door_bottom"
+  }
+ },
+ "waxed_exposed_copper_golem_statue": {
+  "sound": "copper_golem_statue",
+  "textures": "gm_waxed_exposed_copper"
+ },
+ "waxed_exposed_copper_grate": {
+  "sound": "copper_grate",
+  "textures": "gm_waxed_exposed_copper_grate"
+ },
+ "waxed_exposed_copper_trapdoor": {
+  "sound": "copper",
+  "textures": "gm_waxed_exposed_copper_trapdoor"
+ },
+ "waxed_exposed_cut_copper": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_exposed_cut_copper"
+ },
+ "waxed_exposed_cut_copper_slab": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_exposed_cut_copper"
+ },
+ "waxed_exposed_cut_copper_stairs": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_exposed_cut_copper"
+ },
+ "waxed_exposed_double_cut_copper_slab": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_exposed_cut_copper"
+ },
+ "waxed_exposed_lightning_rod": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_exposed_lightning_rod"
+ },
+ "waxed_lightning_rod": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_lightning_rod"
+ },
+ "waxed_oxidized_chiseled_copper": {
+  "sound": "copper",
+  "textures": "gm_waxed_oxidized_chiseled_copper"
+ },
+ "waxed_oxidized_copper": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_oxidized_copper"
+ },
+ "waxed_oxidized_copper_bars": {
+  "sound": "copper",
+  "textures": "gm_waxed_oxidized_copper_bars"
+ },
+ "waxed_oxidized_copper_bulb": {
+  "isotropic": false,
+  "sound": "copper_bulb",
+  "textures": "gm_waxed_oxidized_copper_bulb"
+ },
+ "waxed_oxidized_copper_door": {
+  "sound": "copper",
+  "textures": {
+   "down": "gm_waxed_oxidized_copper_door_bottom",
+   "side": "gm_waxed_oxidized_copper_door_top",
+   "up": "gm_waxed_oxidized_copper_door_bottom"
+  }
+ },
+ "waxed_oxidized_copper_golem_statue": {
+  "sound": "copper_golem_statue",
+  "textures": "gm_waxed_oxidized_copper"
+ },
+ "waxed_oxidized_copper_grate": {
+  "sound": "copper_grate",
+  "textures": "gm_waxed_oxidized_copper_grate"
+ },
+ "waxed_oxidized_copper_trapdoor": {
+  "sound": "copper",
+  "textures": "gm_waxed_oxidized_copper_trapdoor"
+ },
+ "waxed_oxidized_cut_copper": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_oxidized_cut_copper"
+ },
+ "waxed_oxidized_cut_copper_slab": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_oxidized_cut_copper"
+ },
+ "waxed_oxidized_cut_copper_stairs": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_oxidized_cut_copper"
+ },
+ "waxed_oxidized_double_cut_copper_slab": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_oxidized_cut_copper"
+ },
+ "waxed_oxidized_lightning_rod": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_oxidized_lightning_rod"
+ },
+ "waxed_weathered_chiseled_copper": {
+  "sound": "copper",
+  "textures": "gm_waxed_weathered_chiseled_copper"
+ },
+ "waxed_weathered_copper": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_weathered_copper"
+ },
+ "waxed_weathered_copper_bars": {
+  "sound": "copper",
+  "textures": "gm_waxed_weathered_copper_bars"
+ },
+ "waxed_weathered_copper_bulb": {
+  "isotropic": false,
+  "sound": "copper_bulb",
+  "textures": "gm_waxed_weathered_copper_bulb"
+ },
+ "waxed_weathered_copper_door": {
+  "sound": "copper",
+  "textures": {
+   "down": "gm_waxed_weathered_copper_door_bottom",
+   "side": "gm_waxed_weathered_copper_door_top",
+   "up": "gm_waxed_weathered_copper_door_bottom"
+  }
+ },
+ "waxed_weathered_copper_golem_statue": {
+  "sound": "copper_golem_statue",
+  "textures": "gm_waxed_weathered_copper"
+ },
+ "waxed_weathered_copper_grate": {
+  "sound": "copper_grate",
+  "textures": "gm_waxed_weathered_copper_grate"
+ },
+ "waxed_weathered_copper_trapdoor": {
+  "sound": "copper",
+  "textures": "gm_waxed_weathered_copper_trapdoor"
+ },
+ "waxed_weathered_cut_copper": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_weathered_cut_copper"
+ },
+ "waxed_weathered_cut_copper_slab": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_weathered_cut_copper"
+ },
+ "waxed_weathered_cut_copper_stairs": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_weathered_cut_copper"
+ },
+ "waxed_weathered_double_cut_copper_slab": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_weathered_cut_copper"
+ },
+ "waxed_weathered_lightning_rod": {
+  "isotropic": false,
+  "sound": "copper",
+  "textures": "gm_waxed_weathered_lightning_rod"
+ },
+ "deepslate_coal_ore": {
+  "isotropic": false,
+  "sound": "deepslate",
+  "textures": {
+   "up": "gm_deepslate_coal_ore_top",
+   "down": "gm_deepslate_coal_ore_top",
+   "side": "deepslate_coal_ore"
+  }
+ },
+ "deepslate_copper_ore": {
+  "isotropic": false,
+  "sound": "deepslate",
+  "textures": {
+   "up": "gm_deepslate_copper_ore_top",
+   "down": "gm_deepslate_copper_ore_top",
+   "side": "deepslate_copper_ore"
+  }
+ },
+ "deepslate_diamond_ore": {
+  "isotropic": false,
+  "sound": "deepslate",
+  "textures": {
+   "up": "gm_deepslate_diamond_ore_top",
+   "down": "gm_deepslate_diamond_ore_top",
+   "side": "deepslate_diamond_ore"
+  }
+ },
+ "deepslate_emerald_ore": {
+  "isotropic": false,
+  "sound": "deepslate",
+  "textures": {
+   "up": "gm_deepslate_emerald_ore_top",
+   "down": "gm_deepslate_emerald_ore_top",
+   "side": "deepslate_emerald_ore"
+  }
+ },
+ "deepslate_gold_ore": {
+  "isotropic": false,
+  "sound": "deepslate",
+  "textures": {
+   "up": "gm_deepslate_gold_ore_top",
+   "down": "gm_deepslate_gold_ore_top",
+   "side": "deepslate_gold_ore"
+  }
+ },
+ "deepslate_iron_ore": {
+  "isotropic": false,
+  "sound": "deepslate",
+  "textures": {
+   "up": "gm_deepslate_iron_ore_top",
+   "down": "gm_deepslate_iron_ore_top",
+   "side": "deepslate_iron_ore"
+  }
+ },
+ "deepslate_lapis_ore": {
+  "isotropic": false,
+  "sound": "deepslate",
+  "textures": {
+   "up": "gm_deepslate_lapis_ore_top",
+   "down": "gm_deepslate_lapis_ore_top",
+   "side": "deepslate_lapis_ore"
+  }
+ },
+ "deepslate_redstone_ore": {
+  "isotropic": false,
+  "sound": "deepslate",
+  "textures": {
+   "up": "gm_deepslate_redstone_ore_top",
+   "down": "gm_deepslate_redstone_ore_top",
+   "side": "deepslate_redstone_ore"
+  }
+ },
+ "lit_deepslate_redstone_ore": {
+  "isotropic": false,
+  "sound": "deepslate",
+  "textures": {
+   "up": "gm_deepslate_redstone_ore_top",
+   "down": "gm_deepslate_redstone_ore_top",
+   "side": "deepslate_redstone_ore"
+  }
+ },
+ "coal_block": {
+  "sound": "stone",
+  "textures": {
+   "up": "gm_coal_block_top",
+   "down": "gm_coal_block_top",
+   "side": "coal_block"
+  }
+ },
+ "dripstone_block": {
+  "sound": "dripstone_block",
+  "textures": {
+   "up": "gm_dripstone_block_top",
+   "down": "gm_dripstone_block_bottom",
+   "side": "dripstone_block"
+  }
+ },
+ "loom": {
+  "sound": "wood",
+  "textures": {
+   "down": "loom_bottom",
+   "east": "loom_side",
+   "north": "loom_front",
+   "south": "gm_loom_back",
+   "up": "loom_top",
+   "west": "loom_side"
+  }
+ },
+ "end_portal_frame": {
+  "carried_textures": "endframe_eye",
+  "sound": "glass",
+  "textures": {
+   "down": "gm_end_portal_frame_bottom",
+   "east": "endframe_side",
+   "north": "endframe_side",
+   "south": "endframe_side",
+   "up": "endframe_top",
+   "west": "endframe_side"
+  }
+ },
+ "fletching_table": {
+  "sound": "wood",
+  "textures": {
+   "down": "fletching_table_top",
+   "east": "fletching_table_side2",
+   "north": "fletching_table_side1",
+   "south": "gm_fletching_table_side_alvo",
+   "up": "fletching_table_top",
+   "west": "fletching_table_side2"
+  }
+ },
+ "cartography_table": {
+  "sound": "wood",
+  "textures": {
+   "down": "loom_bottom",
+   "east": "cartography_table_side3",
+   "north": "cartography_table_side3",
+   "south": "cartography_table_side1",
+   "up": "cartography_table_top",
+   "west": "cartography_table_side2"
+  }
+ },
+ "polished_andesite_slab": {
+  "sound": "stone",
+  "textures": {
+   "up": "gm_polished_andesite_slab_top",
+   "down": "gm_polished_andesite_slab_top",
+   "side": "gm_polished_andesite_slab_side"
+  }
+ },
+ "polished_diorite_slab": {
+  "sound": "stone",
+  "textures": {
+   "up": "gm_polished_diorite_slab_top",
+   "down": "gm_polished_diorite_slab_top",
+   "side": "gm_polished_diorite_slab_side"
+  }
+ },
+ "polished_granite_slab": {
+  "sound": "stone",
+  "textures": {
+   "up": "gm_polished_granite_slab_top",
+   "down": "gm_polished_granite_slab_top",
+   "side": "gm_polished_granite_slab_side"
+  }
+ },
+ "polished_blackstone_slab": {
+  "sound": "stone",
+  "textures": {
+   "up": "polished_blackstone",
+   "down": "polished_blackstone",
+   "side": "gm_polished_blackstone_slab_side"
+  }
+ },
+ "polished_deepslate_slab": {
+  "isotropic": false,
+  "sound": "deepslate",
+  "textures": {
+   "up": "polished_deepslate",
+   "down": "polished_deepslate",
+   "side": "gm_polished_deepslate_slab_side"
+  }
+ },
+ "polished_tuff_slab": {
+  "sound": "polished_tuff",
+  "textures": {
+   "up": "polished_tuff",
+   "down": "polished_tuff",
+   "side": "gm_polished_tuff_slab_side"
+  }
+ },
+ "polished_calcite_slab": {
+  "sound": "calcite",
+  "textures": {
+   "down": "polished_calcite",
+   "side": "gm_polished_calcite_slab_side",
+   "up": "polished_calcite"
+  }
+ },
+ "polished_cinnabar_slab": {
+  "sound": "cinnabar",
+  "textures": {
+   "up": "polished_cinnabar",
+   "down": "polished_cinnabar",
+   "side": "gm_polished_cinnabar_slab_side"
+  }
+ },
+ "quartz_slab": {
+  "sound": "stone",
+  "textures": {
+   "down": "quartz_slab_bottom",
+   "side": "gm_quartz_slab_side",
+   "up": "quartz_slab_top"
+  }
+ }
+}

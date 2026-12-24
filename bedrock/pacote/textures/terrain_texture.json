@@ -1,0 +1,2171 @@
+{
+ "resource_pack_name": "vanilla",
+ "texture_name": "atlas.terrain",
+ "padding": 8,
+ "num_mip_levels": 4,
+ "texture_data": {
+  "cobblestone": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/cobblestone",
+       "weight": 6
+      },
+      {
+       "path": "textures/blocks/gm/cobblestone1",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/cobblestone2",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/cobblestone3",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/cobblestone4",
+       "weight": 2
+      }
+     ]
+    }
+   ]
+  },
+  "stonebrick": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/stonebrick",
+       "weight": 6
+      },
+      {
+       "path": "textures/blocks/gm/stone_bricks1",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/stone_bricks2",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/stone_bricks3",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/stone_bricks4",
+       "weight": 2
+      }
+     ]
+    },
+    "textures/blocks/stonebrick_mossy",
+    "textures/blocks/stonebrick_cracked",
+    "textures/blocks/stonebrick_carved"
+   ]
+  },
+  "monster_egg": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/cobblestone",
+       "weight": 6
+      },
+      {
+       "path": "textures/blocks/gm/cobblestone1",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/cobblestone2",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/cobblestone3",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/cobblestone4",
+       "weight": 2
+      }
+     ]
+    },
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/stonebrick",
+       "weight": 6
+      },
+      {
+       "path": "textures/blocks/gm/stone_bricks1",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/stone_bricks2",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/stone_bricks3",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/stone_bricks4",
+       "weight": 2
+      }
+     ]
+    },
+    "textures/blocks/stonebrick_mossy",
+    "textures/blocks/stonebrick_cracked",
+    "textures/blocks/stonebrick_carved",
+    "textures/blocks/stone"
+   ]
+  },
+  "sand": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/sand",
+       "weight": 700
+      },
+      {
+       "path": "textures/blocks/gm/sand1",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/sand2",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/sand3",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/sand4",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/sand5",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/sand_face",
+       "weight": 3
+      }
+     ]
+    },
+    "textures/blocks/red_sand"
+   ]
+  },
+  "dirt": {
+   "textures": [
+    "textures/blocks/dirt",
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/coarse_dirt",
+       "weight": 4
+      },
+      {
+       "path": "textures/blocks/gm/coarse_dirt1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/coarse_dirt2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/coarse_dirt3",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/coarse_dirt4",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "bookshelf": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/bookshelf",
+       "weight": 22
+      },
+      {
+       "path": "textures/blocks/gm/bookshelf_2",
+       "weight": 22
+      },
+      {
+       "path": "textures/blocks/gm/bookshelf_3",
+       "weight": 22
+      },
+      {
+       "path": "textures/blocks/gm/bookshelf_4",
+       "weight": 22
+      },
+      {
+       "path": "textures/blocks/gm/bookshelf_5",
+       "weight": 22
+      },
+      {
+       "path": "textures/blocks/gm/bookshelf_6",
+       "weight": 22
+      },
+      {
+       "path": "textures/blocks/gm/bookshelf_7",
+       "weight": 8
+      },
+      {
+       "path": "textures/blocks/gm/bookshelf_8",
+       "weight": 8
+      },
+      {
+       "path": "textures/blocks/gm/bookshelf_9",
+       "weight": 8
+      },
+      {
+       "path": "textures/blocks/gm/bookshelf_10",
+       "weight": 8
+      },
+      {
+       "path": "textures/blocks/gm/bookshelf_11",
+       "weight": 8
+      },
+      {
+       "path": "textures/blocks/gm/bookshelf_12",
+       "weight": 7
+      },
+      {
+       "path": "textures/blocks/gm/bookshelf_13",
+       "weight": 7
+      },
+      {
+       "path": "textures/blocks/gm/bookshelf_14",
+       "weight": 7
+      },
+      {
+       "path": "textures/blocks/gm/bookshelf_15",
+       "weight": 7
+      }
+     ]
+    }
+   ]
+  },
+  "gold_ore": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/gold_ore",
+       "weight": 7
+      },
+      {
+       "path": "textures/blocks/gm/gold_ore1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/gold_ore2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/gold_ore3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "iron_ore": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/iron_ore",
+       "weight": 7
+      },
+      {
+       "path": "textures/blocks/gm/iron_ore1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/iron_ore2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/iron_ore3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "coal_ore": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/coal_ore",
+       "weight": 14
+      },
+      {
+       "path": "textures/blocks/gm/coal_ore1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/coal_ore2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/coal_ore3",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/coal_ore4",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/coal_ore5",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/coal_ore6",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "diamond_ore": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/diamond_ore",
+       "weight": 7
+      },
+      {
+       "path": "textures/blocks/gm/diamond_ore1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/diamond_ore2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/diamond_ore3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "snow": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/snow",
+       "weight": 700
+      },
+      {
+       "path": "textures/blocks/gm/snow1",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/snow2",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/snow3",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/snow4",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/snow5",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/snow6",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/snow_footprint",
+       "weight": 3
+      }
+     ]
+    }
+   ]
+  },
+  "nether_wart_block": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/nether_wart_block",
+       "weight": 4
+      },
+      {
+       "path": "textures/blocks/gm/nether_wart_block1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/nether_wart_block2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/nether_wart_block3",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/nether_wart_block4",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "soul_sand": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/soul_sand",
+       "weight": 700
+      },
+      {
+       "path": "textures/blocks/gm/soul_sand1",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/soul_sand2",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/soul_sand3",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/soul_sand4",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/soul_sand5",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/soul_sand6",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/soul_sand_face",
+       "weight": 3
+      }
+     ]
+    }
+   ]
+  },
+  "prismarine": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/prismarine_rough",
+       "weight": 600
+      },
+      {
+       "path": "textures/blocks/gm/prismarine1",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/prismarine2",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/prismarine3",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/prismarine4",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/prismarine5",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/prismarine6",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/prismarine7",
+       "weight": 30
+      },
+      {
+       "path": "textures/blocks/gm/prismarine8",
+       "weight": 30
+      }
+     ]
+    },
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/prismarine_dark",
+       "weight": 600
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine1",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine2",
+       "weight": 35
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine3",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine4",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine5",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine6",
+       "weight": 35
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine7",
+       "weight": 35
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine8",
+       "weight": 35
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine9",
+       "weight": 25
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine10",
+       "weight": 25
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine_coin",
+       "weight": 3
+      }
+     ]
+    },
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/prismarine_bricks",
+       "weight": 600
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks1",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks2",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks3",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks4",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks5",
+       "weight": 80
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks6",
+       "weight": 40
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks7",
+       "weight": 40
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks8",
+       "weight": 80
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks9",
+       "weight": 40
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks10",
+       "weight": 25
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks11",
+       "weight": 25
+      }
+     ]
+    }
+   ]
+  },
+  "dark_prismarine": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/prismarine_dark",
+       "weight": 600
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine1",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine2",
+       "weight": 35
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine3",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine4",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine5",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine6",
+       "weight": 35
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine7",
+       "weight": 35
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine8",
+       "weight": 35
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine9",
+       "weight": 25
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine10",
+       "weight": 25
+      },
+      {
+       "path": "textures/blocks/gm/dark_prismarine_coin",
+       "weight": 3
+      }
+     ]
+    }
+   ]
+  },
+  "prismarine_bricks": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/prismarine_bricks",
+       "weight": 600
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks1",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks2",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks3",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks4",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks5",
+       "weight": 80
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks6",
+       "weight": 40
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks7",
+       "weight": 40
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks8",
+       "weight": 80
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks9",
+       "weight": 40
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks10",
+       "weight": 25
+      },
+      {
+       "path": "textures/blocks/gm/prismarine_bricks11",
+       "weight": 25
+      }
+     ]
+    }
+   ]
+  },
+  "concrete": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_white",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/white_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/white_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/white_concrete3",
+       "weight": 1
+      }
+     ]
+    },
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_orange",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/orange_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/orange_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/orange_concrete3",
+       "weight": 1
+      }
+     ]
+    },
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_magenta",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/magenta_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/magenta_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/magenta_concrete3",
+       "weight": 1
+      }
+     ]
+    },
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_light_blue",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/light_blue_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/light_blue_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/light_blue_concrete3",
+       "weight": 1
+      }
+     ]
+    },
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_yellow",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/yellow_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/yellow_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/yellow_concrete3",
+       "weight": 1
+      }
+     ]
+    },
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_lime",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/lime_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/lime_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/lime_concrete3",
+       "weight": 1
+      }
+     ]
+    },
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_pink",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/pink_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/pink_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/pink_concrete3",
+       "weight": 1
+      }
+     ]
+    },
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_gray",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/gray_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/gray_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/gray_concrete3",
+       "weight": 1
+      }
+     ]
+    },
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_silver",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/light_gray_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/light_gray_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/light_gray_concrete3",
+       "weight": 1
+      }
+     ]
+    },
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_cyan",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/cyan_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/cyan_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/cyan_concrete3",
+       "weight": 1
+      }
+     ]
+    },
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_purple",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/purple_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/purple_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/purple_concrete3",
+       "weight": 1
+      }
+     ]
+    },
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_blue",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/blue_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/blue_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/blue_concrete3",
+       "weight": 1
+      }
+     ]
+    },
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_brown",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/brown_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/brown_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/brown_concrete3",
+       "weight": 1
+      }
+     ]
+    },
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_green",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/green_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/green_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/green_concrete3",
+       "weight": 1
+      }
+     ]
+    },
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_red",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/red_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/red_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/red_concrete3",
+       "weight": 1
+      }
+     ]
+    },
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_black",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/black_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/black_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/black_concrete3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "deepslate_bricks": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/deepslate/deepslate_bricks",
+       "weight": 4
+      },
+      {
+       "path": "textures/blocks/gm/deepslate_bricks1",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/deepslate_bricks2",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/deepslate_bricks3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "deepslate_tiles": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/deepslate/deepslate_tiles",
+       "weight": 5
+      },
+      {
+       "path": "textures/blocks/gm/deepslate_tiles1",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/deepslate_tiles2",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/deepslate_tiles3",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/deepslate_tiles4",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "cracked_deepslate_tiles": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/deepslate/cracked_deepslate_tiles",
+       "weight": 10
+      },
+      {
+       "path": "textures/blocks/gm/cracked_deepslate_tiles1",
+       "weight": 4
+      },
+      {
+       "path": "textures/blocks/gm/cracked_deepslate_tiles2",
+       "weight": 4
+      },
+      {
+       "path": "textures/blocks/gm/cracked_deepslate_tiles3",
+       "weight": 4
+      },
+      {
+       "path": "textures/blocks/gm/cracked_deepslate_tiles4",
+       "weight": 4
+      },
+      {
+       "path": "textures/blocks/gm/cracked_deepslate_tiles5",
+       "weight": 4
+      },
+      {
+       "path": "textures/blocks/gm/cracked_deepslate_tiles6",
+       "weight": 4
+      },
+      {
+       "path": "textures/blocks/gm/cracked_deepslate_tiles7",
+       "weight": 3
+      },
+      {
+       "path": "textures/blocks/gm/cracked_deepslate_tiles8",
+       "weight": 3
+      }
+     ]
+    }
+   ]
+  },
+  "copper_ore": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/copper_ore",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/copper_ore1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/copper_ore2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/copper_ore3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "cut_copper": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/cut_copper",
+       "weight": 6
+      },
+      {
+       "path": "textures/blocks/gm/cut_copper1",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/cut_copper2",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/cut_copper3",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/cut_copper4",
+       "weight": 2
+      }
+     ]
+    }
+   ]
+  },
+  "exposed_cut_copper": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/exposed_cut_copper",
+       "weight": 6
+      },
+      {
+       "path": "textures/blocks/gm/exposed_cut_copper1",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/exposed_cut_copper2",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/exposed_cut_copper3",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/exposed_cut_copper4",
+       "weight": 2
+      }
+     ]
+    }
+   ]
+  },
+  "weathered_cut_copper": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/weathered_cut_copper",
+       "weight": 6
+      },
+      {
+       "path": "textures/blocks/gm/weathered_cut_copper1",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/weathered_cut_copper2",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/weathered_cut_copper3",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/weathered_cut_copper4",
+       "weight": 2
+      }
+     ]
+    }
+   ]
+  },
+  "oxidized_cut_copper": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/oxidized_cut_copper",
+       "weight": 6
+      },
+      {
+       "path": "textures/blocks/gm/oxidized_cut_copper1",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/oxidized_cut_copper2",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/oxidized_cut_copper3",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/oxidized_cut_copper4",
+       "weight": 2
+      }
+     ]
+    }
+   ]
+  },
+  "mud": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/mud",
+       "weight": 4
+      },
+      {
+       "path": "textures/blocks/gm/mud1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/mud2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/mud3",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/mud4",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "white_concrete": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_white",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/white_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/white_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/white_concrete3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "orange_concrete": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_orange",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/orange_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/orange_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/orange_concrete3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "magenta_concrete": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_magenta",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/magenta_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/magenta_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/magenta_concrete3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "light_blue_concrete": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_light_blue",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/light_blue_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/light_blue_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/light_blue_concrete3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "yellow_concrete": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_yellow",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/yellow_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/yellow_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/yellow_concrete3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "lime_concrete": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_lime",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/lime_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/lime_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/lime_concrete3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "pink_concrete": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_pink",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/pink_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/pink_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/pink_concrete3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "gray_concrete": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_gray",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/gray_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/gray_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/gray_concrete3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "light_gray_concrete": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_silver",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/light_gray_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/light_gray_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/light_gray_concrete3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "cyan_concrete": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_cyan",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/cyan_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/cyan_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/cyan_concrete3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "purple_concrete": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_purple",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/purple_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/purple_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/purple_concrete3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "blue_concrete": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_blue",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/blue_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/blue_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/blue_concrete3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "brown_concrete": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_brown",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/brown_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/brown_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/brown_concrete3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "green_concrete": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_green",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/green_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/green_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/green_concrete3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "red_concrete": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_red",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/red_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/red_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/red_concrete3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "black_concrete": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/concrete_black",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/black_concrete1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/black_concrete2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/black_concrete3",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "tuff_bricks": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/tuff_bricks",
+       "weight": 4
+      },
+      {
+       "path": "textures/blocks/gm/tuff_bricks1",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/tuff_bricks2",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/tuff_bricks3",
+       "weight": 2
+      }
+     ]
+    }
+   ]
+  },
+  "infested_cobblestone": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/cobblestone",
+       "weight": 6
+      },
+      {
+       "path": "textures/blocks/gm/cobblestone1",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/cobblestone2",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/cobblestone3",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/cobblestone4",
+       "weight": 2
+      }
+     ]
+    }
+   ]
+  },
+  "infested_stone_bricks": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/stonebrick",
+       "weight": 6
+      },
+      {
+       "path": "textures/blocks/gm/stone_bricks1",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/stone_bricks2",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/stone_bricks3",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/stone_bricks4",
+       "weight": 2
+      }
+     ]
+    }
+   ]
+  },
+  "stone_bricks": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/stonebrick",
+       "weight": 6
+      },
+      {
+       "path": "textures/blocks/gm/stone_bricks1",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/stone_bricks2",
+       "weight": 2
+      },
+      {
+       "path": "textures/blocks/gm/stone_bricks3",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/stone_bricks4",
+       "weight": 2
+      }
+     ]
+    }
+   ]
+  },
+  "flattened_prismarine": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/prismarine_rough",
+       "weight": 600
+      },
+      {
+       "path": "textures/blocks/gm/prismarine1",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/prismarine2",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/prismarine3",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/prismarine4",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/prismarine5",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/prismarine6",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/prismarine7",
+       "weight": 30
+      },
+      {
+       "path": "textures/blocks/gm/prismarine8",
+       "weight": 30
+      }
+     ]
+    }
+   ]
+  },
+  "flattened_sand": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/sand",
+       "weight": 700
+      },
+      {
+       "path": "textures/blocks/gm/sand1",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/sand2",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/sand3",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/sand4",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/sand5",
+       "weight": 50
+      },
+      {
+       "path": "textures/blocks/gm/sand_face",
+       "weight": 3
+      }
+     ]
+    }
+   ]
+  },
+  "coarse_dirt": {
+   "textures": [
+    {
+     "variations": [
+      {
+       "path": "textures/blocks/coarse_dirt",
+       "weight": 4
+      },
+      {
+       "path": "textures/blocks/gm/coarse_dirt1",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/coarse_dirt2",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/coarse_dirt3",
+       "weight": 1
+      },
+      {
+       "path": "textures/blocks/gm/coarse_dirt4",
+       "weight": 1
+      }
+     ]
+    }
+   ]
+  },
+  "gm_waxed_chiseled_copper": {
+   "textures": "textures/blocks/gm/waxed_chiseled_copper"
+  },
+  "gm_waxed_copper_block": {
+   "textures": "textures/blocks/gm/waxed_copper_block"
+  },
+  "gm_waxed_copper_bars": {
+   "textures": "textures/blocks/gm/waxed_copper_bars"
+  },
+  "gm_waxed_copper_bulb": {
+   "textures": [
+    "textures/blocks/gm/waxed_copper_bulb",
+    "textures/blocks/gm/waxed_copper_bulb_lit",
+    "textures/blocks/gm/waxed_copper_bulb_powered",
+    "textures/blocks/gm/waxed_copper_bulb_lit_powered"
+   ]
+  },
+  "gm_waxed_copper_door_bottom": {
+   "textures": "textures/blocks/gm/waxed_copper_door_bottom"
+  },
+  "gm_waxed_copper_door_top": {
+   "textures": "textures/blocks/gm/waxed_copper_door_top"
+  },
+  "gm_waxed_copper_grate": {
+   "textures": "textures/blocks/gm/waxed_copper_grate"
+  },
+  "gm_waxed_copper_trapdoor": {
+   "textures": "textures/blocks/gm/waxed_copper_trapdoor"
+  },
+  "gm_waxed_cut_copper": {
+   "textures": "textures/blocks/gm/waxed_cut_copper"
+  },
+  "gm_waxed_exposed_chiseled_copper": {
+   "textures": "textures/blocks/gm/waxed_exposed_chiseled_copper"
+  },
+  "gm_waxed_exposed_copper": {
+   "textures": "textures/blocks/gm/waxed_exposed_copper"
+  },
+  "gm_waxed_exposed_copper_bars": {
+   "textures": "textures/blocks/gm/waxed_exposed_copper_bars"
+  },
+  "gm_waxed_exposed_copper_bulb": {
+   "textures": [
+    "textures/blocks/gm/waxed_exposed_copper_bulb",
+    "textures/blocks/gm/waxed_exposed_copper_bulb_lit",
+    "textures/blocks/gm/waxed_exposed_copper_bulb_powered",
+    "textures/blocks/gm/waxed_exposed_copper_bulb_lit_powered"
+   ]
+  },
+  "gm_waxed_exposed_copper_door_top": {
+   "textures": "textures/blocks/gm/waxed_exposed_copper_door_top"
+  },
+  "gm_waxed_exposed_copper_door_bottom": {
+   "textures": "textures/blocks/gm/waxed_exposed_copper_door_bottom"
+  },
+  "gm_waxed_exposed_copper_grate": {
+   "textures": "textures/blocks/gm/waxed_exposed_copper_grate"
+  },
+  "gm_waxed_exposed_copper_trapdoor": {
+   "textures": "textures/blocks/gm/waxed_exposed_copper_trapdoor"
+  },
+  "gm_waxed_exposed_cut_copper": {
+   "textures": "textures/blocks/gm/waxed_exposed_cut_copper"
+  },
+  "gm_waxed_exposed_lightning_rod": {
+   "textures": [
+    "textures/blocks/gm/waxed_exposed_lightning_rod",
+    "textures/blocks/lightning_rod_powered"
+   ]
+  },
+  "gm_waxed_lightning_rod": {
+   "textures": [
+    "textures/blocks/gm/waxed_lightning_rod",
+    "textures/blocks/lightning_rod_powered"
+   ]
+  },
+  "gm_waxed_oxidized_chiseled_copper": {
+   "textures": "textures/blocks/gm/waxed_oxidized_chiseled_copper"
+  },
+  "gm_waxed_oxidized_copper": {
+   "textures": "textures/blocks/gm/waxed_oxidized_copper"
+  },
+  "gm_waxed_oxidized_copper_bars": {
+   "textures": "textures/blocks/gm/waxed_oxidized_copper_bars"
+  },
+  "gm_waxed_oxidized_copper_bulb": {
+   "textures": [
+    "textures/blocks/gm/waxed_oxidized_copper_bulb",
+    "textures/blocks/gm/waxed_oxidized_copper_bulb_lit",
+    "textures/blocks/gm/waxed_oxidized_copper_bulb_powered",
+    "textures/blocks/gm/waxed_oxidized_copper_bulb_lit_powered"
+   ]
+  },
+  "gm_waxed_oxidized_copper_door_bottom": {
+   "textures": "textures/blocks/gm/waxed_oxidized_copper_door_bottom"
+  },
+  "gm_waxed_oxidized_copper_door_top": {
+   "textures": "textures/blocks/gm/waxed_oxidized_copper_door_top"
+  },
+  "gm_waxed_oxidized_copper_grate": {
+   "textures": "textures/blocks/gm/waxed_oxidized_copper_grate"
+  },
+  "gm_waxed_oxidized_copper_trapdoor": {
+   "textures": "textures/blocks/gm/waxed_oxidized_copper_trapdoor"
+  },
+  "gm_waxed_oxidized_cut_copper": {
+   "textures": "textures/blocks/gm/waxed_oxidized_cut_copper"
+  },
+  "gm_waxed_oxidized_lightning_rod": {
+   "textures": [
+    "textures/blocks/gm/waxed_oxidized_lightning_rod",
+    "textures/blocks/lightning_rod_powered"
+   ]
+  },
+  "gm_waxed_weathered_chiseled_copper": {
+   "textures": "textures/blocks/gm/waxed_weathered_chiseled_copper"
+  },
+  "gm_waxed_weathered_copper": {
+   "textures": "textures/blocks/gm/waxed_weathered_copper"
+  },
+  "gm_waxed_weathered_copper_bars": {
+   "textures": "textures/blocks/gm/waxed_weathered_copper_bars"
+  },
+  "gm_waxed_weathered_copper_bulb": {
+   "textures": [
+    "textures/blocks/gm/waxed_weathered_copper_bulb",
+    "textures/blocks/gm/waxed_weathered_copper_bulb_lit",
+    "textures/blocks/gm/waxed_weathered_copper_bulb_powered",
+    "textures/blocks/gm/waxed_weathered_copper_bulb_lit_powered"
+   ]
+  },
+  "gm_waxed_weathered_copper_door_top": {
+   "textures": "textures/blocks/gm/waxed_weathered_copper_door_top"
+  },
+  "gm_waxed_weathered_copper_door_bottom": {
+   "textures": "textures/blocks/gm/waxed_weathered_copper_door_bottom"
+  },
+  "gm_waxed_weathered_copper_grate": {
+   "textures": "textures/blocks/gm/waxed_weathered_copper_grate"
+  },
+  "gm_waxed_weathered_copper_trapdoor": {
+   "textures": "textures/blocks/gm/waxed_weathered_copper_trapdoor"
+  },
+  "gm_waxed_weathered_cut_copper": {
+   "textures": "textures/blocks/gm/waxed_weathered_cut_copper"
+  },
+  "gm_waxed_weathered_lightning_rod": {
+   "textures": [
+    "textures/blocks/gm/waxed_weathered_lightning_rod",
+    "textures/blocks/lightning_rod_powered"
+   ]
+  },
+  "gm_deepslate_coal_ore_top": {
+   "textures": "textures/blocks/gm/deepslate_coal_ore_top"
+  },
+  "gm_deepslate_copper_ore_top": {
+   "textures": "textures/blocks/gm/deepslate_copper_ore_top"
+  },
+  "gm_deepslate_diamond_ore_top": {
+   "textures": "textures/blocks/gm/deepslate_diamond_ore_top"
+  },
+  "gm_deepslate_emerald_ore_top": {
+   "textures": "textures/blocks/gm/deepslate_emerald_ore_top"
+  },
+  "gm_deepslate_gold_ore_top": {
+   "textures": "textures/blocks/gm/deepslate_gold_ore_top"
+  },
+  "gm_deepslate_iron_ore_top": {
+   "textures": "textures/blocks/gm/deepslate_iron_ore_top"
+  },
+  "gm_deepslate_lapis_ore_top": {
+   "textures": "textures/blocks/gm/deepslate_lapis_ore_top"
+  },
+  "gm_deepslate_redstone_ore_top": {
+   "textures": "textures/blocks/gm/deepslate_redstone_ore_top"
+  },
+  "gm_chiseled_sandstone_top": {
+   "textures": "textures/blocks/gm/chiseled_sandstone_top"
+  },
+  "gm_chiseled_red_sandstone_top": {
+   "textures": "textures/blocks/gm/chiseled_red_sandstone_top"
+  },
+  "gm_cut_sandstone_top": {
+   "textures": "textures/blocks/gm/cut_sandstone_top"
+  },
+  "gm_cut_red_sandstone_top": {
+   "textures": "textures/blocks/gm/cut_red_sandstone_top"
+  },
+  "gm_coal_block_top": {
+   "textures": "textures/blocks/gm/coal_block_top"
+  },
+  "gm_dripstone_block_top": {
+   "textures": "textures/blocks/gm/dripstone_block_top"
+  },
+  "gm_dripstone_block_bottom": {
+   "textures": "textures/blocks/gm/dripstone_block_bottom"
+  },
+  "gm_loom_back": {
+   "textures": "textures/blocks/gm/loom_back"
+  },
+  "gm_end_portal_frame_bottom": {
+   "textures": "textures/blocks/gm/end_portal_frame_bottom"
+  },
+  "gm_sponge_top": {
+   "textures": "textures/blocks/gm/sponge_top"
+  },
+  "gm_sponge_bottom": {
+   "textures": "textures/blocks/gm/sponge_bottom"
+  },
+  "gm_wet_sponge_top": {
+   "textures": "textures/blocks/gm/wet_sponge_top"
+  },
+  "gm_wet_sponge_bottom": {
+   "textures": "textures/blocks/gm/wet_sponge_bottom"
+  },
+  "gm_fletching_table_side_alvo": {
+   "textures": "textures/blocks/gm/fletching_table_side_alvo"
+  },
+  "gm_polished_andesite_slab_top": {
+   "textures": "textures/blocks/gm/polished_andesite_slab_top"
+  },
+  "gm_polished_andesite_slab_side": {
+   "textures": "textures/blocks/gm/polished_andesite_slab_side"
+  },
+  "gm_polished_diorite_slab_top": {
+   "textures": "textures/blocks/gm/polished_diorite_slab_top"
+  },
+  "gm_polished_diorite_slab_side": {
+   "textures": "textures/blocks/gm/polished_diorite_slab_side"
+  },
+  "gm_polished_granite_slab_top": {
+   "textures": "textures/blocks/gm/polished_granite_slab_top"
+  },
+  "gm_polished_granite_slab_side": {
+   "textures": "textures/blocks/gm/polished_granite_slab_side"
+  },
+  "gm_polished_blackstone_slab_side": {
+   "textures": "textures/blocks/gm/polished_blackstone_slab_side"
+  },
+  "gm_polished_deepslate_slab_side": {
+   "textures": "textures/blocks/gm/polished_deepslate_slab_side"
+  },
+  "gm_polished_tuff_slab_side": {
+   "textures": "textures/blocks/gm/polished_tuff_slab_side"
+  },
+  "gm_polished_calcite_slab_side": {
+   "textures": "textures/blocks/gm/polished_calcite_slab_side"
+  },
+  "gm_polished_cinnabar_slab_side": {
+   "textures": "textures/blocks/gm/polished_cinnabar_slab_side"
+  },
+  "gm_quartz_slab_side": {
+   "textures": "textures/blocks/gm/quartz_slab_side"
+  }
+ }
+}
