@@ -68,6 +68,7 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Prévia em 3D: `tools/filhotes/render3d.py` (moldes da galinha adulta e do filhote).
 
 ## 26.2 (famílias do enxofre e do cinábrio)
+- Botão de reportar bug (`gui/sprites/pause_menu/bug`, 13x13): joaninha vista de cima no lugar do besouro. Vale da 26.2 em diante. Falta ver no jogo.
 - Rampa: 7 tons do `block/sulfur` GM (lã amarela 55% + limão 45%) com bege do arenito GM só no claro. O bruto (`block/sulfur`) fica na raiz do pacote.
 - Tijolos (`sulfur_bricks`): motivo 52, rústico e sem rejunte. Cinzelado (`chiseled_sulfur`): cobogó 31 casado com os tijolos. Polido (`polished_sulfur`): padrão dos polidos, manchas a 25%. Potente (`potent_sulfur`, base do gêiser): bem poroso.
 - Estalactites (`sulfur_spike_up/down_*`, 10): coluna de contas com base orgânica. Alternativa em cacho de cristais em `alternativos/proximas/26.2/`.

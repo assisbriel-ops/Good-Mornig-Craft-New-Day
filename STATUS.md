@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 24/12: joaninha no botão de reportar bug do menu de pausa, em `proximas/26.2`. Aprovado; falta ver no jogo.
 - 24/12: placas da 26.2 em `proximas/`: tela de escrever e placas do mundo no molde novo, 11 madeiras, mesmo visual. Aprovado; falta ver no jogo.
 - 24/12: janelinha de trocar o modo de jogo (F3 + F4) com plaquinha de madeira em cima e fundo escuro transparente (era Vanilla). Aprovado; falta ver no jogo.
 - 24/12: contêineres das próximas versões prontos em `proximas/` (1.21.2, 1.21.4, 1.21.11 e 26.4), com a tela do náutilo na floresta de algas. Ícones da lança e da armadura do náutilo provisórios. Aprovado; falta ver no jogo.
