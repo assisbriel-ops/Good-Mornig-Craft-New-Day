@@ -4,7 +4,7 @@
 
 ## ✅ Feito
 - 24/12: lista de amigos (26.2 e 26.4) em `proximas/`: mural de madeira com fundo de tronco de carvalho, ícones centralizados e fogueira quando está vazia. Aprovado; falta ver no jogo.
-- 24/12: aldeõezinhos da 26.1 começaram em `proximas/26.1/`: planície (carequinha de topete), neve e taiga (touca de lã), nariz sem relevo como o dos pais; e os zumbis da planície e da neve. Aprovado; falta ver no jogo.
+- 24/12: aldeõezinhos da 26.1 em `proximas/26.1/`: as 7 regiões prontas, cada um com a roupa do pai (topete, touca de lã ou o penteado do pai), nariz sem relevo como o dos pais; e os zumbis da planície e da neve. Aprovado; falta ver no jogo.
 - 24/12: armaduras de bebê da 26.1 em `proximas/26.1/`: ferro, ouro, netherita, diamante, malha, couro e casco de tartaruga prontas (a de cobre espera a do adulto), a mesma fantasia do adulto em tamanho bebê. Aprovado; falta ver no jogo.
 - 24/12: ícone do efeito de infestação: mesma lata de lixo, mais sombreada. Antigo em `alternativos/`. Ícones de efeito e de encantamento todos revistos. Aprovado; falta ver no jogo.
 - 24/12: aviso de música (1.21.6) em `proximas/`, com a caixa de som do bloco musical e notinhas pulando. Aprovado; falta ver no jogo.
