@@ -8,6 +8,4 @@ def sv(v,n,a,meta=None):
 sv('26.3','realms/minigames',RE['minigames'])
 sv('26.3','realms/private_server',casa('girassol'))
 for q in('','_highlighted','_disabled'):sv('1.21.6','sprites/dialog/warning_button'+q,alerta(q))
-an={'animation':{'width':5,'height':2,'frametime':6}}
-sv('26.2','sprites/friends/loading',pontos(),an);sv('26.4','sprites/widget/loading',pontos(),an)
 sv('26.1','sprites/widget/preedit',preedit(),{'gui':{'scaling':{'type':'nine_slice','width':200,'height':20,'border':3}}})

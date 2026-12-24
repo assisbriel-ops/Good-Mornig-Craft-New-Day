@@ -8,7 +8,7 @@
 - 24/12: bola de gelo (26.4) em `proximas/`: virou um cubo de gelo de cantos derretidos. Aprovado; falta ver no jogo.
 - 24/12: náutilo adulto e filhote (1.21.11) em `proximas/`: náutilo de verdade, com listras de tigre nas cores da nossa concha e olhos da nossa lula; o filhote tem a concha do pai e é clarinho de bochecha rosada. Aprovado; faltam o zumbi, a sela e as armaduras, e ver no jogo.
 - 24/12: zumbi congelado (Frostbite, 26.4) em `proximas/`: explorador polar de casaco laranja, capuz de pelo, óculos com uma lente quebrada e barba de gelo. E o bebê, de pijama de pinguim. Aprovado; falta ver no jogo.
-- 24/12: casa própria com girassol e barraca de quermesse dos minijogos do Realms (26.3), botão de alerta (1.21.6), pontinhos de carregando (26.2 e 26.4) e caixinha de digitação (26.1) em `proximas/`. Aprovado; falta ver no jogo.
+- 24/12: casa própria com girassol e barraca de quermesse dos minijogos do Realms (26.3), botão de alerta (1.21.6), barrinha de carregando (26.2 e 26.4) e caixinha de digitação (26.1) em `proximas/`. Aprovado; falta ver no jogo.
 - 24/12: ícones do menu de pausa (26.2 e 26.4) e botão do Realms em lã roxa (26.3) em `proximas/`. Aprovado; falta ver no jogo.
 - 24/12: lista de amigos (26.2 e 26.4) em `proximas/`: mural de madeira com fundo de tronco de carvalho, ícones centralizados e fogueira quando está vazia. Aprovado; falta ver no jogo.
 - 24/12: aldeõezinhos da 26.1 em `proximas/26.1/`: as 7 regiões prontas, cada um com a roupa do pai (topete, touca de lã ou o penteado do pai), nariz sem relevo como o dos pais; e os 7 zumbis. Aprovado; falta ver no jogo.
