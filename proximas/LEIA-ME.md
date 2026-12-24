@@ -86,6 +86,7 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 
 ## 26.2 (placas)
 - Tela de escrever na placa (`gui/signs/<madeira>`, 24x26) e placas do mundo no molde novo (`block/<madeira>_sign`, `_hanging_sign`, 32x32, no lugar de `entity/signs/`): as placas GM de hoje, pixel a pixel, nas 11 madeiras. Faltam carvalho pálido e choupo (26.3), quando essas madeiras existirem na GM, e ver no jogo. Código: `tools/telas_novas/`.
+- Lista de amigos (`gui/sprites/friends/*`, em `26.2` e refeita na `26.4`): mural de madeira, moldura do botão GM e fundo de tronco de carvalho escurecido, o mesmo de `gui/menu_list_background`; abas de madeira; ícones creme centralizados na plaquinha; fogueira com dois tocos quando não há amigos, na grama da GM. A janelinha de confirmar usa o mesmo mural e o aviso de amigo usa a tábua do aviso de música. A `26.4` traz a pasta completa: não copiar a da `26.2` junto. Falta: pontinhos de carregando (`widget/loading`) e ver no jogo. Código: `tools/telas_novas/`.
 
 ## 26.4 (contêineres)
 - Realce dos slots do livro de receitas (`gui/sprites/recipe_book/slot_highlight_back`, `_front`): forma do slot do livro GM, brilho igual ao dos outros slots. Falta ver no jogo.
