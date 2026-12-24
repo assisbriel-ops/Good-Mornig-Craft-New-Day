@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 24/12: pingente de gelo completo (26.4) em `proximas/`: franja de cobertura escorrendo em volta do bloco, ponta com ponta, topo e item. E o disco Flurry: disco de gelo com rótulo de neve. Aprovado; falta ver no jogo.
 - 24/12: cristal de gelo (26.4) em `proximas/`, bloco e item: retinho, um alto e um baixinho. Aprovado; falta ver no jogo.
 - 24/12: ícone do efeito de congelamento (26.4) em `proximas/`: picolé pingando. Aprovado; falta ver no jogo.
 - 24/12: ovos de criatura em `proximas/` (89, da 1.21.5 à 26.4): o ovo da GM para todos, sem cara de bicho, nas cores do Vanilla. Até a 1.21.4 o jogo colore sozinho. Aprovado; falta ver no jogo.
@@ -124,7 +125,7 @@
 - 16/12: resina (1.21.4, em `proximas/1.21.4/`): rampa própria de seiva (pinho com toque coral), bloco com gotas que emendam entre blocos, tijolos no desenho do pedregulho GM com grão liso. Faltam cinzelado, `resin_clump`, item do tijolo e ver no jogo.
 - 16/12: ferramentas de cobre (1.21.9, em `proximas/1.21.9/`): cabo da pedra com parte escura em cobre escuro, lâminas do ferro em cobre (machado na forma da pedra). Aprovado; Gabriel vai revisar à mão; falta ver no jogo.
 - 16/12: conceito base de gelo e neve (água-marinha + azul só no gelo azul, neve cinza puro como junta; `docs/regras/05-cor.md` §5.7) e gelo compactado cinzelado "lapidado" com moldura de neve (`proximas/26.4/`). Aprovado; falta ver no jogo.
-- 16/12: 26.4 (Deep Freeze) começou em `proximas/26.4/`: tijolos de gelo compactado "iglu" (junta de neve), tijolos de neve "iglu à mão" e pingentes de gelo "gordinho" (base, meio, afunilado, ponta; base puxando para o gelo compactado). Faltam: pingentes (junção, franja lateral, topo), gelo quebradiço (rodadas em espera), cristal de gelo (1ª rodada em espera), soulshale cinzelado, jukebox nova; e tudo da 26.3 (choupo, almofadas, cama de palha, cogumelo de prateleira, parched). Falta ver no jogo.
+- 16/12: 26.4 (Deep Freeze) começou em `proximas/26.4/`: tijolos de gelo compactado "iglu" (junta de neve), tijolos de neve "iglu à mão" e pingentes de gelo "gordinho" (base, meio, afunilado, ponta; base puxando para o gelo compactado). Faltam: gelo quebradiço (rodadas em espera), cristal de gelo (1ª rodada em espera), soulshale cinzelado, jukebox nova; e tudo da 26.3 (choupo, almofadas, cama de palha, cogumelo de prateleira, parched). Falta ver no jogo.
 - 08/12: família do cinábrio fechada (26.2, em `proximas/26.2/`): rampa própria puxando de leve pro roxo, bruto da pedra GM, tijolos formato 44 e cinzelado cobogó 29 com brilho e rejunte frio (receita da ametista), polido lapidado e lado da laje. Cobogó 33 em `alternativos/`. Falta ver no jogo e o modelo da laje.
 - 24/12: cubo de enxofre, filhote, balde e respingo (26.2, em `proximas/26.2/`), irmãos do slime no amarelo claro do enxofre, olhos baixos e sem boca. Aprovados; falta ver no jogo.
 - 08/12: família do enxofre fechada (26.2, em `proximas/26.2/`): tijolos rústicos sem rejunte (52), cinzelado cobogó (31), polido, potente poroso e estalactites de contas; bruto com bege do arenito no claro (antigo em `alternativos/`). Falta ver no jogo, ícone da estalactite e cubo de enxofre.
