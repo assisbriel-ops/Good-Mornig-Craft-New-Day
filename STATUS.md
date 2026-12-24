@@ -18,6 +18,7 @@
 - 24/12: joaninha no botão de reportar bug do menu de pausa, em `proximas/26.2`. Aprovado; falta ver no jogo.
 - 24/12: placas da 26.2 em `proximas/`: tela de escrever e placas do mundo no molde novo, 11 madeiras, mesmo visual. Aprovado; falta ver no jogo.
 - 24/12: janelinha de trocar o modo de jogo (F3 + F4) com plaquinha de madeira em cima e fundo escuro transparente (era Vanilla). Aprovado; falta ver no jogo.
+- 24/12: caixa de shulker com tela própria, na estampa da pedra do End, com os lugares em forma de furo. Aprovado; falta ver no jogo.
 - 24/12: revisão dos contêineres completa (encantamento, baús, caixa de shulker, fabricador, cortador, poções, X do rebolo e da bigorna, abas de baixo do criativo). Aprovado; falta ver no jogo.
 - 24/12: inventário com os quadradinhos no lugar e tela do aldeão refeita no papel do inventário. Aprovado; falta ver no jogo.
 - 24/12: inventário criativo com a armadura e o escudo no lugar exato, elmo e botas centralizados (também em `proximas/1.21.4`). Aprovado; falta ver no jogo.
