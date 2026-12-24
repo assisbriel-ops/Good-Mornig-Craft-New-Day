@@ -31,6 +31,7 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Cordas (`happy_ghast_ropes`): combinado = corda do laço GM + argolas no ouro da barrinha GM. Ainda não feitas.
 - **Revisar depois:** topo do ghast (e do feliz) e do ghast seco, para emendar melhor com as laterais.
 - Barra localizadora (`gui/sprites/hud/locator_bar_*`): trilho da barra de experiência GM sem as divisórias, com entalhes de régua (centro marcado); bolinhas em 4 tamanhos, brancas porque o jogo pinta com a cor do jogador; setas em creme no traço da GM. Fundo em 182x5, com `.mcmeta` próprio. Falta ver no jogo.
+- Aviso de música (`gui/sprites/toast/now_playing`, 160x30, e `icon/music_notes`, 8 quadros): madeira do aviso de conquista GM −38% com a caixa de som redonda do bloco musical GM (tela trançada e aro dourado); duas notinhas pulando, brancas porque o jogo troca a cor. Falta ver no jogo.
 
 ## 1.21.7
 - Quadro Dennis (`painting/dennis`, 3x3, 96x96): o cachorro caramelo GM de toquinha xadrez na neve. Único quadro novo do jogo até a 26.4.1. Falta ver no jogo.

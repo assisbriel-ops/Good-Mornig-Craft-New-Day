@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 24/12: aviso de música (1.21.6) em `proximas/`, com a caixa de som do bloco musical e notinhas pulando. Aprovado; falta ver no jogo.
 - 24/12: ícone do efeito de saturação virou um hambúrguer. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 24/12: ícones de efeito: sorte, invisibilidade, vida extra, regeneração, cegueira, fome, golfinho e veneno retocados à mão pelo Gabriel; fraqueza virou espada quebrada, pressa virou furadeira e tecelagem virou a teia redonda da GM. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 24/12: escadas de arenito, normal e vermelha, com o piso em camadas de areia que correm sem quebra na horizontal, inclusive nas quinas e de cabeça pra baixo (antes cada bloco repetia uma mancha clara). De cabeça pra baixo, a parte de pisar agora é o topo do arenito. Aprovado; falta ver no jogo.
