@@ -1,5 +1,5 @@
 # Golem de cobre refeito, rodada 2: 3 desenhos na cor do bloco de cobre. Uso: python3 golem_novo2.py <repo> <saida>
-import sys,os; AQ=os.path.dirname(os.path.abspath(__file__)); sys.path[:0]=[AQ,AQ+'/../bau']
+import sys,os; AQ=os.path.dirname(os.path.abspath(__file__)); sys.path[:0]=[AQ,AQ+'/../bau',AQ+'/..']
 import golem_ox1 as V; from golem_ox1 import *
 from bau1 import R,med,pix
 import bau1; from gm_tools import _f,_img
