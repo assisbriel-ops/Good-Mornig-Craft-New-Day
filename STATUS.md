@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 24/12: ícone do efeito de saturação virou um hambúrguer. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 24/12: ícones de efeito: sorte, invisibilidade, vida extra, regeneração, cegueira, fome, golfinho e veneno retocados à mão pelo Gabriel; fraqueza virou espada quebrada, pressa virou furadeira e tecelagem virou a teia redonda da GM. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 24/12: escadas de arenito, normal e vermelha, com o piso em camadas de areia que correm sem quebra na horizontal, inclusive nas quinas e de cabeça pra baixo (antes cada bloco repetia uma mancha clara). De cabeça pra baixo, a parte de pisar agora é o topo do arenito. Aprovado; falta ver no jogo.
 - 24/12: quadros reorganizados: moinho no entardecer (`skeleton`) no lugar da trilha na mata, barquinho de perto (`wither`) no lugar do gato na janela. Antigos em `alternativos/`. Aprovado; falta ver no jogo. Floresta densa (`changing`) e trenzinho a vapor (`fighters`) em 4x2, cerâmicas (`sea`) em 2x1. Balão do porquinho (`backyard`), finalizado à mão pelo Gabriel, no lugar da beira do penhasco. Papagaio pirata (`baroque`) e foguete no amanhecer (`earth`, secreto) refeitos. Vão sair quando o substituto ficar pronto: `finding`, `lowmist`, `plant`, `orb`.
