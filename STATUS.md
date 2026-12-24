@@ -3,7 +3,8 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
-- 24/12: armaduras de bebê da 26.1 começaram em `proximas/26.1/`: ferro e ouro prontas, a mesma fantasia do adulto em tamanho bebê. Aprovado; falta ver no jogo.
+- 24/12: aldeõezinhos da 26.1 começaram em `proximas/26.1/`: planície (carequinha de topete) e neve (touca de lã), nariz sem relevo como o dos pais. Aprovado; falta ver no jogo.
+- 24/12: armaduras de bebê da 26.1 começaram em `proximas/26.1/`: ferro, ouro, netherita e diamante prontas, a mesma fantasia do adulto em tamanho bebê. Aprovado; falta ver no jogo.
 - 24/12: ícone do efeito de infestação: mesma lata de lixo, mais sombreada. Antigo em `alternativos/`. Ícones de efeito e de encantamento todos revistos. Aprovado; falta ver no jogo.
 - 24/12: aviso de música (1.21.6) em `proximas/`, com a caixa de som do bloco musical e notinhas pulando. Aprovado; falta ver no jogo.
 - 24/12: ícones de efeito retocados para aparecer nos fundos claro e escuro: escuridão, lentidão, resistência ao fogo, respiração aquática, gosma e supersalto. Mesmos desenhos. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
