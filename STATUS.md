@@ -38,6 +38,7 @@
 - 23/12: baiacu cheio com a barriga clara contínua nas costas e os olhos 1 px mais para o centro. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: cachorros castanho, beagle e cinzento acertados de costas (a capa dá a volta e casa com as laterais). Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 23/12: endermite com relevo, no roxo do enderman e olhos claros. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
+- 24/12: conduíte com a caixa de ouro do lado certo e o coração do mar no miolo, apagado e aceso. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 24/12: raio do guardião (anéis de sonar) e correnteza do conduíte (fitas de vento), que faltavam no pacote. Aprovado; falta ver no jogo.
 - 23/12: presas do invocador (livro que morde) e cuspe da lhama, que faltavam no pacote. Aprovado; falta ver no jogo.
 - 22/12: cavalo esqueleto de pé de novo: pernas em osso vazado ligadas ao corpo pelo ombro e pela anca, costelas alinhadas, rabo de vértebras. Antigo em `alternativos/`. Aprovado com pendência (ver Próximo); falta ver no jogo.
