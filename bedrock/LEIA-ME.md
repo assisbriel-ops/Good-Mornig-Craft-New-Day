@@ -46,3 +46,6 @@ Continua sendo um pacote só (`pacote/`). Cada frente entrega em `interface-bedr
 - Arquivos que várias frentes tocam (`textures/terrain_texture.json`, `item_texture.json`, `flipbook_textures.json`, `blocks.json`, `ui/ui_common.json`): não entregar inteiros. Entregar só as chaves mudadas em `<frente>/juntar/<mesmo caminho>.json`.
 - Não mexer em `.geo.json`, `entity/` nem `render_controllers/` sem necessidade. Se precisar, dizer por quê.
 - Guardar o gerador em `<frente>/montar.py` e a prévia em `previas/`.
+
+## Antes de publicar
+`ferramentas/empacotar.py` confere e monta; `ferramentas/auditar.py` procura no arquivo final o que costuma quebrar (nomes, herança de telas, blocos sem textura). Em 24/12, na 0.5.0: só avisos conhecidos (png e tga juntos existem também no original; tiras de animação mais longas têm entrada no flipbook).
