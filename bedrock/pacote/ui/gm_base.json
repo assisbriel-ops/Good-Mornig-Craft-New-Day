@@ -1,0 +1,103 @@
+{
+  "namespace": "gm",
+  "fundo": {
+    "type": "image",
+    "$gm_fundo|default": "textures/ui/dialog_background_opaque",
+    "texture": "$gm_fundo",
+    "layer": 1
+  },
+  "espacos": {
+    "type": "panel",
+    "controls": [
+      {
+        "cell_image_selected@common.cell_image_selected": {
+          "visible": false,
+          "bindings": [
+            {
+              "binding_name": "#is_selected_slot",
+              "binding_name_override": "#visible",
+              "binding_type": "collection",
+              "binding_collection_name": "$item_collection_name"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "espacos_receita": {
+    "type": "panel",
+    "controls": [
+      {
+        "cell_red@furnace.cell_image_red": {}
+      },
+      {
+        "cell_selected@furnace.cell_image_selected": {}
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "#container_item_background",
+        "binding_type": "collection",
+        "binding_collection_name": "$item_collection_name",
+        "binding_condition": "visible"
+      }
+    ]
+  },
+  "item_inventario@common.grid_item_for_inventory": {
+    "$background_images": "gm.espacos"
+  },
+  "item_barra@common.grid_item_for_hotbar": {
+    "$background_images": "gm.espacos"
+  },
+  "inventario": {
+    "type": "grid",
+    "size": [
+      162,
+      54
+    ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "$gm_inventario_pos|default": [
+      7,
+      83
+    ],
+    "offset": "$gm_inventario_pos",
+    "grid_dimensions": [
+      9,
+      3
+    ],
+    "grid_item_template": "gm.item_inventario",
+    "collection_name": "inventory_items"
+  },
+  "barra": {
+    "type": "grid",
+    "size": [
+      162,
+      18
+    ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "$gm_barra_pos|default": [
+      7,
+      141
+    ],
+    "offset": "$gm_barra_pos",
+    "grid_dimensions": [
+      9,
+      1
+    ],
+    "grid_item_template": "gm.item_barra",
+    "collection_name": "hotbar_items"
+  },
+  "vazio": {
+    "type": "panel"
+  },
+  "livro_trilho": {
+    "type": "image",
+    "texture": "textures/ui/gm/livro/trilho"
+  },
+  "livro_puxador": {
+    "type": "image",
+    "texture": "textures/ui/gm/livro/puxador"
+  }
+}

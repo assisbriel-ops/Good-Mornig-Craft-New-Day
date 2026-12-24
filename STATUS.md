@@ -367,6 +367,7 @@
 - 07/12: rebolo (contêiner) refeito: placa de metal atrás do papel do inventário, rebolo desenhado como o bloco de frente (pedra mais escura e levemente sépia, grão vertical), ">>" do alto-forno e slot quadrado grande. Era a última seta vanilla dos contêineres de metal. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 
 ## 🔨 Em andamento
+- 24/12: **versão Bedrock** em `bedrock/` (fora do download do Java): interface completa (contêineres, livro, HUD, menus, botões, ícones, telas do jogo). Só em simulação, falta ver no jogo. A seguir: celular, blocos, itens e mobs. Como funciona: `bedrock/LEIA-ME.md`; montar o `.mcpack`: `bedrock/ferramentas/empacotar.py`.
 - 06/12: **próximas versões** em `proximas/` (fora do download): 1.21.2 com os 16 sacos coloridos e o saco aberto (natural + 16 cores). Falta o contêiner do saco (3 opções mostradas: folha do inventário, só slots, círculos da barra).
 - 30/11: pacote de teste dos quadros em `testes/pack_quadros_gm.zip` (por cima da GM; 42 nos quadros vanilla).
 - 03/12: **quadros feitos de prints do jogo** (teste): montanha ao sol em 4x2 (`lowmist`), 4x3 (`skeleton`, o moinho foi para `alternativos/`) e 2x2 (`baroque`); cópias em `prototipos/pinturas/`.

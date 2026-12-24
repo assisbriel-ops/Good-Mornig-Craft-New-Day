@@ -1,0 +1,8 @@
+{
+  "namespace": "smoker",
+  "smoker_screen@furnace.furnace_screen": {
+    "$gm_forno_fundo": "textures/ui/gm/defumador/fundo",
+    "$gm_forno_fogo": "textures/ui/gm/defumador/fogo",
+    "$gm_forno_seta": "textures/ui/gm/defumador/seta"
+  }
+}

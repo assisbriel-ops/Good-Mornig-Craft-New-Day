@@ -1,0 +1,24 @@
+{
+  "namespace": "progress",
+  "overworld_loading_background": {
+    "texture": "textures/ui/gm/menu/terra"
+  },
+  "nether_loading_background": {
+    "texture": "textures/ui/gm/menu/netherrack"
+  },
+  "theend_loading_background": {
+    "texture": "textures/ui/gm/menu/pedra_do_fim"
+  },
+  "progress_loading_bars": {
+    "color": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "simple_popup_dialog_base/dialog_background_hollow_3/control": {
+    "texture": "textures/ui/gm/menu/casca_escura",
+    "tiled": true
+  }
+}

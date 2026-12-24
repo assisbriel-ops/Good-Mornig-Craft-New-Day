@@ -1,0 +1,9 @@
+{
+  "namespace": "resource_packs",
+  "black_image": {
+    "texture": "textures/ui/gm/menu/madeira_lisa"
+  },
+  "gray_image": {
+    "texture": "textures/ui/gm/menu/linha_pacote"
+  }
+}

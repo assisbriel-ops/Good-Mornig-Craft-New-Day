@@ -1,0 +1,394 @@
+{
+  "namespace": "enchanting",
+  "gm_faixa_apagada": {
+    "type": "image",
+    "texture": "textures/ui/gm/encantamento/enchantment_slot_disabled"
+  },
+  "gm_faixa_apagada_dica": {
+    "type": "image",
+    "texture": "textures/ui/gm/encantamento/enchantment_slot_disabled",
+    "controls": [
+      {
+        "hover_text@common.hover_text": {
+          "bindings": [
+            {
+              "binding_name": "#hover_text",
+              "binding_collection_name": "#enchant_buttons",
+              "binding_type": "collection"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "gm_faixa": {
+    "type": "image",
+    "texture": "textures/ui/gm/encantamento/enchantment_slot"
+  },
+  "gm_faixa_acesa": {
+    "type": "image",
+    "texture": "textures/ui/gm/encantamento/enchantment_slot_highlighted",
+    "controls": [
+      {
+        "hover_text@common.hover_text": {
+          "bindings": [
+            {
+              "binding_name": "#hover_text",
+              "binding_collection_name": "#enchant_buttons",
+              "binding_type": "collection"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "gm_botao_apagado@enchanting.unselectable_button": {
+    "controls": [
+      {
+        "default@enchanting.gm_faixa_apagada": {}
+      },
+      {
+        "hover@enchanting.gm_faixa_apagada_dica": {}
+      },
+      {
+        "pressed@enchanting.gm_faixa_apagada": {}
+      },
+      {
+        "rune_text@enchanting.fail_runes": {}
+      },
+      {
+        "enchant_cost@enchanting.fail_cost": {}
+      }
+    ]
+  },
+  "gm_botao@enchanting.selectable_button": {
+    "controls": [
+      {
+        "default@enchanting.gm_faixa": {}
+      },
+      {
+        "hover@enchanting.gm_faixa_acesa": {}
+      },
+      {
+        "pressed@enchanting.gm_faixa_acesa": {}
+      },
+      {
+        "rune_text@enchanting.fail_runes": {}
+      },
+      {
+        "enchant_cost@enchanting.success_cost": {}
+      }
+    ]
+  },
+  "gm_linha": {
+    "type": "panel",
+    "size": [
+      108,
+      19
+    ],
+    "layer": 7,
+    "controls": [
+      {
+        "gm_vazia@enchanting.gm_faixa_apagada": {}
+      },
+      {
+        "gm_apagado@enchanting.gm_botao_apagado": {}
+      },
+      {
+        "gm_aceso@enchanting.gm_botao": {}
+      }
+    ]
+  },
+  "gm_topo": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "controls": [
+      {
+        "gm_titulo@enchanting.enchanting_label": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            12,
+            5
+          ]
+        }
+      },
+      {
+        "gm_item@common.container_item": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            14,
+            46
+          ],
+          "$item_collection_name": "enchanting_input_items",
+          "$background_images": "gm.espacos"
+        }
+      },
+      {
+        "gm_lapis@common.container_item": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            34,
+            46
+          ],
+          "$item_collection_name": "enchanting_lapis_items",
+          "$background_images": "gm.espacos",
+          "$focus_id_binding_type": "none",
+          "$focus_id": "enchanting_lapis"
+        }
+      },
+      {
+        "gm_faixas": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            60,
+            14
+          ],
+          "size": [
+            108,
+            57
+          ],
+          "type": "grid",
+          "layer": 2,
+          "collection_name": "#enchant_buttons",
+          "grid_dimensions": [
+            1,
+            3
+          ],
+          "grid_item_template": "enchanting.gm_linha"
+        }
+      },
+      {
+        "gm_niveis": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            60,
+            14
+          ],
+          "size": [
+            108,
+            57
+          ],
+          "type": "grid",
+          "layer": 10,
+          "collection_name": "#enchant_buttons",
+          "grid_dimensions": [
+            1,
+            3
+          ],
+          "controls": [
+            {
+              "gm_nivel_1@enchanting.dust_template": {
+                "grid_position": [
+                  0,
+                  0
+                ],
+                "$texture_selectable": "textures/ui/gm/encantamento/level_1",
+                "$texture_unselectable": "textures/ui/gm/encantamento/level_1_disabled",
+                "controls": [
+                  {
+                    "dust_image_selectable@enchanting.dust_image_selectable": {
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        1,
+                        1
+                      ],
+                      "size": [
+                        16,
+                        16
+                      ]
+                    }
+                  },
+                  {
+                    "dust_image_unselectable@enchanting.dust_image_unselectable": {
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        1,
+                        1
+                      ],
+                      "size": [
+                        16,
+                        16
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "gm_nivel_2@enchanting.dust_template": {
+                "grid_position": [
+                  0,
+                  1
+                ],
+                "$texture_selectable": "textures/ui/gm/encantamento/level_2",
+                "$texture_unselectable": "textures/ui/gm/encantamento/level_2_disabled",
+                "controls": [
+                  {
+                    "dust_image_selectable@enchanting.dust_image_selectable": {
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        1,
+                        1
+                      ],
+                      "size": [
+                        16,
+                        16
+                      ]
+                    }
+                  },
+                  {
+                    "dust_image_unselectable@enchanting.dust_image_unselectable": {
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        1,
+                        1
+                      ],
+                      "size": [
+                        16,
+                        16
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "gm_nivel_3@enchanting.dust_template": {
+                "grid_position": [
+                  0,
+                  2
+                ],
+                "$texture_selectable": "textures/ui/gm/encantamento/level_3",
+                "$texture_unselectable": "textures/ui/gm/encantamento/level_3_disabled",
+                "controls": [
+                  {
+                    "dust_image_selectable@enchanting.dust_image_selectable": {
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        1,
+                        1
+                      ],
+                      "size": [
+                        16,
+                        16
+                      ]
+                    }
+                  },
+                  {
+                    "dust_image_unselectable@enchanting.dust_image_unselectable": {
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        1,
+                        1
+                      ],
+                      "size": [
+                        16,
+                        16
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "gm_livro": {
+    "type": "panel",
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "offset": [
+      13,
+      10
+    ],
+    "size": [
+      40,
+      40
+    ],
+    "controls": [
+      {
+        "enchanting_book": {
+          "type": "custom",
+          "renderer": "enchanting_book_renderer",
+          "layer": 13,
+          "animation_reset_name": "screen_animation_reset",
+          "anims": [
+            "@common.screen_exit_size_animation_push",
+            "@common.screen_exit_size_animation_pop",
+            "@common.screen_entrance_size_animation_push",
+            "@common.screen_entrance_size_animation_pop"
+          ],
+          "bindings": [
+            {
+              "binding_name": "#open",
+              "binding_type": "global"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "enchanting_panel/root_panel/common_panel": {
+    "$dialog_background": "gm.fundo",
+    "$gm_fundo": "textures/ui/gm/encantamento/fundo"
+  },
+  "enchanting_panel/root_panel/enchanting_screen_inventory/enchanting_panel_top_half": {
+    "ignored": true
+  },
+  "enchanting_panel/root_panel/enchanting_screen_inventory/inventory_panel_bottom_half_with_label": {
+    "ignored": true
+  },
+  "enchanting_panel/root_panel/enchanting_screen_inventory/hotbar_grid": {
+    "ignored": true
+  },
+  "enchanting_panel/root_panel/enchanting_screen_inventory": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_back",
+        "value": [
+          {
+            "gm_topo@enchanting.gm_topo": {}
+          },
+          {
+            "gm_livro@enchanting.gm_livro": {}
+          },
+          {
+            "gm_rotulo_inventario@common.section_heading_label": {
+              "anchor_from": "top_left",
+              "anchor_to": "top_left",
+              "offset": [
+                8,
+                72
+              ],
+              "layer": 2,
+              "text": "container.inventory"
+            }
+          },
+          {
+            "gm_inventario@gm.inventario": {}
+          },
+          {
+            "gm_barra@gm.barra": {}
+          }
+        ]
+      }
+    ]
+  }
+}

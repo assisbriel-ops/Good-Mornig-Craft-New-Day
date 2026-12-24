@@ -1,0 +1,171 @@
+{
+  "namespace": "common_buttons",
+  "new_ui_binding_button_label": {
+    "$gm_sombra|default": false,
+    "shadow": "$gm_sombra"
+  },
+  "light_text_button": {
+    "$default_text_color|default": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "$hover_text_color|default": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$pressed_text_color|default": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$locked_text_color|default": [
+      0.88,
+      0.88,
+      0.88
+    ]
+  },
+  "light_text_button/default": {
+    "$border_visible": false,
+    "$gm_sombra": true
+  },
+  "light_text_button/hover": {
+    "$border_visible": false,
+    "$secondary_text_color": [
+      0.169,
+      0.125,
+      0.125
+    ]
+  },
+  "light_text_button/pressed": {
+    "$border_visible": false,
+    "$secondary_text_color": [
+      0.169,
+      0.125,
+      0.125
+    ]
+  },
+  "light_text_button/locked": {
+    "$border_visible": false,
+    "$gm_sombra": true
+  },
+  "light_content_button": {
+    "$default_text_color|default": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "light_content_button/default": {
+    "$glyph_color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "$border_visible": false
+  },
+  "light_content_button/hover": {
+    "$text_color": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$secondary_text_color": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$glyph_color": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$border_visible": false
+  },
+  "light_content_button/pressed": {
+    "$text_color": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$secondary_text_color": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$glyph_color": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$border_visible": false
+  },
+  "light_content_button/locked": {
+    "$text_color": [
+      0.88,
+      0.88,
+      0.88
+    ],
+    "$border_visible": false
+  },
+  "light_content_button_control_content": {
+    "$default_text_color|default": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "light_content_button_control_content/default": {
+    "$glyph_color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "$border_visible": false
+  },
+  "light_content_button_control_content/hover": {
+    "$text_color": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$secondary_text_color": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$glyph_color": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$border_visible": false
+  },
+  "light_content_button_control_content/pressed": {
+    "$text_color": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$secondary_text_color": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$glyph_color": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$border_visible": false
+  },
+  "light_content_button_control_content/locked": {
+    "$text_color": [
+      0.88,
+      0.88,
+      0.88
+    ],
+    "$border_visible": false
+  }
+}

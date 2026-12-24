@@ -1,0 +1,22 @@
+{
+  "namespace": "common",
+  "dialog_background_hollow_common": {
+    "$dialog_background_texture|default": "textures/ui/gm/menu/casca_escura"
+  },
+  "dialog_background_hollow_common/control": {
+    "tiled": true
+  },
+  "storage_bar": {
+    "primary_color": [
+      0.251,
+      0.388,
+      0.69,
+      1.0
+    ],
+    "full_storage_color": [
+      0.592,
+      0.212,
+      0.2
+    ]
+  }
+}

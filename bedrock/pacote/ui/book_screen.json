@@ -1,0 +1,41 @@
+{
+  "namespace": "book",
+  "book_background": {
+    "texture": "textures/ui/gm/livro_aberto/paginas"
+  },
+  "book_spine_image": {
+    "ignored": true
+  },
+  "page_crease_left_image": {
+    "ignored": true
+  },
+  "page_crease_right_image": {
+    "ignored": true
+  },
+  "page_edge_left_image": {
+    "ignored": true
+  },
+  "page_edge_right_image": {
+    "ignored": true
+  },
+  "page_number_label": {
+    "color": [
+      0.518,
+      0.361,
+      0.235
+    ]
+  },
+  "close_button_default": {
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "cover_and_buttons_panel/cover_panel": {
+    "$book_background_image": "textures/ui/gm/livro_aberto/capa"
+  },
+  "pick_panel": {
+    "texture": "textures/ui/gm/livro_aberto/moldura"
+  }
+}

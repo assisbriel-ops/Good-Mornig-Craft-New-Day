@@ -1,0 +1,196 @@
+{
+  "namespace": "anvil",
+  "gm_campo": {
+    "type": "image",
+    "texture": "textures/ui/gm/bigorna/text_field"
+  },
+  "gm_topo": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "controls": [
+      {
+        "gm_titulo@anvil.generic_label": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            60,
+            7
+          ],
+          "text": "container.repair"
+        }
+      },
+      {
+        "gm_nome@anvil.text_edit_control": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            59,
+            20
+          ],
+          "size": [
+            110,
+            16
+          ],
+          "$text_background_default": "anvil.gm_campo",
+          "$text_background_hover": "anvil.gm_campo"
+        }
+      },
+      {
+        "gm_entrada@common.container_item": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            26,
+            46
+          ],
+          "$item_collection_name": "anvil_input_items",
+          "$background_images": "gm.espacos",
+          "$focus_id_binding_type": "none",
+          "$focus_id": "anvil_input",
+          "$focus_override_right_binding_type": "none",
+          "$focus_override_right": "anvil_material"
+        }
+      },
+      {
+        "gm_material@common.container_item": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            75,
+            46
+          ],
+          "$item_collection_name": "anvil_material_items",
+          "$background_images": "gm.espacos",
+          "$focus_id_binding_type": "none",
+          "$focus_id": "anvil_material",
+          "$focus_override_left_binding_type": "none",
+          "$focus_override_left": "anvil_input",
+          "$focus_override_right_binding_type": "none",
+          "$focus_override_right": "anvil_result"
+        }
+      },
+      {
+        "gm_resultado@common.container_item": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            133,
+            46
+          ],
+          "$item_collection_name": "anvil_result_items",
+          "$background_images": "gm.espacos",
+          "$button_ref": "anvil.anvil_output_slot_button",
+          "$focus_id_binding_type": "none",
+          "$focus_id": "anvil_result",
+          "$focus_override_left_binding_type": "none",
+          "$focus_override_left": "anvil_material"
+        }
+      },
+      {
+        "gm_erro@anvil.cross_out_icon": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            99,
+            45
+          ],
+          "size": [
+            28,
+            21
+          ],
+          "layer": 2,
+          "texture": "textures/ui/gm/bigorna/error"
+        }
+      },
+      {
+        "gm_custo_falta@anvil.cost_label": {
+          "color": "$anvil_cost_fail_text_color",
+          "anchor_from": "bottom_right",
+          "anchor_to": "bottom_right",
+          "offset": [
+            -9,
+            -88
+          ],
+          "bindings": [
+            {
+              "binding_name": "#cost_text",
+              "binding_name_override": "#text"
+            },
+            {
+              "binding_name": "#cost_text_red",
+              "binding_name_override": "#visible"
+            }
+          ]
+        }
+      },
+      {
+        "gm_custo_ok@anvil.cost_label": {
+          "color": "$anvil_cost_success_text_color",
+          "anchor_from": "bottom_right",
+          "anchor_to": "bottom_right",
+          "offset": [
+            -9,
+            -88
+          ],
+          "bindings": [
+            {
+              "binding_name": "#cost_text",
+              "binding_name_override": "#text"
+            },
+            {
+              "binding_name": "#cost_text_green",
+              "binding_name_override": "#visible"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "anvil_panel/root_panel/common_panel": {
+    "$dialog_background": "gm.fundo",
+    "$gm_fundo": "textures/ui/gm/bigorna/fundo"
+  },
+  "anvil_panel/root_panel/anvil_screen_inventory/top_half_panel": {
+    "ignored": true
+  },
+  "anvil_panel/root_panel/anvil_screen_inventory/inventory_panel_bottom_half_with_label": {
+    "ignored": true
+  },
+  "anvil_panel/root_panel/anvil_screen_inventory/hotbar_grid": {
+    "ignored": true
+  },
+  "anvil_panel/root_panel/anvil_screen_inventory": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_back",
+        "value": [
+          {
+            "gm_topo@anvil.gm_topo": {}
+          },
+          {
+            "gm_rotulo_inventario@common.section_heading_label": {
+              "anchor_from": "top_left",
+              "anchor_to": "top_left",
+              "offset": [
+                8,
+                72
+              ],
+              "layer": 2,
+              "text": "container.inventory"
+            }
+          },
+          {
+            "gm_inventario@gm.inventario": {}
+          },
+          {
+            "gm_barra@gm.barra": {}
+          }
+        ]
+      }
+    ]
+  }
+}

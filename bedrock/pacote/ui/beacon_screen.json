@@ -1,0 +1,441 @@
+{
+  "namespace": "beacon",
+  "gm_solto": {
+    "type": "image",
+    "texture": "textures/ui/gm/farol/button"
+  },
+  "gm_solto_dica": {
+    "type": "image",
+    "texture": "textures/ui/gm/farol/button_highlighted",
+    "controls": [
+      {
+        "hover_text@beacon.hover_text": {}
+      }
+    ]
+  },
+  "gm_escolhido": {
+    "type": "image",
+    "texture": "textures/ui/gm/farol/button_selected"
+  },
+  "gm_escolhido_dica": {
+    "type": "image",
+    "texture": "textures/ui/gm/farol/button_selected",
+    "controls": [
+      {
+        "hover_text@beacon.hover_text": {}
+      }
+    ]
+  },
+  "gm_preso": {
+    "type": "image",
+    "texture": "textures/ui/gm/farol/button_disabled"
+  },
+  "gm_preso_dica": {
+    "type": "image",
+    "texture": "textures/ui/gm/farol/button_disabled",
+    "controls": [
+      {
+        "hover_text@beacon.hover_text": {}
+      }
+    ]
+  },
+  "gm_alavanca_botao@beacon.toggle_button": {
+    "$unchecked_control": "beacon.gm_solto",
+    "$checked_control": "beacon.gm_escolhido",
+    "$unchecked_hover_control": "beacon.gm_solto_dica",
+    "$checked_hover_control": "beacon.gm_escolhido_dica",
+    "$unchecked_locked_control": "beacon.gm_preso",
+    "$checked_locked_control": "beacon.gm_preso",
+    "$unchecked_locked_hover_control": "beacon.gm_preso_dica",
+    "$checked_locked_hover_control": "beacon.gm_preso_dica"
+  },
+  "gm_alavanca@beacon.toggle_template": {
+    "controls": [
+      {
+        "toggle_button@beacon.gm_alavanca_botao": {}
+      },
+      {
+        "$image_control@$image_control": {}
+      }
+    ]
+  },
+  "gm_segundo_efeito@beacon.image_template": {
+    "controls": [
+      {
+        "gm_speed_2@beacon.speed_secondary": {
+          "$image_texture": "textures/ui/gm/farol/speed"
+        }
+      },
+      {
+        "gm_haste_2@beacon.haste_secondary": {
+          "$image_texture": "textures/ui/gm/farol/haste"
+        }
+      },
+      {
+        "gm_resist_2@beacon.resist_secondary": {
+          "$image_texture": "textures/ui/gm/farol/resistance"
+        }
+      },
+      {
+        "gm_jump_2@beacon.jump_secondary": {
+          "$image_texture": "textures/ui/gm/farol/jump_boost"
+        }
+      },
+      {
+        "gm_strength_2@beacon.strength_secondary": {
+          "$image_texture": "textures/ui/gm/farol/strength"
+        }
+      }
+    ]
+  },
+  "gm_botao@beacon.toggle_template": {
+    "controls": [
+      {
+        "active_button@beacon.active_button": {
+          "controls": [
+            {
+              "default": {
+                "type": "image",
+                "texture": "textures/ui/gm/farol/button"
+              }
+            },
+            {
+              "hover": {
+                "type": "image",
+                "texture": "textures/ui/gm/farol/button_highlighted",
+                "controls": [
+                  {
+                    "hover_text@beacon.hover_text": {}
+                  }
+                ]
+              }
+            },
+            {
+              "pressed": {
+                "type": "image",
+                "texture": "textures/ui/gm/farol/button_selected"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "inactive_button@beacon.inactive_button": {
+          "controls": [
+            {
+              "default": {
+                "type": "image",
+                "texture": "textures/ui/gm/farol/button_disabled"
+              }
+            },
+            {
+              "hover": {
+                "type": "image",
+                "texture": "textures/ui/gm/farol/button_disabled",
+                "controls": [
+                  {
+                    "hover_text@beacon.hover_text": {}
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "image_template@beacon.image_template": {}
+      }
+    ]
+  },
+  "gm_topo": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "layer": 2,
+    "controls": [
+      {
+        "gm_primario@beacon.beacon_label": {
+          "text": "tile.beacon.primary",
+          "offset": [
+            -53,
+            10
+          ],
+          "layer": 2
+        }
+      },
+      {
+        "gm_secundario@beacon.beacon_label": {
+          "text": "tile.beacon.secondary",
+          "offset": [
+            54,
+            10
+          ],
+          "layer": 2
+        }
+      },
+      {
+        "gm_speed@beacon.panel_template": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            53,
+            22
+          ],
+          "$button_name": "speed",
+          "$button_control": "beacon.gm_alavanca",
+          "$image_texture": "textures/ui/gm/farol/speed"
+        }
+      },
+      {
+        "gm_haste@beacon.panel_template": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            77,
+            22
+          ],
+          "$button_name": "haste",
+          "$button_control": "beacon.gm_alavanca",
+          "$image_texture": "textures/ui/gm/farol/haste"
+        }
+      },
+      {
+        "gm_resist@beacon.panel_template": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            53,
+            47
+          ],
+          "$button_name": "resist",
+          "$button_control": "beacon.gm_alavanca",
+          "$image_texture": "textures/ui/gm/farol/resistance"
+        }
+      },
+      {
+        "gm_jump@beacon.panel_template": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            77,
+            47
+          ],
+          "$button_name": "jump",
+          "$button_control": "beacon.gm_alavanca",
+          "$image_texture": "textures/ui/gm/farol/jump_boost"
+        }
+      },
+      {
+        "gm_strength@beacon.panel_template": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            65,
+            72
+          ],
+          "$button_name": "strength",
+          "$button_control": "beacon.gm_alavanca",
+          "$image_texture": "textures/ui/gm/farol/strength"
+        }
+      },
+      {
+        "gm_regen@beacon.panel_template": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            144,
+            47
+          ],
+          "$button_name": "regen",
+          "$button_control": "beacon.gm_alavanca",
+          "$image_texture": "textures/ui/gm/farol/regeneration"
+        }
+      },
+      {
+        "gm_extra@beacon.panel_template": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            168,
+            47
+          ],
+          "$button_name": "extra",
+          "$button_control": "beacon.gm_alavanca",
+          "$image_control": "beacon.gm_segundo_efeito"
+        }
+      },
+      {
+        "gm_confirm@beacon.panel_template": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            164,
+            107
+          ],
+          "$button_name": "confirm",
+          "$image_texture": "textures/ui/gm/farol/confirm",
+          "$button_control": "beacon.gm_botao"
+        }
+      },
+      {
+        "gm_cancel@beacon.panel_template": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            190,
+            107
+          ],
+          "$button_name": "cancel",
+          "$image_texture": "textures/ui/gm/farol/cancel",
+          "$button_control": "beacon.gm_botao"
+        }
+      },
+      {
+        "gm_pagamento@common.container_item": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            135,
+            109
+          ],
+          "$item_collection_name": "beacon_payment_items",
+          "$background_images": "gm.espacos"
+        }
+      },
+      {
+        "gm_aceitos": {
+          "type": "panel",
+          "size": [
+            "100%",
+            "100%"
+          ],
+          "layer": 1,
+          "controls": [
+            {
+              "gm_netherite@beacon.item_renderer": {
+                "offset": [
+                  20,
+                  109
+                ],
+                "property_bag": {
+                  "#item_id_aux": 48627712
+                },
+                "bindings": [
+                  {
+                    "binding_name": "#supports_netherite",
+                    "binding_name_override": "#visible"
+                  }
+                ]
+              }
+            },
+            {
+              "gm_emerald@beacon.item_renderer": {
+                "offset": [
+                  41,
+                  109
+                ],
+                "property_bag": {
+                  "#item_id_aux": 25427968
+                }
+              }
+            },
+            {
+              "gm_diamond@beacon.item_renderer": {
+                "offset": [
+                  63,
+                  109
+                ],
+                "property_bag": {
+                  "#item_id_aux": 17301504
+                }
+              }
+            },
+            {
+              "gm_gold@beacon.item_renderer": {
+                "offset": [
+                  86,
+                  109
+                ],
+                "property_bag": {
+                  "#item_id_aux": 17432576
+                }
+              }
+            },
+            {
+              "gm_iron@beacon.item_renderer": {
+                "offset": [
+                  108,
+                  109
+                ],
+                "property_bag": {
+                  "#item_id_aux": 17367040
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "beacon_panel/root_panel": {
+    "size": [
+      230,
+      219
+    ]
+  },
+  "beacon_panel/root_panel/common_panel": {
+    "$dialog_background": "gm.fundo",
+    "$gm_fundo": "textures/ui/gm/farol/fundo",
+    "$close_button_offset": [
+      -7,
+      17
+    ]
+  },
+  "beacon_panel/root_panel/beacon_inventory/beacon_inner_panel": {
+    "ignored": true
+  },
+  "beacon_panel/root_panel/beacon_inventory/payment_panel": {
+    "ignored": true
+  },
+  "beacon_panel/root_panel/beacon_inventory/inventory_panel_bottom_half": {
+    "ignored": true
+  },
+  "beacon_panel/root_panel/beacon_inventory/hotbar_grid_template": {
+    "ignored": true
+  },
+  "beacon_panel/root_panel/beacon_inventory": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_back",
+        "value": [
+          {
+            "gm_topo@beacon.gm_topo": {}
+          },
+          {
+            "gm_inventario@gm.inventario": {
+              "layer": 2,
+              "$gm_inventario_pos": [
+                35,
+                136
+              ],
+              "$button_ref": "beacon.inventory_slot_button"
+            }
+          },
+          {
+            "gm_barra@gm.barra": {
+              "layer": 2,
+              "$gm_barra_pos": [
+                35,
+                194
+              ],
+              "$button_ref": "beacon.hotbar_slot_button"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "namespace": "common_dialogs",
+  "dialog_background_hollow_common": {
+    "$dialog_background_texture|default": "textures/ui/gm/menu/casca_escura"
+  },
+  "dialog_background_hollow_common/control": {
+    "tiled": true
+  }
+}

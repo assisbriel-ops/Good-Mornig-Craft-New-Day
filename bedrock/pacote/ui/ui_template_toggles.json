@@ -1,0 +1,91 @@
+{
+  "namespace": "common_toggles",
+  "light_template_toggle": {
+    "$default_text_color|default": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "$hover_text_color|default": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$default_checked_text_color|default": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$hover_checked_text_color|default": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$default_glyph_color|default": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "$hover_glyph_color|default": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$default_checked_glyph_color|default": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$hover_checked_glyph_color|default": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$default_border_visible|default": false,
+    "$hover_border_visible|default": false
+  },
+  "light_ui_toggle_collection": {
+    "$default_text_color|default": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "$hover_text_color|default": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$default_checked_text_color|default": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$hover_checked_text_color|default": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$default_glyph_color|default": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "$hover_glyph_color|default": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$default_checked_glyph_color|default": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$hover_checked_glyph_color|default": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$default_border_visible|default": false,
+    "$hover_border_visible|default": false
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "namespace": "mob_effect",
+  "effect_background/default_background": {
+    "texture": "textures/ui/gm/efeitos/faixa"
+  },
+  "effect_background/ambient_background": {
+    "texture": "textures/ui/gm/efeitos/faixa_ambiente"
+  },
+  "main_background": {
+    "texture": "textures/ui/gm/efeitos/painel"
+  },
+  "button_background": {
+    "texture": "textures/ui/gm/efeitos/aba"
+  },
+  "effect_name": {
+    "offset": [
+      34,
+      6
+    ]
+  },
+  "effect_timer": {
+    "offset": [
+      34,
+      -6
+    ],
+    "color": [
+      0.93,
+      0.88,
+      0.8
+    ]
+  },
+  "effect_icon": {
+    "size": [
+      18,
+      18
+    ],
+    "offset": [
+      -105,
+      0
+    ]
+  },
+  "mob_effect_grid_item": {
+    "size": [
+      240,
+      32
+    ]
+  }
+}

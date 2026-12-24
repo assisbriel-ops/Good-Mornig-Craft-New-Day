@@ -1,0 +1,269 @@
+{
+  "namespace": "loom",
+  "right_panel/common_panel": {
+    "$dialog_background": "gm.fundo",
+    "$gm_fundo": "textures/ui/gm/tear/fundo"
+  },
+  "right_panel/loom_screen_inventory/inventory_panel_bottom_half_with_label": {
+    "ignored": true
+  },
+  "right_panel/loom_screen_inventory/hotbar_grid": {
+    "ignored": true
+  },
+  "right_panel/loom_screen_inventory": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_back",
+        "value": [
+          {
+            "gm_padroes@loom.scroll_panel": {
+              "anchor_from": "top_left",
+              "anchor_to": "top_left",
+              "offset": [
+                60,
+                13
+              ],
+              "size": [
+                71,
+                56
+              ],
+              "layer": 3
+            }
+          },
+          {
+            "gm_inventario@gm.inventario": {}
+          },
+          {
+            "gm_barra@gm.barra": {}
+          }
+        ]
+      }
+    ]
+  },
+  "loom_label": {
+    "ignored": true
+  },
+  "screen_stack_panel/pattern_book_panel": {
+    "ignored": true
+  },
+  "screen_stack_panel/center_fold": {
+    "ignored": true
+  },
+  "gm_botao_rolagem": {
+    "type": "panel",
+    "controls": [
+      {
+        "botao": {
+          "type": "image",
+          "texture": "textures/ui/gm/tear/rolagem",
+          "size": [
+            12,
+            15
+          ],
+          "layer": 4
+        }
+      }
+    ]
+  },
+  "gm_opcao": {
+    "type": "panel",
+    "controls": [
+      {
+        "normal": {
+          "type": "image",
+          "texture": "textures/ui/gm/tear/opcao",
+          "layer": 1
+        }
+      },
+      {
+        "escolhida": {
+          "type": "image",
+          "texture": "textures/ui/gm/tear/opcao_escolhida",
+          "layer": 2,
+          "visible": false,
+          "bindings": [
+            {
+              "binding_name": "#pattern_cell_background_texture",
+              "binding_name_override": "#gm_estado",
+              "binding_type": "collection",
+              "binding_collection_name": "$collection_name",
+              "binding_condition": "always"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "((#gm_estado = 'textures/ui/cell_image_invert') or (#gm_estado = 'textures/ui/cell_image_selected') or (#gm_estado = 'textures/ui/cell_image_darkgrey') or (#gm_estado = 'textures/ui/recipe_book_touch_cell_selected') or (#gm_estado = 'textures/ui/recipe_book_dark_button_pressed'))",
+              "target_property_name": "#visible"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "highlight_slot_panel/highlight": {
+    "texture": "textures/ui/gm/tear/opcao_mouse",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "alpha": 1.0
+  },
+  "highlight_slot_panel/white_border": {
+    "ignored": true
+  },
+  "scroll_grid_panel": {
+    "size": [
+      "100%",
+      "100%c"
+    ]
+  },
+  "scroll_panel": {
+    "$scroll_background_image_control": "gm.vazio",
+    "$show_background": false,
+    "$scroll_track_image_control": "gm.vazio",
+    "$scroll_box_mouse_image_control": "loom.gm_botao_rolagem",
+    "$scroll_box_touch_image_control": "loom.gm_botao_rolagem",
+    "$scroll_bar_left_padding_size": [
+      2,
+      0
+    ],
+    "$scroll_size": [
+      12,
+      "100%"
+    ],
+    "$scroll_size_touch": [
+      12,
+      "100%"
+    ],
+    "$scroll_box_size": [
+      "100%",
+      "100%"
+    ],
+    "$scroll_view_port_size": [
+      "100%",
+      "100%"
+    ],
+    "$scroll_view_port_offset": [
+      0,
+      0
+    ],
+    "$scrolling_pane_size_touch": [
+      "100%",
+      "100%"
+    ],
+    "$scroll_view_port_size_touch": [
+      57,
+      "100%"
+    ],
+    "$scroll_view_port_offset_touch": [
+      0,
+      0
+    ]
+  },
+  "pattern_button": {
+    "size": [
+      14,
+      14
+    ],
+    "$background_images|default": "loom.gm_opcao"
+  },
+  "banner_pattern": {
+    "size": [
+      5,
+      10
+    ]
+  },
+  "top_half_panel": {
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "offset": [
+      0,
+      0
+    ],
+    "size": [
+      176,
+      166
+    ]
+  },
+  "top_half_stack_panel": {
+    "type": "panel",
+    "size": [
+      176,
+      166
+    ],
+    "controls": [
+      {
+        "input_item_slot@loom.input_item_slot": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            12,
+            25
+          ]
+        }
+      },
+      {
+        "dye_item_slot@loom.dye_item_slot": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            32,
+            25
+          ]
+        }
+      },
+      {
+        "material_item_slot@loom.material_item_slot": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            22,
+            44
+          ]
+        }
+      },
+      {
+        "result_item_slot@loom.result_item_slot": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            142,
+            56
+          ]
+        }
+      },
+      {
+        "result_banner_renderer@loom.result_banner_renderer": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            141,
+            8
+          ],
+          "layer": 2
+        }
+      }
+    ]
+  },
+  "input_item_slot": {
+    "$background_images": "gm.espacos"
+  },
+  "dye_item_slot": {
+    "$background_images": "gm.espacos"
+  },
+  "material_item_slot": {
+    "$background_images": "gm.espacos"
+  },
+  "result_item_slot": {
+    "$background_images": "gm.espacos"
+  },
+  "banner_empty_image": {
+    "texture": "textures/ui/gm/tear/estandarte"
+  },
+  "dye_empty_image": {
+    "texture": "textures/ui/gm/tear/tinta"
+  },
+  "pattern_item_empty_image": {
+    "texture": "textures/ui/gm/tear/molde"
+  }
+}

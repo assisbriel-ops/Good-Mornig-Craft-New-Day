@@ -1,0 +1,82 @@
+{
+  "namespace": "toast_screen",
+  "popup": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_after",
+        "control_name": "background",
+        "value": [
+          {
+            "gm_madeira": {
+              "type": "image",
+              "texture": "textures/ui/gm/avisos/conquista",
+              "size": [
+                "100%",
+                "100%"
+              ],
+              "layer": 1,
+              "anims": "$alpha_anims",
+              "bindings": [
+                {
+                  "binding_name": "#is_achievement",
+                  "binding_name_override": "#visible"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "text_stack_panel/subtitle/subtext_offset/subtext": {
+    "color": [
+      0.93,
+      0.88,
+      0.8
+    ]
+  },
+  "recipe_unlocked_icon/item_renderer": {
+    "layer": 2,
+    "controls": [
+      {
+        "gm_circulo": {
+          "type": "image",
+          "texture": "textures/ui/gm/avisos/circulo",
+          "size": [
+            24,
+            24
+          ],
+          "layer": -1
+        }
+      }
+    ]
+  },
+  "recipe_unlocked_popup": {
+    "texture": "textures/ui/gm/avisos/receita"
+  },
+  "recipe_unlocked_popup/input_panel/label_panel/panel/label_panel/label": {
+    "color": [
+      0.29,
+      0.2,
+      0.14
+    ]
+  },
+  "recipe_unlocked_popup/input_panel/label_panel/panel/label_panel/title": {
+    "color": [
+      0.45,
+      0.34,
+      0.25
+    ]
+  },
+  "recipe_unlocked_pocket_popup": {
+    "texture": "textures/ui/gm/avisos/receita"
+  },
+  "recipe_unlocked_pocket_popup/input_panel/label_panel/label_panel/label": {
+    "color": [
+      0.29,
+      0.2,
+      0.14
+    ]
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "namespace": "brewing_stand",
+  "gm_topo": {
+    "type": "panel",
+    "size": [
+      "100%",
+      "100%"
+    ],
+    "controls": [
+      {
+        "gm_titulo@brewing_stand.brewing_label": {
+          "offset": [
+            0,
+            5
+          ]
+        }
+      },
+      {
+        "gm_combustivel@common.container_item": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            16,
+            16
+          ],
+          "$item_collection_name": "brewing_fuel_item",
+          "$background_images": "gm.espacos",
+          "$focus_id_binding_type": "none",
+          "$focus_id": "brewing_fuel",
+          "$focus_override_right_binding_type": "none",
+          "$focus_override_right": "brewing_input_item0"
+        }
+      },
+      {
+        "gm_ingrediente@common.container_item": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            78,
+            16
+          ],
+          "$item_collection_name": "brewing_input_item",
+          "$background_images": "gm.espacos",
+          "$focus_override_left_binding_type": "none",
+          "$focus_override_left": "brewing_fuel"
+        }
+      },
+      {
+        "gm_garrafas": {
+          "type": "grid",
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            55,
+            50
+          ],
+          "size": [
+            54,
+            18
+          ],
+          "grid_dimensions": [
+            3,
+            1
+          ],
+          "collection_name": "brewing_result_items",
+          "controls": [
+            {
+              "gm_garrafa_0": {
+                "type": "panel",
+                "grid_position": [
+                  0,
+                  0
+                ],
+                "controls": [
+                  {
+                    "gm_garrafa_item_0@common.container_item": {
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        0,
+                        0
+                      ],
+                      "$item_collection_name": "brewing_result_items",
+                      "$background_images": "gm.espacos",
+                      "$focus_override_left_binding_type": "none",
+                      "$focus_override_left": "brewing_fuel"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "gm_garrafa_1": {
+                "type": "panel",
+                "grid_position": [
+                  1,
+                  0
+                ],
+                "controls": [
+                  {
+                    "gm_garrafa_item_1@common.container_item": {
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        5,
+                        7
+                      ],
+                      "$item_collection_name": "brewing_result_items",
+                      "$background_images": "gm.espacos"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "gm_garrafa_2": {
+                "type": "panel",
+                "grid_position": [
+                  2,
+                  0
+                ],
+                "controls": [
+                  {
+                    "gm_garrafa_item_2@common.container_item": {
+                      "anchor_from": "top_left",
+                      "anchor_to": "top_left",
+                      "offset": [
+                        10,
+                        0
+                      ],
+                      "$item_collection_name": "brewing_result_items",
+                      "$background_images": "gm.espacos"
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "gm_seta@brewing_stand.brewing_arrow_full_image": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            97,
+            16
+          ],
+          "size": [
+            9,
+            28
+          ],
+          "texture": "textures/ui/gm/pocoes/brew_progress"
+        }
+      },
+      {
+        "gm_bolhas@brewing_stand.bubbles_full_image": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            63,
+            14
+          ],
+          "size": [
+            12,
+            29
+          ],
+          "texture": "textures/ui/gm/pocoes/bubbles"
+        }
+      },
+      {
+        "gm_fogo@brewing_stand.brewing_fuel_bar_full_image": {
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "offset": [
+            60,
+            44
+          ],
+          "size": [
+            18,
+            4
+          ],
+          "texture": "textures/ui/gm/pocoes/fuel_length"
+        }
+      }
+    ]
+  },
+  "brewing_stand_panel/root_panel/common_panel": {
+    "$dialog_background": "gm.fundo",
+    "$gm_fundo": "textures/ui/gm/pocoes/fundo"
+  },
+  "brewing_stand_panel/root_panel/furnace_screen_inventory/brewing_panel_top_half": {
+    "ignored": true
+  },
+  "brewing_stand_panel/root_panel/furnace_screen_inventory/inventory_panel_bottom_half_with_label": {
+    "ignored": true
+  },
+  "brewing_stand_panel/root_panel/furnace_screen_inventory/hotbar_grid": {
+    "ignored": true
+  },
+  "brewing_stand_panel/root_panel/furnace_screen_inventory": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_back",
+        "value": [
+          {
+            "gm_topo@brewing_stand.gm_topo": {}
+          },
+          {
+            "gm_rotulo_inventario@common.section_heading_label": {
+              "anchor_from": "top_left",
+              "anchor_to": "top_left",
+              "offset": [
+                8,
+                72
+              ],
+              "layer": 2,
+              "text": "container.inventory"
+            }
+          },
+          {
+            "gm_inventario@gm.inventario": {}
+          },
+          {
+            "gm_barra@gm.barra": {}
+          }
+        ]
+      }
+    ]
+  }
+}

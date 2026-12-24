@@ -1,0 +1,148 @@
+{
+  "namespace": "furnace",
+  "right_panel/common_panel": {
+    "$gm_forno_fundo|default": "textures/ui/gm/fornalha/fundo",
+    "$dialog_background": "gm.fundo",
+    "$gm_fundo": "$gm_forno_fundo"
+  },
+  "right_panel/furnace_screen_inventory/inventory_panel_bottom_half_with_label": {
+    "ignored": true
+  },
+  "right_panel/furnace_screen_inventory/hotbar_grid": {
+    "ignored": true
+  },
+  "right_panel/furnace_screen_inventory": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_back",
+        "value": [
+          {
+            "gm_inventario@gm.inventario": {}
+          },
+          {
+            "gm_barra@gm.barra": {}
+          }
+        ]
+      }
+    ]
+  },
+  "furnace_ingredient_panel": {
+    "offset": [
+      -15,
+      -17.5
+    ]
+  },
+  "furnace_ingredient_panel/ingredient_item": {
+    "$background_images": "gm.espacos_receita"
+  },
+  "furnace_fuel_panel": {
+    "offset": [
+      -15,
+      18.5
+    ]
+  },
+  "furnace_fuel_panel/fuel_item": {
+    "$background_images": "gm.espacos_receita"
+  },
+  "furnace_output_panel/output_item": {
+    "offset": [
+      23,
+      0.5
+    ],
+    "$background_images": "gm.espacos_receita"
+  },
+  "flame_panel": {
+    "size": [
+      14,
+      14
+    ],
+    "offset": [
+      -17,
+      0.5
+    ]
+  },
+  "flame_panel/flame_empty_image": {
+    "visible": false
+  },
+  "flame_panel/flame_full_image": {
+    "$gm_forno_fogo|default": "textures/ui/gm/fornalha/fogo",
+    "texture": "$gm_forno_fogo"
+  },
+  "furnace_panel_top_half/furnace_arrow_empty_image": {
+    "visible": false
+  },
+  "furnace_panel_top_half/furnace_arrow_full_image": {
+    "texture": "$gm_forno_seta",
+    "size": [
+      24,
+      17
+    ],
+    "offset": [
+      3,
+      0
+    ],
+    "$gm_forno_seta|default": "textures/ui/gm/fornalha/seta"
+  },
+  "recipe_book_panel/bg": {
+    "$dialog_background": "gm.fundo",
+    "$gm_fundo": "textures/ui/gm/livro/pagina"
+  },
+  "top_tab": {
+    "variables": [
+      {
+        "requires": "($is_left_most_tab and not $is_right_most_tab)",
+        "$unchecked_default_image": "textures/ui/gm/livro/aba",
+        "$unchecked_hover_image": "textures/ui/gm/livro/aba",
+        "$unchecked_locked_image": "textures/ui/gm/livro/aba",
+        "$unchecked_locked_hover_image": "textures/ui/gm/livro/aba",
+        "$checked_default_image": "textures/ui/gm/livro/aba_escolhida",
+        "$checked_hover_image": "textures/ui/gm/livro/aba_escolhida",
+        "$checked_locked_image": "textures/ui/gm/livro/aba_escolhida",
+        "$checked_locked_hover_image": "textures/ui/gm/livro/aba_escolhida"
+      },
+      {
+        "requires": "($is_right_most_tab and not $is_left_most_tab)",
+        "$unchecked_default_image": "textures/ui/gm/livro/aba",
+        "$unchecked_hover_image": "textures/ui/gm/livro/aba",
+        "$unchecked_locked_image": "textures/ui/gm/livro/aba",
+        "$unchecked_locked_hover_image": "textures/ui/gm/livro/aba",
+        "$checked_default_image": "textures/ui/gm/livro/aba_escolhida",
+        "$checked_hover_image": "textures/ui/gm/livro/aba_escolhida",
+        "$checked_locked_image": "textures/ui/gm/livro/aba_escolhida",
+        "$checked_locked_hover_image": "textures/ui/gm/livro/aba_escolhida"
+      }
+    ],
+    "$unchecked_default_image": "textures/ui/gm/livro/aba",
+    "$unchecked_hover_image": "textures/ui/gm/livro/aba",
+    "$unchecked_locked_image": "textures/ui/gm/livro/aba",
+    "$unchecked_locked_hover_image": "textures/ui/gm/livro/aba",
+    "$checked_default_image": "textures/ui/gm/livro/aba_escolhida",
+    "$checked_hover_image": "textures/ui/gm/livro/aba_escolhida",
+    "$checked_locked_image": "textures/ui/gm/livro/aba_escolhida",
+    "$checked_locked_hover_image": "textures/ui/gm/livro/aba_escolhida"
+  },
+  "filter_toggle": {
+    "size": [
+      26,
+      16
+    ],
+    "$default_texture": "textures/ui/gm/livro/filtro_desligado",
+    "$hover_texture": "textures/ui/gm/livro/filtro_ligado",
+    "$pressed_texture": "textures/ui/gm/livro/filtro_desligado_foco",
+    "$pressed_no_hover_texture": "textures/ui/gm/livro/filtro_ligado_foco",
+    "$unchecked_locked_texture": "textures/ui/gm/livro/filtro_desligado",
+    "$checked_locked_texture": "textures/ui/gm/livro/filtro_ligado"
+  },
+  "scroll_panel": {
+    "$scroll_background_image_control": "gm.vazio",
+    "$scroll_track_image_control": "gm.livro_trilho",
+    "$scroll_box_mouse_image_control": "gm.livro_puxador"
+  },
+  "tab_content/tab_content_search_bar_panel/items_panel/shadow_stack/shadow_container/top_shadow": {
+    "visible": false
+  },
+  "tab_content/tab_content_search_bar_panel/items_panel/shadow_stack/shadow_container/top_overlay": {
+    "visible": false
+  }
+}

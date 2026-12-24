@@ -1,0 +1,12 @@
+{
+  "namespace": "pause",
+  "transparent_background": {
+    "texture": "textures/ui/gm/menu/casca_escura",
+    "tiled": true,
+    "alpha": 0.9
+  },
+  "non_transparent_background": {
+    "texture": "textures/ui/gm/menu/casca_escura",
+    "tiled": true
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "namespace": "common_tabs",
+  "base_tab": {
+    "$unchecked_text_color": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$unchecked_hover_text_color": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$unchecked_locked_text_color": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$unchecked_locked_hover_text_color": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$checked_text_color": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$checked_hover_text_color": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$checked_locked_text_color": [
+      0.169,
+      0.125,
+      0.125
+    ],
+    "$checked_locked_hover_text_color": [
+      0.169,
+      0.125,
+      0.125
+    ]
+  }
+}
