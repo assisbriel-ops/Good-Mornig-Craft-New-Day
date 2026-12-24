@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 24/12: quadros reorganizados: moinho no entardecer (`skeleton`) no lugar da trilha na mata, barquinho de perto (`wither`) no lugar do gato na janela. Antigos em `alternativos/`. Aprovado; falta ver no jogo. Vão sair quando o substituto ficar pronto: `changing`, `fighters`, `finding`, `lowmist`, `plant`, `orb`.
 - 24/12: quadro 2x2 cogumelos no musgo (`humble`) no lugar do sapo na chuva, que repetia o do 3x3 (`fern`); antigo em `alternativos/`. Quadro Dennis da 1.21.7 em `proximas/`: o cachorro caramelo de toquinha na neve. Aprovado; falta ver no jogo.
 - 24/12: troncos descascados de 8 madeiras (lateral) nas cores das tábuas, com 4 listras que caem nos sulcos da casca: ao tirar a casca com o machado, a madeira encaixa. Topos iguais; carmesim e distorcido depois. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 24/12: ícone do efeito de força com mais contraste no haltere, para aparecer nos fundos claro e escuro. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
