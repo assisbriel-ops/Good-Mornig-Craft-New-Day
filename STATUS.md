@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 24/12: cristal de gelo (26.4) em `proximas/`, bloco e item: retinho, um alto e um baixinho. Aprovado; falta ver no jogo.
 - 24/12: ícone do efeito de congelamento (26.4) em `proximas/`: picolé pingando. Aprovado; falta ver no jogo.
 - 24/12: ovos de criatura em `proximas/` (89, da 1.21.5 à 26.4): o ovo da GM para todos, sem cara de bicho, nas cores do Vanilla. Até a 1.21.4 o jogo colore sozinho. Aprovado; falta ver no jogo.
 - 24/12: gelo quebradiço (26.4) em `proximas/`: placas soltando em 4 estágios, como lago congelado; e os floquinhos de quem está congelando. Aprovado; falta ver no jogo.

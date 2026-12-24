@@ -1,5 +1,5 @@
 """Efeito de congelamento (icones 14 a 16 e floquinhos) e gelo quebradico (17 e 18). Rodar de dentro do repositorio."""
-import sys; sys.path[:0]=['tools/gelo','/mnt/project-files/bebes/piglins-zumbis','tools']; sys.dont_write_bytecode=True
+import sys; sys.path[:0]=['tools/gelo','tools']; sys.dont_write_bytecode=True
 from frost1 import *
 E_='/mnt/project-files/gelo/efeito/'; Q_='/mnt/project-files/gelo/quebradico/'; VJ='/tmp/mc/jar/assets/minecraft/textures/'
 MD=pal(T_+'block/oak_planks.png'); HAL=pal(T_+'mob_effect/strength.png')

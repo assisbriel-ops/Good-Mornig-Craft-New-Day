@@ -107,6 +107,7 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Família fechada. Falta ver no jogo. Código: `tools/calcita_familia/` (os scripts leem rascunhos de `/tmp/cal`, servem de registro).
 
 ## 26.4 (Deep Freeze: gelo e neve)
+- Cristal de gelo (`block/ice_crystal`, `item/ice_crystal`): dois cristais retos com ponta, um alto e um baixinho; mesmo desenho no bloco e no item. Código: `tools/gelo/rodada10.py`. Falta ver no jogo.
 - Gelo quebradiço (`block/brittle_ice_0` a `_3`): gelo GM −5% de claridade, transparente, com trinca branca que cresce até fechar as placas; emenda entre blocos. Falta ver no jogo.
 - Floquinhos do congelamento (`particle/freezing_0` a `_5`): floco nas cores do gelo GM, derretendo em 6 quadros. Ícone do efeito (`mob_effect/freezing`, 18x18): picolé pingando. Falta ver no jogo.
 - Bola de gelo (`item/ice_ball`): cubo de gelo de cantos derretidos, com bolhinhas. Falta ver no jogo.
