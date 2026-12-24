@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 24/12: náutilo adulto (1.21.11) em `proximas/`: náutilo de verdade, com listras de tigre nas cores da nossa concha e olhos da nossa lula. Aprovado; faltam o filhote, o zumbi, a sela e as armaduras, e ver no jogo.
 - 24/12: zumbi congelado (Frostbite, 26.4) em `proximas/`: explorador polar de casaco laranja, capuz de pelo, óculos com uma lente quebrada e barba de gelo. Aprovado; falta o bebê e ver no jogo.
 - 24/12: barraca de quermesse dos minijogos do Realms (26.3), botão de alerta (1.21.6), pontinhos de carregando (26.2 e 26.4) e caixinha de digitação (26.1) em `proximas/`. Aprovado; falta ver no jogo.
 - 24/12: ícones do menu de pausa (26.2 e 26.4) e botão do Realms em lã roxa (26.3) em `proximas/`. Aprovado; falta ver no jogo.
