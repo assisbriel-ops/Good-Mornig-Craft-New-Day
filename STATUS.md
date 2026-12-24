@@ -30,7 +30,7 @@
 - 24/12: barra localizadora (1.21.6), trilho de madeira com entalhes de régua, e bolha de ar vazia (1.21.2), em `proximas/`. Aprovado; falta ver no jogo.
 - 24/12: joaninha no botão de reportar bug do menu de pausa, em `proximas/26.2`. Aprovado; falta ver no jogo.
 - 24/12: placas da 26.2 em `proximas/`: tela de escrever e placas do mundo no molde novo, 11 madeiras, mesmo visual. Aprovado; falta ver no jogo.
-- 24/12: janelinha de trocar o modo de jogo (F3 + F4) com plaquinha de madeira em cima e fundo escuro transparente (era Vanilla). Aprovado; falta ver no jogo.
+- 24/12: janelinha de trocar o modo de jogo (F3 + F4) com plaquinha de madeira em cima e fundo escuro transparente (era Vanilla). Em 24/12 o arquivo da seleção virou `selection.png`, o nome que o jogo procura (estava `selected_slot.png` e não aparecia). Aprovado; falta ver no jogo.
 - 24/12: caixa de shulker com tela própria, na estampa da pedra do End, com os lugares em forma de furo. Aprovado; falta ver no jogo.
 - 24/12: revisão dos contêineres completa (encantamento, baús, caixa de shulker, fabricador, cortador, poções, X do rebolo e da bigorna, abas de baixo do criativo). Aprovado; falta ver no jogo.
 - 24/12: inventário com os quadradinhos no lugar e tela do aldeão refeita no papel do inventário. Aprovado; falta ver no jogo.
@@ -316,7 +316,7 @@
 
 - 03/12: partículas fechadas: surgimento sinistro (cruzinha) e ligação do cofre (brilho grosso, branco da fechadura); fagulha de lava e chama das almas remodeladas (ponta de 1 px); letras do encantamento da fonte GM em 8x8; fogos em estrela de 4 pontas grande; ovo chocando = farelos de casca; haste do End = losango branco; totem com partícula própria (estrelinha de 8 pontas). Dano, nota, chama, alma, fumaça, effect e spell ficam como estão. Antigas em `alternativos/`. Aprovado; falta ver no jogo.
 
-- 03/12: avisos do tutorial (7 ícones), seletor de modo de jogo (`slot`, `selected_slot`) e ícones do espectador desenhados do zero no estilo GM. Aprovado; falta ver no jogo.
+- 03/12: avisos do tutorial (7 ícones), seletor de modo de jogo (`slot`, `selection`) e ícones do espectador desenhados do zero no estilo GM. Aprovado; falta ver no jogo.
 - 03/12: topos do tufo cinzelado (= lateral) e do tijolo de tufo cinzelado (anéis da própria lateral em quadrado). Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 03/12: ícones sociais (silenciar, reativar, denunciar + fundo da lista) em botões redondos escuros, ícones centralizados. Aprovado; falta ver no jogo.
 - 04/12: areia e cascalho suspeitos com covinha que afunda (sem as rachaduras do vanilla); topo próprio do tijolo de arenito (`cut_sandstone_top`, 4 quadrados); seta do alto-forno (e defumador) = três ">" brancos com sombra 30%; seta da fornalha = reta arredondada nos laranjas da chama GM. Antigos em `alternativos/`. Aprovado; falta ver no jogo. Chamas da fornalha, defumador e alto-forno ficam para depois.
