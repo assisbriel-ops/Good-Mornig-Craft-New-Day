@@ -1,6 +1,6 @@
 """Nautilo adulto (1.21.11), rodada 1: tres caminhos. Cada pixel sabe onde esta em 3D, entao as listras passam pelas quinas sem quebrar."""
 from molde import *
-T='/home/user/assisbriel-ops/good-mornig-craft-new-day/assets/minecraft/textures/'
+T='/home/user/good-mornig-craft-new-day/assets/minecraft/textures/'
 van=np.array(Image.open(V).convert('RGBA'))
 NOMES=['frente','oeste','leste','tras','topo','base']
 CREME=['#A79C86','#B9AF9A','#C6BDA9','#D1C9B6','#DDD6C3','#E6DFCD','#EDE7D8']   # la da ovelha e concha da GM

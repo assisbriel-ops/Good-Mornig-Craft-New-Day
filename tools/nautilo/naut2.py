@@ -1,7 +1,7 @@
 """Nautilo 1 com olhos no jeito da GM (pedido do Gabriel, 24/12). So a regiao do olho muda."""
 from molde import *
 import naut1 as N
-E_='/home/user/assisbriel-ops/good-mornig-craft-new-day/assets/minecraft/textures/entity/'
+E_='/home/user/good-mornig-craft-new-day/assets/minecraft/textures/entity/'
 lula=abrir(E_+'squid/squid.png')[...,:3]; fox=abrir(E_+'fox/fox.png')
 print(hexs(lula[15:19,12:18].reshape(-1,3)))
 branco,pup=['#%02X%02X%02X'%tuple(int(v) for v in lula[y,x]) for y,x in((17,13),(16,14))]
