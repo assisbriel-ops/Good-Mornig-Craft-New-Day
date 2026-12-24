@@ -163,12 +163,12 @@ sv('cartography_screen_pocket','cartography_pocket',{**duplo('papel','mapa',1),
 sv('smithing_table_2_screen_pocket','smithing_table_2_pocket',{
  'left_panel/content/bg':fundo('papel'),'right_panel/content/bg':fundo('madeira'),
  'gm_escuro@pocket_containers.gm_lugar':{'$gm_lugar':T+'lugar_escuro'},'slot_grid_item/slot':{'$background_images':'smithing_table_2_pocket.gm_escuro'},
- 'right_panel/content':add({'gm_aco':{'type':'image','texture':T+'bancada_aco','tiled':'x','size':['100% - 6px',28],'anchor_from':'top_middle','anchor_to':'top_middle','offset':[0,3],'layer':1}},{'gm_martelo':img('martelo',35,35,-12,8,'top_right',3)},op='insert_after',control_name='bg'),
+ 'right_panel/content':add({'gm_aco':{'type':'image','texture':T+'bancada_aco','tiled':'x','size':['100% - 6px',28],'anchor_from':'top_middle','anchor_to':'top_middle','offset':[0,3],'layer':1,'controls':[{'gm_titulo':rotulo('container.smithing_table.upgrade',color=[.2,.2,.2],layer=2,offset=[-12,0])}]}},{'gm_martelo':img('martelo',35,35,-12,8,'top_right',3)},op='insert_after',control_name='bg'),
  'smithing_input_image_templates':{'texture':'textures/ui/gm/ferraria/moldes'},'smithing_input_image_armors':{'texture':'textures/ui/gm/ferraria/armaduras'},
  'smithing_input_image_armors_and_tools':{'texture':'textures/ui/gm/ferraria/pecas'},'smithing_material_image_all':{'texture':'textures/ui/gm/ferraria/materiais'},
  'smithing_material_image_ingot':{'texture':'textures/ui/gm/ferraria/lingote'},'smithing_icon':{'texture':T+'martelo','size':[35,35]},
- 'upgrade_label':{'color':[.2,.2,.2],'offset':[-10,-32]},'smithing_table_contents_panel':{'offset':[0,14],'size':['100% - 40px','100% - 52px']},
- 'crafting_arrow':{'texture':T+'seta_clara'},'cross_out_image':{'texture':T+'erro'}})
+ 'upgrade_label':{'ignored':True},'smithing_table_contents_panel':{'offset':[0,14],'size':['100% - 40px','100% - 52px']},
+ 'crafting_arrow':{'texture':T+'seta_clara','max_size':[26,22]},'cross_out_image':{'texture':T+'erro'}})
 
 # aldeao
 def estado(nome,base,arte):
@@ -186,7 +186,7 @@ sv('trade_2_screen_pocket','trade2_pocket',{
  'gm_dentro@trade2.scroll_inner_input_panel':{'controls':[{'gm_niveis@trade2_pocket.gm_niveis':{}}]},
  'left_panel/content/bg':fundo('papel'),'right_panel/content/bg':fundo('papel'),
  'left_panel/content/trade_scroll_panel':{**SEMFUNDO,'$scrolling_content':'trade2_pocket.gm_dentro'},
- 'arrow_right_image':{'texture':'textures/ui/gm/aldeao/trade_arrow'},
+ 'arrow_right_image':{'texture':'textures/ui/gm/aldeao/trade_arrow','size':[20,18]},
  'trade_slots_panel':{'texture':T+'caixa'},'name_and_trade_slots_stack_panel/exp_progress_bar_holder':{'controls':[{'gm_experiencia@trade2.gm_experiencia':{'offset':[0,0],'anchor_from':'center','anchor_to':'center'}}]}})
 
 # ---------- barra de baixo redonda em todas (mora em ui_common)

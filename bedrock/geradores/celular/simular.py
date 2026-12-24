@@ -17,7 +17,7 @@ class Erro(Exception):pass
 TXT={'container.inventory':'Inventário','chestScreen.header.player':'Inventário','container.repair':'Consertar e nomear','container.repairAndDisenchant':'Consertar e desencantar',
  'tile.anvil.name':'Bigorna','tile.grindstone.name':'Rebolo','furnaceScreen.input':'Entrada','furnaceScreen.fuel':'Combustível','furnaceScreen.result':'Resultado','container.crafting':'Fabricação',
  'craftingScreen.tab.armor':'Armadura','tile.beacon.primary':'Poder principal','tile.beacon.secondary':'Poder secundário','container.beacon':'Farol','container.loom':'Tear','container.stonecutter':'Cortador','container.stonecutter_block':'Cortador',
- 'container.smithing_table.upgrade':'Melhorar equipamento','container.cartography_table':'Cartografia','itemGroup.name.banner_pattern':'Desenhos','map.name':'Nome','trade.trade':'Trocar'}
+ 'container.smithing_table.upgrade':'Melhorar equipamento','container.cartography_table':'Cartografia','itemGroup.name.banner_pattern':'Desenhos','map.name':'Nome','trade.trade':'Trocar','trade.question':'?','tile.cartography_table.name':'Mesa de cartografia'}
 fonte=Image.open(REPO+'font/ascii.png').convert('RGBA');CP='ÀÁÂÈÊËÍÓÔÕÚßãõğİıŒœŞşŴŵžȇ§      '+''.join(map(chr,range(32,127)))+' '+'ÇüéâäàåçêëèïîìÄÅÉæÆôöòûùÿÖÜø£Ø×ƒáíóúñÑªº¿®¬½¼¡«»'
 def texto(s,cor):
     c=fonte.width//16;k=max(1,c//8);o=Image.new('RGBA',(max(1,len(s)*c),c));x=0

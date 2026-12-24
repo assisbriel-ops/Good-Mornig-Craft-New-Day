@@ -6,7 +6,7 @@ from PIL import ImageDraw,ImageFont
 W,H=(int(sys.argv[2]),int(sys.argv[3])) if len(sys.argv)>3 else (480,216)
 INV={0:'iron_sword',1:'iron_pickaxe',2:'apple',3:'bread',12:'carrot',17:'diamond',22:'emerald',30:'gold_ingot'};BAR={0:'iron_sword',1:'iron_pickaxe',2:'apple',4:'bread'};MIO={3:'carrot',8:'diamond',14:'emerald'}
 I={'combined_hotbar_and_inventory_items':INV,'hotbar_items':BAR,'inventory_items':MIO,'inventory_icon':'item/bundle','survival_icon':'item/bundle','chest_item_renderer':'item/bundle'}
-X=['cell_invert','cell_darkgrey','cell_classic','cell_red','cell_selected','durability_bar','gm_escolha','cell_image_selected','inactive_button','selected_button','pressed','button_checked','checked','checked_hover','checked_locked','unchecked_hover','unchecked_locked','unchecked_locked_hover','checked_locked_hover','full_screen_tab','trade_details_1_factory_holder']
+X=['toggle_locked','lock_image','cell_invert','cell_darkgrey','cell_classic','cell_red','cell_selected','durability_bar','gm_escolha','cell_image_selected','inactive_button','selected_button','pressed','button_checked','checked','checked_hover','checked_locked','unchecked_hover','unchecked_locked','unchecked_locked_hover','checked_locked_hover','full_screen_tab','trade_details_1_factory_holder']
 BOOK=['recipes_scrolling_panel','recipe_book_tab_content','gm_livro'];MINHA=['inventory_scrolling_panel','inventory_tab_content','gm_papel','inventory_panel_']
 PC='pocket_containers.'
 def t(el,titulo,itens={},esconder=(),**k):
@@ -32,6 +32,7 @@ TELAS={
  'Ejetor':t(PC+'dispenser_panel','Ejetor',{'container_items':{0:'arrow',4:'fire_charge',8:'snowball'}},totais={'container_items':9}),
  'Fabricador':t('crafter_pocket.crafter','Fabricador',{'container_items':{0:'iron_ingot',2:'iron_ingot',4:'iron_ingot'},'output_slot':'bucket'},[f'disabled_slot_{i}_button' for i in(0,1,2,3,4,5)],trocas={'redstone_wire_line':'textures/ui/redstone_arrow_powered'}),
  'Bigorna':t('anvil_pocket.anvil_panel','Bigorna',{'input_slot':'iron_pickaxe','material_slot':'iron_ingot','result_slot':'iron_pickaxe'},['red_cost'],nomes={'green_cost':'Custo: 3','text':'Picareta'}),
+ 'Rebolo':t('grindstone_pocket.grindstone_panel','Rebolo',{'input_slot':'iron_sword','additional_slot':'iron_sword','result_slot':'iron_sword'},['cross_out_icon','cross_out']),
  'Mesa de encantamento':t('enchanting_pocket.enchanting_panel','Encantar',{'input_slot':'diamond_sword','lapis_slot':'lapis_lazuli','input_item_renderer':'diamond_sword','output_item_renderer':'enchanted_book'},['unselectable_button','dust_image_unselectable','arrow_inactive','player_level_label'],nomes={'enchant_cost':'8','level_label':'30','rune_text':''}),
  'Suporte de poções':t('brewing_stand_pocket.brewing_stand_panel','Suporte de poções',{'fuel_slot':'blaze_powder','input_slot':'nether_wart','output_slot1':'experience_bottle'},clip={'brewing_arrow_full_image':.5,'brewing_fuel_bar_full_image':.8}),
  'Farol':t('beacon_pocket.beacon_panel','Farol',gemas,['haste_secondary','resist_secondary','jump_secondary','strength_secondary']),
@@ -40,7 +41,7 @@ TELAS={
  'Mesa de cartografia':t('cartography_pocket.cartography_panel','Cartografia',{'input_item_slot':'filled_map','additional_item_slot':'paper','result_item_slot':'filled_map'},['output_description_label']),
  'Mesa de ferraria':t('smithing_table_2_pocket.smithing_table_panel','Ferraria',{'smithing_table_result_items':'x'} and {}),
  'Aldeão':t('trade2_pocket.screen_panel','Fazendeiro',{},['trade_scroll_panel','name_label','gm_nao_da','trade_details_1_button','trade_details_2_button','enchantment_details_button'],nomes={'villager_name_label':'Fazendeiro'}),
- 'Aldeão: trocas':t('trade2_pocket.screen_panel','Fazendeiro',{'trade_item_1':'emerald','trade_item_2':'x','sell_item':'bread'},['inventory_panel','gm_nao_da','tier_label_locked','cross_out_image','trade_details_1_button','trade_details_2_button','enchantment_details_button'],nomes={'villager_name_label':'Fazendeiro','tier_label':'Aprendiz'},totais={'gm_niveis':2,'gm_linhas':2}),
+ 'Aldeão: trocas':t('trade2_pocket.screen_panel','Fazendeiro',{'trade_item_1':'emerald','trade_item_2':'x','sell_item':'bread'},['inventory_panel','gm_nao_da','tier_label_locked','locked','cross_out_image','trade_details_1_button','trade_details_2_button','enchantment_details_button'],nomes={'villager_name_label':'Fazendeiro','tier_label':'Aprendiz'},totais={'gm_niveis':2,'gm_linhas':2}),
  'Burro com baú':t('horse_pocket.horse_panel','Burro',{'equip_container_item':'x'} and {},['renderer_tab'],mostrar=['chest_tab'],vars={'$chest_size':15},totais={'horse_equip_items':1}),
  'Cavalo':t('horse_pocket.horse_panel','Cavalo',{},['chest_tab','centered_0','centered_1','centered_2','offset','carpet_image','camel_custom_panel'],totais={'horse_equip_items':2}),
 }

@@ -196,3 +196,11 @@ fc=arr(C_('crafter',(84,40,120,45)));print('fio',fc.shape);w=fc.mean(1);on=np.ab
 
 # ---------- linhas de troca do aldeao: a tabua do pacote, em nove partes
 for a,b in(('linha','linha_button'),('linha_on','linha_button_highlighted'),('linha_off','linha_button_disabled')):sv('gm/celular/'+a,im(os.path.abspath('../pacote/textures/ui/gm/aldeao/'+b+'.png')),[5,5,5,5])
+
+# ---------- setinhas da troca: a forma do jogo na tinta das setas da GM
+_s=np.asarray(Image.open(O+'gm/celular/seta.png').convert('RGBA'));_t=tuple(int(v) for v in np.median(_s[_s[...,3]>200][:,:3],axis=0))
+for a,q in(('left',[7,0,1,0]),('right',[1,0,7,0])):
+    f=Image.new('RGBA',(16,13));d=ImageDraw.Draw(f)
+    for k in range(7):d.line([(k,6-k),(k,6+k)],fill=_t+(255,))
+    d.rectangle([7,5,15,7],fill=_t+(255,))
+    sv('arrow_dark_'+a+'_stretch',f if a=='left' else f.transpose(0),q)
