@@ -13,6 +13,7 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 ## 1.21.4
 - Contêineres: os ícones de slot vazio mudaram de pasta e nome para `gui/sprites/container/slot/` (antes `item/empty_armor_slot_*`, `item/empty_slot_*`, `container/loom/*_slot`, `container/horse/*_slot`); mesmos desenhos. Sela e armadura das montarias seguem sem desenho: a peça só completa o tom por cima do slot comum. Suporte de poções (`gui/container/brewing_stand`) com os slots vazios, porque o fogo e o frasco viraram `slot/brewing_fuel` e `slot/potion`; visual igual. Falta ver no jogo.
 - Avisos: `gui/sprites/toast/system` em 160x64 e os `.mcmeta` novos de `toast/tutorial` e `advancements/box_*`; mesmo visual.
+- Carvalho pálido (`block/pale_oak_log`): casca de 3 listras na cor do cascalho. Faltam topo, descascado, tábuas e o resto da madeira, e ver no jogo.
 - Resina, seiva de árvore, refeita do zero em 24/12. `block/resin_block`: goteira do espeleotema GM nas cores da abóbora, lã laranja, feno e favo, com brilho na ponta de dois pingos (antigo em `alternativos/`). `block/resin_bricks` ainda é o de 16/12, vai ser refeito. Faltam `chiseled_resin_bricks`, `resin_clump` (bloco e item), `item/resin_brick` e ver no jogo.
 
 ## 1.21.5
