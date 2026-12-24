@@ -102,6 +102,7 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Família fechada. Falta ver no jogo. Código: `tools/calcita_familia/` (os scripts leem rascunhos de `/tmp/cal`, servem de registro).
 
 ## 26.4 (Deep Freeze: gelo e neve)
+- Zumbi congelado (`entity/zombie/frostbite` + `frostbite_outer_layer`, 64x64): explorador polar; o capuz, os punhos, a neve e os pingentes ficam na camada de fora. Código: `tools/gelo/`. Falta ver no jogo.
 - Conceito base de gelo e neve aprovado (16-12): `docs/regras/05-cor.md` §5.7 + prancha `docs/referencias/gelo-neve-conceito.png`.
 - Tijolos de gelo compactado (`block/packed_ice_bricks`): "iglu", blocos de 8 px deslocados meio bloco, miolo do gelo compactado GM (luz +3% no alto, sombra −3,5% embaixo, ±1,8% por peça), junta na cor da neve GM. Falta ver no jogo. Cinzelado (`block/chiseled_packed_ice`): "bloco lapidado" em relevo, moldura de neve igual aos tijolos. Aprovado 16-12; falta ver no jogo.
 - Tijolos de neve (`block/snow_bricks`): "iglu à mão", 3 fiadas desiguais (5, 5, 6 px) com blocos de tamanhos variados, miolo da neve GM em cinza puro, cantos −3%, fresta −8%, ±1,8% por peça. Aprovado 16-12 (caricatas marshmallow, cobertura e bolas de neve recusadas).

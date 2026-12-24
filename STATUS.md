@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 24/12: zumbi congelado (Frostbite, 26.4) em `proximas/`: explorador polar de casaco laranja, capuz de pelo, óculos com uma lente quebrada e barba de gelo. Aprovado; falta o bebê e ver no jogo.
 - 24/12: ícones do menu de pausa (26.2 e 26.4) e botão do Realms em lã roxa (26.3) em `proximas/`. Aprovado; falta ver no jogo.
 - 24/12: lista de amigos (26.2 e 26.4) em `proximas/`: mural de madeira com fundo de tronco de carvalho, ícones centralizados e fogueira quando está vazia. Aprovado; falta ver no jogo.
 - 24/12: aldeõezinhos da 26.1 em `proximas/26.1/`: as 7 regiões prontas, cada um com a roupa do pai (topete, touca de lã ou o penteado do pai), nariz sem relevo como o dos pais; e os 7 zumbis. Aprovado; falta ver no jogo.
