@@ -1,6 +1,6 @@
 """Ferramentas curtas para as madeiras da dimensao nova (usa tools/gm_tools.py do repo)."""
 import sys, os, glob
-R = os.environ.get('GM_REPO', '/home/user/good-mornig-craft-new-day')
+R = os.environ.get('GM_REPO', '.')
 sys.path.insert(0, R + '/tools')
 from gm_tools import *
 AQUI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
