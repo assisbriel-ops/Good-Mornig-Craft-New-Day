@@ -35,13 +35,10 @@ def gaveta(m,s=901):                                # uma gaveta na tabua de bai
     I[13,6:10]=.95+r.normal(0,.04,4);I[14,6:10]=.30+r.normal(0,.05,4)
     o=aplica(pinta(V,m,F),E,tonsde(P214+'pale_oak_log.png',.30,.50))
     g=np.linspace(.42,.80,6);return desigual(aplica(o,I,np.stack([g,g*0,g*0],-1)))
-def filete(m,s=931):                                # madeira clara com um filete escuro embutido, que da a volta
+def filete(m,s=931):                                # madeira clara com um filete escuro corrido, que da a volta (sem losango, pedido do Gabriel)
     V,F=base_lat('liso')(s);regua(V,0,s+2);regua(V,12,s+3);E=nan();r=np.random.default_rng(s);fundo_casca(E,s+4,False)
     E[2,:16]=.45+r.normal(0,.08,16);E[13,:16]=.45+r.normal(0,.08,16)
     for c0,_,_ in LADOS: E[2,c0:c0+3]=.45+r.normal(0,.08,3);E[13,c0:c0+3]=.45+r.normal(0,.08,3)
-    for x in(7,8):                                   # losango embutido no meio
-        E[1,x]=.6;E[3,x]=.3
-    E[2,6]=.3;E[2,9]=.3;V[2,7:9]=.95;E[2,7:9]=np.nan
     return desigual(aplica(pinta(V,m,F),E,tonsde(P214+'pale_oak_log.png',.30,.50)))
 if __name__=='__main__':
     o,e=carmesim();_img(e).save(OUT+'crimson-21-extra.png');MODELO=prat1.modelo
