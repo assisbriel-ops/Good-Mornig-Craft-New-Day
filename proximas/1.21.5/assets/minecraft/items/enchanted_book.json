@@ -207,6 +207,120 @@
           "type": "minecraft:model",
           "model": "minecraft:item/enchanted_book/unbreaking"
         }
+      },
+      {
+        "when": [
+          {
+            "minecraft:fire_protection": 1
+          },
+          {
+            "minecraft:fire_protection": 2
+          },
+          {
+            "minecraft:fire_protection": 3
+          },
+          {
+            "minecraft:fire_protection": 4
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/fire_protection"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:blast_protection": 1
+          },
+          {
+            "minecraft:blast_protection": 2
+          },
+          {
+            "minecraft:blast_protection": 3
+          },
+          {
+            "minecraft:blast_protection": 4
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/blast_protection"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:projectile_protection": 1
+          },
+          {
+            "minecraft:projectile_protection": 2
+          },
+          {
+            "minecraft:projectile_protection": 3
+          },
+          {
+            "minecraft:projectile_protection": 4
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/projectile_protection"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:thorns": 1
+          },
+          {
+            "minecraft:thorns": 2
+          },
+          {
+            "minecraft:thorns": 3
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/thorns"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:feather_falling": 1
+          },
+          {
+            "minecraft:feather_falling": 2
+          },
+          {
+            "minecraft:feather_falling": 3
+          },
+          {
+            "minecraft:feather_falling": 4
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/feather_falling"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:respiration": 1
+          },
+          {
+            "minecraft:respiration": 2
+          },
+          {
+            "minecraft:respiration": 3
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/respiration"
+        }
       }
     ],
     "fallback": {

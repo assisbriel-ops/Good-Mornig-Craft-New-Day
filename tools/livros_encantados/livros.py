@@ -22,6 +22,10 @@ CORES = {
     'p': '#FDF8F5', 'P': '#E4DFDC', 'q': '#C7BEBA',                                  # linha e pena
     'E': '#51D190', 'e': '#5ED29E', 'u': '#5096D1', 'l': '#CFFDAE',                  # frasco de experiencia
     'n': '#6C3D0F', 'N': '#A0672E', 'h': '#483326',                                  # la marrom e tocha
+    '1': '#407113', '2': '#669735', '3': '#284709',                                  # la verde
+    '4': '#93BDDC', '5': '#A8DBFE', '6': '#346EBB', 'b': '#6CA0E0',                  # bolha e la azul-clara
+    '7': '#63C1D6', '8': '#93DBEC', '9': '#DFFFFF',                                  # diamante
+    'T': '#3F3F3F', 'a': '#B79ECF',                                                  # la cinza e fogo das almas
 }
 
 # id: (nivel maximo, la da capa, claridade, croma, desenho, canto do desenho)
@@ -38,6 +42,12 @@ LIVROS = {
     'looting': (3, 'green', -.00, .85, ["..n..n.", "...oo..", "..NNNN.", ".NNyyNN", "nNyYyNN", "nNNyyNN", "nnNNNNn", ".nnnnn."], (3, 3)),
     'sweeping_edge': (3, 'purple', -.03, .85, ["pppp....", "..pppp..", "....ppp.", ".....ppp", ".....ppp", ".....PPp", "....PPP.", "..PPPP..", "PPPP...."], (3, 3)),
     'unbreaking': (3, 'white', -.07, 1, ["ddddddd.", "kkkkkkdd", ".kkkkkk.", "..kkkk..", "...kk...", "..kkkk..", ".kdddkk.", ".kkkkkk."], (3, 3)),
+    'fire_protection': (4, 'orange', -.05, .85, ["ppppppp", "pppFppp", "ppFFppP", "ppFgFpP", "pFgggFP", "pFgggFP", ".pFgFP.", "..PPP.."], (3, 3)),
+    'blast_protection': (4, 'gray', -.03, .85, ["2222222", "2222222", "2332332", "2332331", "2223221", "2233311", ".23131.", "..111.."], (3, 3)),
+    'projectile_protection': (4, 'red', -.05, .85, ["pppppnn", "ppppNnn", "pppNppP", "ppNpppP", "vNppppP", "kvpppPP", ".pppPP.", "..PPP.."], (3, 3)),
+    'thorns': (3, 'pink', -.04, .80, ["...p....", "..222.p.", ".p221.2.", ".2.22p2p", "p2p2222.", ".2221p..", "..p22...", "...221p.", "..p21..."], (3, 3)),
+    'feather_falling': (4, 'light_blue', -.04, .85, [".....ppp", "...pppPp", "..ppPPp.", ".ppPpP..", ".pPpPq..", ".PpPq...", ".qPq....", "q......."], (3, 3)),
+    'respiration': (3, 'blue', -.03, .85, ["....cc.", "...c..c", "...c..c", "....cc.", ".ccc...", "cpcci..", "cccci.c", ".cii..."], (3, 3)),
 }
 # outras versoes guardadas (vao para alternativos/)
 GUARDADOS = {
