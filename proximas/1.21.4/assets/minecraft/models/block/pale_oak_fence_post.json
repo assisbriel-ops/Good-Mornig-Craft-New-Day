@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/gm_fence_post",
+  "textures": {
+    "texture": "minecraft:block/pale_oak_fence",
+    "particle": "minecraft:block/pale_oak_planks"
+  }
+}
