@@ -4,7 +4,7 @@ Atualizada em 25/12/2026, com a leva "Criação de natal". Planilha com prévias
 
 | Categoria | Pronto | Não precisa | Aguardando aprovação | Criar | Total |
 |---|---|---|---|---|---|
-| Blocos | 1309 | 4 | 2 | 5 | 1320 |
+| Blocos | 1311 | 4 | 0 | 5 | 1320 |
 | Itens | 839 | 0 | 0 | 0 | 839 |
 | Mobs e entidades | 780 | 0 | 0 | 0 | 780 |
 | Partículas | 283 | 22 | 0 | 2 | 307 |
@@ -16,12 +16,10 @@ Atualizada em 25/12/2026, com a leva "Criação de natal". Planilha com prévias
 | Skins padrão | 2 | 0 | 0 | 16 | 18 |
 | Letras | 1 | 0 | 0 | 4 | 5 |
 | Outros | 0 | 2 | 0 | 0 | 2 |
-| **Total** | **3879** | **32** | **2** | **97** | **4010** |
+| **Total** | **3881** | **32** | **0** | **97** | **4010** |
 
-## Aguardando aprovação (2)
+## Aguardando aprovação (0)
 
-- **Blocos:** Folhelho das Almas Cinzelado (1): criação de natal · `block/chiseled_soulshale`
-- **Blocos:** Folhas de Carvalho Pálido (1): criação de natal · `block/pale_oak_leaves`
 
 ## Criar (97)
 

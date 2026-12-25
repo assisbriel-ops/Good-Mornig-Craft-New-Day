@@ -146,3 +146,8 @@ Na versão 1.21.1 vale para o pacote atual; as demais estão em `proximas/<vers�
 
 ### 26.4 (1)
 - `block/`: jukebox_bottom
+
+## Segunda parte: folhas de carvalho pálido e folhelho cinzelado (3 imagens)
+- 1.21.4: `block/pale_oak_leaves`
+- 1.21.11: `block/pale_oak_leaves`
+- 26.4: `block/chiseled_soulshale`

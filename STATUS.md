@@ -3,7 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
-- 25/12: **criação de natal** (produção de natal), primeira parte: 476 imagens que põem a GM em dia com a 26.4.1 (camas, lua, selas, arreios, mapas, mobs, partículas e nomes novos). Lista e decisões em `docs/criacao-de-natal.md`. Aprovado; falta ver no jogo.
+- 25/12: **criação de natal** (produção de natal), 476 imagens na primeira parte que põem a GM em dia com a 26.4.1 (camas, lua, selas, arreios, mapas, mobs, partículas e nomes novos). Lista e decisões em `docs/criacao-de-natal.md`. Aprovado; falta ver no jogo.
 - 25/12: folhas novas aprovadas, guardadas em `prototipos/folhas/`: 14 (cheia, 55% de cobertura) e 17 (miúda, 33%), as folhas originais do carvalho em outra disposição. Falta o Gabriel dizer em qual árvore cada uma entra; nenhuma folha do pacote mudou.
 - 25/12: carvalho pálido completo em `proximas/`, menos as folhas: cerca e portão, placas (molde antigo e o da 26.2), barco e barco com baú, coração seco (1.21.5) e enfeite de armadura em resina. O musgo pendente passou para a cor do musgo (cor provisória). Aprovado; falta ver no jogo.
 - 25/12: cogumelo prateleira refeito (26.3) em `proximas/`, 2 tamanhos e a partícula: anéis que acompanham a caixa do bloco, laranja virando a quina, beira creme e fundo em anéis lisos. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
@@ -389,7 +389,7 @@
 - 03/12: raízes do mangue com corte entre as duas da esquerda; raiz com lama refeita (lateral e topo) a partir delas; propágulo pendurado sem folhinhas. Aprovado.
 
 ## 📋 Próximo
-- **Criação de natal, segunda parte:** folhas de carvalho pálido, folhelho cinzelado, luz e clima, ícones de menu; por último Realms, letras e blocos de teste. O que falta, com prévias: `docs/auditoria/`.
+- **Criação de natal, segunda parte:** luz e clima, ícones de menu; por último Realms, letras e blocos de teste. O que falta, com prévias: `docs/auditoria/`.
 - **Cavalo esqueleto (22/12):** simplificar. Tem informação demais: os ossos dos dois lados se embaralham quando se vê através dele.
 - **Ferramentas de cobre (16/12):** Gabriel vai dar uma olhada à mão nas 5 (`proximas/1.21.9/.../item/copper_*`).
 - **Pendências de 07/12 (Gabriel):**
