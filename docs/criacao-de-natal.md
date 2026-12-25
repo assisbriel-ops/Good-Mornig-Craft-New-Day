@@ -151,3 +151,12 @@ Na vers찾o 1.21.1 vale para o pacote atual; as demais est찾o em `proximas/<vers�
 - 1.21.4: `block/pale_oak_leaves`
 - 1.21.11: `block/pale_oak_leaves`
 - 26.4: `block/chiseled_soulshale`
+
+## Luz, clima e tela (13 imagens)
+- 1.21.1: `environment/snow`, `misc/credits_vignette`, `misc/forcefield`, `misc/nausea`, `misc/powder_snow_outline`, `misc/shadow`, `misc/vignette`
+- 1.21.2: `misc/nausea`
+- 1.21.5: `colormap/dry_foliage`, `particle/firefly`
+- 1.21.9: `environment/end_flash`, `particle/copper_fire_flame`
+- 1.21.11: `environment/celestial/end_flash`
+- Fontes: neve = `freezing_*`; borda = `gm_puf_0`; cristais = `ice_crystal`; vaga-lume = `firefly_bush_emissive`; folhas secas = trigo, feno, mel e bloco de ouro da GM; chama de cobre = `copper_bulb_lit`; clar찾o = `soul_fire_flame`.
+- O jogo muda de pasta ou pede `.mcmeta` novo entre vers천es, por isso `nausea` e `end_flash` aparecem duas vezes.
