@@ -55,6 +55,12 @@ LIVROS = {
     'swift_sneak': (3, 'white', -.07, 1.00, [".TTTTT.", "TTTTTTT", "TqqqqqT", "ThpqhpT", "TqqqqqT", "TTTTTTT", ".TTTTT.", "..tTt.."], (3, 3)),
     'efficiency': (5, 'yellow', -.04, .85, [".wwwv..", "...kvv.", "...nkvv", "..nN.kv", ".nN...v", "nN....v", "N......"], (3, 4)),
     'fortune': (3, 'black', .02, 1.00, ["..999..", ".98889.", "9888887", "7988877", ".78877.", "..787..", "...7..."], (3, 4)),
+    'power': (5, 'green', 0, .85, [".nN....", ".p.NN..", ".p...N.", "PvvvvNw", ".p...N.", ".p.NN..", ".nN...."], (3, 4)),
+    'punch': (2, 'blue', -.03, .85, ["F..F..F", "FF.F.FF", ".FgggF.", "FFgwgFF", ".FgggF.", "FF.F.FF", "F..F..F"], (3, 4)),
+    'flame': (1, 'black', .02, 1.00, ["...F..F", ".F..FFF", "...FFgF", "..FFgwF", "...NgFF", "..N.FF.", "pN.....", "Pp....."], (3, 3)),
+    'infinity': (1, 'purple', -.03, .85, [".YY.YY.", "Y..Y..Y", "y..y..y", ".yy.yy."], (3, 5)),
+    'multishot': (1, 'cyan', -.05, .80, ["...w...", "..vwv..", "w..N..w", "wv.N.vw", "N..N..N", "N..N..N", "N..N..N", "p.pNp.p", "p..p..p"], (3, 3)),
+    'piercing': (4, 'light_blue', -.04, .85, ["...n22.", "...n2..", ".RRnRR.", ".wRRRr.", "pNNNNNk", ".RRRRr.", ".RRRrr.", "..R.r.."], (3, 3)),
 }
 # outras versoes guardadas (vao para alternativos/)
 GUARDADOS = {

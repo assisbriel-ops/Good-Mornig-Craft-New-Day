@@ -423,6 +423,96 @@
           "type": "minecraft:model",
           "model": "minecraft:item/enchanted_book/fortune"
         }
+      },
+      {
+        "when": [
+          {
+            "minecraft:power": 1
+          },
+          {
+            "minecraft:power": 2
+          },
+          {
+            "minecraft:power": 3
+          },
+          {
+            "minecraft:power": 4
+          },
+          {
+            "minecraft:power": 5
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/power"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:punch": 1
+          },
+          {
+            "minecraft:punch": 2
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/punch"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:flame": 1
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/flame"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:infinity": 1
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/infinity"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:multishot": 1
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/multishot"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:piercing": 1
+          },
+          {
+            "minecraft:piercing": 2
+          },
+          {
+            "minecraft:piercing": 3
+          },
+          {
+            "minecraft:piercing": 4
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/piercing"
+        }
       }
     ],
     "fallback": {
