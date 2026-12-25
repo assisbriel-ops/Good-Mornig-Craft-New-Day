@@ -280,3 +280,4 @@ Regra das variações (25-11): toda variação = bloco principal intacto por bai
 - `block/creaking_heart`, `creaking_heart_top` (1.21.5) · 25-12 · coração seco: costelas vazias, escuras, na matiz da casca, sem seiva.
 - `block/pale_hanging_moss`, `_tip` (1.21.4) · 25-12 · mesmo desenho na cor do `pale_moss_block`. **Cor provisória** (Gabriel); a da casca em `alternativos/`.
 - `prototipos/folhas/carvalho_14` (fora do download) · 25-12 · folha aprovada, árvore a definir: 4 grandes, 4 médias, 1 pequena e 5 miudinhas do próprio `block/oak_leaves`, pixel a pixel, sem ampliar nem sobrepor; só a miudinha encosta, na quina. 55% de cobertura (a de carvalho tem 43%).
+- `prototipos/folhas/carvalho_17` (fora do download) · 25-12 · folha miúda aprovada, árvore a definir: 18 pequenas e 12 miudinhas do próprio `block/oak_leaves`, sem ampliar nem sobrepor. 33% de cobertura.
