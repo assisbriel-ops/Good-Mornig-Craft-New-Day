@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 25/12: folha nova aprovada (14) guardada em `prototipos/folhas/carvalho_14.png`: as folhas originais do carvalho em outra disposição, 55% de cobertura. Falta o Gabriel dizer em qual árvore entra; nenhuma folha do pacote mudou.
 - 25/12: carvalho pálido completo em `proximas/`, menos as folhas: cerca e portão, placas (molde antigo e o da 26.2), barco e barco com baú, coração seco (1.21.5) e enfeite de armadura em resina. O musgo pendente passou para a cor do musgo (cor provisória). Aprovado; falta ver no jogo.
 - 25/12: cogumelo prateleira refeito (26.3) em `proximas/`, 2 tamanhos e a partícula: anéis que acompanham a caixa do bloco, laranja virando a quina, beira creme e fundo em anéis lisos. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 25/12: barco e barco com baú do choupo (26.3) em `proximas/`, brancos, com os ícones. Madeira do choupo completa. Aprovado; falta ver no jogo.

@@ -279,3 +279,4 @@ Regra das variações (25-11): toda variação = bloco principal intacto por bai
 - `block/pale_oak_sign`, `pale_oak_hanging_sign`, `gui/signs/pale_oak` (26.2), `entity/signs/*`, `gui/hanging_signs/pale_oak`, `item/pale_oak_*sign` (1.21.4) · 25-12 · desenho das placas GM, tábua, estaca e viga na mesma madeira (cores da `pale_oak_planks`); ferragens intactas.
 - `block/creaking_heart`, `creaking_heart_top` (1.21.5) · 25-12 · coração seco: costelas vazias, escuras, na matiz da casca, sem seiva.
 - `block/pale_hanging_moss`, `_tip` (1.21.4) · 25-12 · mesmo desenho na cor do `pale_moss_block`. **Cor provisória** (Gabriel); a da casca em `alternativos/`.
+- `prototipos/folhas/carvalho_14` (fora do download) · 25-12 · folha aprovada, árvore a definir: 4 grandes, 4 médias, 1 pequena e 5 miudinhas do próprio `block/oak_leaves`, pixel a pixel, sem ampliar nem sobrepor; só a miudinha encosta, na quina. 55% de cobertura (a de carvalho tem 43%).
