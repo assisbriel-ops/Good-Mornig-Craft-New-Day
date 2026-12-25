@@ -321,6 +321,108 @@
           "type": "minecraft:model",
           "model": "minecraft:item/enchanted_book/respiration"
         }
+      },
+      {
+        "when": [
+          {
+            "minecraft:aqua_affinity": 1
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/aqua_affinity"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:depth_strider": 1
+          },
+          {
+            "minecraft:depth_strider": 2
+          },
+          {
+            "minecraft:depth_strider": 3
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/depth_strider"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:soul_speed": 1
+          },
+          {
+            "minecraft:soul_speed": 2
+          },
+          {
+            "minecraft:soul_speed": 3
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/soul_speed"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:swift_sneak": 1
+          },
+          {
+            "minecraft:swift_sneak": 2
+          },
+          {
+            "minecraft:swift_sneak": 3
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/swift_sneak"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:efficiency": 1
+          },
+          {
+            "minecraft:efficiency": 2
+          },
+          {
+            "minecraft:efficiency": 3
+          },
+          {
+            "minecraft:efficiency": 4
+          },
+          {
+            "minecraft:efficiency": 5
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/efficiency"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:fortune": 1
+          },
+          {
+            "minecraft:fortune": 2
+          },
+          {
+            "minecraft:fortune": 3
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/fortune"
+        }
       }
     ],
     "fallback": {

@@ -26,6 +26,7 @@ CORES = {
     '4': '#93BDDC', '5': '#A8DBFE', '6': '#346EBB', 'b': '#6CA0E0',                  # bolha e la azul-clara
     '7': '#63C1D6', '8': '#93DBEC', '9': '#DFFFFF',                                  # diamante
     'T': '#3F3F3F', 'a': '#B79ECF',                                                  # la cinza e fogo das almas
+    't': '#5D5D5D',
 }
 
 # id: (nivel maximo, la da capa, claridade, croma, desenho, canto do desenho)
@@ -48,6 +49,12 @@ LIVROS = {
     'thorns': (3, 'pink', -.04, .80, ["...p....", "..222.p.", ".p221.2.", ".2.22p2p", "p2p2222.", ".2221p..", "..p22...", "...221p.", "..p21..."], (3, 3)),
     'feather_falling': (4, 'light_blue', -.04, .85, [".....ppp", "...pppPp", "..ppPPp.", ".ppPpP..", ".pPpPq..", ".PpPq...", ".qPq....", "q......."], (3, 3)),
     'respiration': (3, 'blue', -.03, .85, ["....cc.", "...c..c", "...c..c", "....cc.", ".ccc...", "cpcci..", "cccci.c", ".cii..."], (3, 3)),
+    'aqua_affinity': (1, 'cyan', -.05, .80, ["...9...", "...5...", "..555..", "..555..", ".9555b.", ".9555b.", ".5555b.", "..5bb.."], (3, 3)),
+    'depth_strider': (3, 'blue', -.03, .85, ["..nNNn.", "..nNN..", "..nNN..", "..nNNN.", "..nNNNN", "..nnnnn", "4.44.44", "644644."], (3, 3)),
+    'soul_speed': (3, 'brown', -.03, .80, ["..aaa..", ".apppa.", "apppppa", "aTpTppa", "aTpTppa", "apppppa", "appTppa", "a.aa.aa"], (3, 3)),
+    'swift_sneak': (3, 'white', -.07, 1.00, [".TTTTT.", "TTTTTTT", "TqqqqqT", "ThpqhpT", "TqqqqqT", "TTTTTTT", ".TTTTT.", "..tTt.."], (3, 3)),
+    'efficiency': (5, 'yellow', -.04, .85, [".wwwv..", "...kvv.", "...nkvv", "..nN.kv", ".nN...v", "nN....v", "N......"], (3, 4)),
+    'fortune': (3, 'black', .02, 1.00, ["..999..", ".98889.", "9888887", "7988877", ".78877.", "..787..", "...7..."], (3, 4)),
 }
 # outras versoes guardadas (vao para alternativos/)
 GUARDADOS = {
