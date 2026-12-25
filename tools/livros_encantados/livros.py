@@ -35,6 +35,9 @@ LIVROS = {
     'smite': (5, 'yellow', -.04, .85, [".ppppp.", "ppppppp", "phhphhp", "phhphhP", "pppkppP", ".pPPPP.", ".PkPkP."], (3, 3)),
     'bane_of_arthropods': (5, 'orange', -.04, .8, ["n......n", ".n.nn.n.", "..nnnn..", "nnnNNnnn", "..nNNn..", ".nnnnnn.", "n.RnnR.n", "n......n"], (3, 3)),
     'knockback': (2, 'cyan', -.05, .8, ["..pp...", "...pp..", "....pp.", "ppppppp", "....PP.", "...PP..", "..PP..."], (3, 4)),
+    'looting': (3, 'green', -.00, .85, ["..n..n.", "...oo..", "..NNNN.", ".NNyyNN", "nNyYyNN", "nNNyyNN", "nnNNNNn", ".nnnnn."], (3, 3)),
+    'sweeping_edge': (3, 'purple', -.03, .85, ["pppp....", "..pppp..", "....ppp.", ".....ppp", ".....ppp", ".....PPp", "....PPP.", "..PPPP..", "PPPP...."], (3, 3)),
+    'unbreaking': (3, 'white', -.07, 1, ["ddddddd.", "kkkkkkdd", ".kkkkkk.", "..kkkk..", "...kk...", "..kkkk..", ".kdddkk.", ".kkkkkk."], (3, 3)),
 }
 # outras versoes guardadas (vao para alternativos/)
 GUARDADOS = {
