@@ -24,7 +24,7 @@ O que ainda falta: `docs/auditoria/`.
 12. Mundo ou servidor sem foto: o nosso sol nascendo.
 13. Itens e mobs da Bedrock aprovados.
 14. Armadura de cobre de bebê com a manga curta, como as outras (feita).
-15. Realms, letras e blocos de teste ficam por último.
+15. Realms, letras e blocos de teste ficam por último (feitos).
 
 ## Lista das imagens da primeira parte
 Na versão 1.21.1 vale para o pacote atual; as demais estão em `proximas/<versão>/`.
@@ -166,3 +166,8 @@ Na versão 1.21.1 vale para o pacote atual; as demais estão em `proximas/<vers�
 
 ## Ajuste da tocha de cobre (1 imagens)
 - 1.21.9: `block/copper_torch`
+
+## Extras: Realms, logos, letras e blocos de teste (39 imagens)
+- 1.21.1: `font/accented`, `font/ascii_sga`, `font/asciillager`, `font/nonlatin_european`, `gui/presets/isles`, `gui/realms/adventure`, `gui/realms/empty_frame`, `gui/realms/experience`, `gui/realms/inspiration`, `gui/realms/new_world`, `gui/realms/no_realms`, `gui/realms/snapshot_realms`, `gui/realms/survival_spawn`, `gui/realms/upload`, `gui/sprites/icon/invite`, `gui/sprites/icon/new_realm`, `gui/sprites/icon/news`, `gui/sprites/icon/trial_available`, `gui/sprites/notification/1`, `gui/sprites/notification/2`, `gui/sprites/notification/3`, `gui/sprites/notification/4`, `gui/sprites/notification/5`, `gui/sprites/notification/more`, `gui/sprites/player_list/make_operator`, `gui/sprites/player_list/remove_operator`, `gui/sprites/player_list/remove_player`, `gui/sprites/realm_status/expired`, `gui/sprites/widget/slot_frame`, `gui/title/minceraft`, `gui/title/mojangstudios`, `gui/title/realms`
+- 1.21.5: `block/test_block_accept`, `block/test_block_fail`, `block/test_block_log`, `block/test_block_start`, `block/test_instance_block`
+- 26.3: `gui/realms/friends`, `gui/sprites/icon/trial_available`

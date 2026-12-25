@@ -4,31 +4,26 @@ Atualizada em 25/12/2026, com a leva "Criação de natal". Planilha com prévias
 
 | Categoria | Pronto | Não precisa | Aguardando aprovação | Criar | Total |
 |---|---|---|---|---|---|
-| Blocos | 1311 | 4 | 0 | 5 | 1320 |
+| Blocos | 1316 | 4 | 0 | 0 | 1320 |
 | Itens | 839 | 0 | 0 | 0 | 839 |
 | Mobs e entidades | 780 | 0 | 0 | 0 | 780 |
 | Partículas | 285 | 22 | 0 | 0 | 307 |
 | Efeitos | 41 | 0 | 0 | 0 | 41 |
 | Quadros | 52 | 0 | 0 | 0 | 52 |
 | Mapas | 42 | 0 | 0 | 0 | 42 |
-| Telas e menus | 541 | 4 | 0 | 29 | 574 |
+| Telas e menus | 570 | 4 | 0 | 0 | 574 |
 | Céu e tela | 30 | 0 | 0 | 0 | 30 |
 | Skins padrão | 10 | 0 | 0 | 8 | 18 |
-| Letras | 1 | 0 | 0 | 4 | 5 |
+| Letras | 5 | 0 | 0 | 0 | 5 |
 | Outros | 0 | 2 | 0 | 0 | 2 |
-| **Total** | **3932** | **32** | **0** | **46** | **4010** |
+| **Total** | **3970** | **32** | **0** | **8** | **4010** |
 
 ## Aguardando aprovação (0)
 
 
-## Criar (46)
+## Criar (8)
 
-- **Blocos:** Blocos de teste (só para criadores de mapa) (5): pouca prioridade · `block/test_block_accept` …
-- **Telas e menus:** Logos e capa de mundo plano (3): opcional · `gui/presets/isles` …
-- **Telas e menus:** Realms: capas, avisos e ícones (25): opcional, só para quem usa Realms · `gui/realms/adventure` …
-- **Telas e menus:** Moldura de slot do Realms (1): opcional · `gui/sprites/widget/slot_frame`
 - **Skins padrão:** Skins padrão do jogador (8 personagens, 2 braços) (8): opcional · `entity/player/slim/efe` …
-- **Letras:** Letras: acentos, línguas europeias, runas da mesa e dos illagers (4): opcional · `font/accented` …
 
 ## Não precisa (32)
 

@@ -4,7 +4,7 @@
 
 ## ✅ Feito
 - 25/12: skins padrão novas, braço largo e fino: ruivo de flanela (Ari), moreno de jaqueta jeans (Zuri), ruiva meio gótica (Alex) e loira de rosa com flor no cabelo (Kai). Aprovado; falta ver no jogo.
-- 25/12: **criação de natal** (produção de natal), 476 imagens na primeira parte que põem a GM em dia com a 26.4.1 (camas, lua, selas, arreios, mapas, mobs, partículas e nomes novos). Também luz, clima e tela (11 peças) e ícones e capas de menu (33). Lista e decisões em `docs/criacao-de-natal.md`. Aprovado; falta ver no jogo.
+- 25/12: **criação de natal** (produção de natal), 476 imagens na primeira parte que põem a GM em dia com a 26.4.1 (camas, lua, selas, arreios, mapas, mobs, partículas e nomes novos). Também luz, clima e tela (11 peças) ícones e capas de menu (33) e extras do Realms, logos, letras e blocos de teste (39). Lista e decisões em `docs/criacao-de-natal.md`. Aprovado; falta ver no jogo.
 - 25/12: folhas novas aprovadas, guardadas em `prototipos/folhas/`: 14 (cheia, 55% de cobertura) e 17 (miúda, 33%), as folhas originais do carvalho em outra disposição. Falta o Gabriel dizer em qual árvore cada uma entra; nenhuma folha do pacote mudou.
 - 25/12: carvalho pálido completo em `proximas/`, menos as folhas: cerca e portão, placas (molde antigo e o da 26.2), barco e barco com baú, coração seco (1.21.5) e enfeite de armadura em resina. O musgo pendente passou para a cor do musgo (cor provisória). Aprovado; falta ver no jogo.
 - 25/12: cogumelo prateleira refeito (26.3) em `proximas/`, 2 tamanhos e a partícula: anéis que acompanham a caixa do bloco, laranja virando a quina, beira creme e fundo em anéis lisos. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
@@ -390,7 +390,7 @@
 - 03/12: raízes do mangue com corte entre as duas da esquerda; raiz com lama refeita (lateral e topo) a partir delas; propágulo pendurado sem folhinhas. Aprovado.
 
 ## 📋 Próximo
-- **Criação de natal, o que resta:** skins padrão (em outra conversa) e, por último, Realms, letras e blocos de teste. O que falta, com prévias: `docs/auditoria/`.
+- **Criação de natal, o que resta:** terminar as skins padrão (em outra conversa) e ver tudo no jogo com o pacote de teste da 26.4.1 (`tools/pacote_teste_26_4.py`). O que falta: `docs/auditoria/`.
 - **Cavalo esqueleto (22/12):** simplificar. Tem informação demais: os ossos dos dois lados se embaralham quando se vê através dele.
 - **Ferramentas de cobre (16/12):** Gabriel vai dar uma olhada à mão nas 5 (`proximas/1.21.9/.../item/copper_*`).
 - **Pendências de 07/12 (Gabriel):**
@@ -408,7 +408,6 @@
 - Cerejeiral: vegetação com cor própria travada no bioma (#B6DB61); só muda por datapack (junto com o bloco de grama de lá) ou repintando a vegetação para todos os biomas. Gabriel deixou para lá em 06/12.
 - Família do enxofre: cinábrio (rampa e textura); depois polido, tijolos e demais peças do conjunto.
 - Citrino: variações sorteadas do bloco (macro entre blocos); derivada de matiz fixa para comparar.
-- **Interface ainda vanilla (02/12):** widget `slot_frame` (uso não encontrado), títulos/logo e telas do Realms (só os ícones de estado estão prontos).
 - Tijolo de ardósia cinzelado: conferir se não está escuro demais.
 - Rodada 29/11 em espera (opções já mostradas): para-raios simplificado, cobre cortado com menos grão.
 - Ícones de slot vazio da armadura (`empty_armor_slot_*`, também no inventário) em contorno marrom, diferente dos outros cinza pintados: Gabriel decide depois.
