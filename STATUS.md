@@ -405,6 +405,12 @@ Artes em `pendentes/`, uma pasta por número; antes e depois em `pendentes/pranc
 - [ ] **12. Grama da planície:** mais verde, com os tufos mais claros. **Pergunta:** o verde também muda praia, rio, bétulas, prado e cerejeiral, e os tufos clareiam em todo o mundo. Pode? Sugestão: sim.
 - [ ] **13. Baú duplo:** um pontinho escuro solto, limpo na quina de trás.
 
+## 🎨 Produção de natal: protótipos (25/12)
+Em `prototipos/producao-de-natal/`, com pranchas. Fora do download; falta o Ilan escolher o que entra.
+- **Tijolos** (8), **plantas** (12), **ferramentas e itens** (12): a escolher.
+- **Dimensão nova (The Sift):** o Ilan gostou de verdade. Salvos o terreno (27 peças) e a pesquisa; as madeiras entram na versão mais perto do anúncio.
+- **Quadros** (10 pequenos e 8 grandes): o Ilan achou cheios de elementos e informação. Em produção: modelos mais simples para cada tamanho.
+
 ## 📋 Próximo
 - **Criação de natal, o que resta:** ver tudo no jogo com o pacote de teste da 26.4.1 (`tools/pacote_teste_26_4.py`). Lista da auditoria: 100%, `docs/auditoria/`. No Bedrock, tocha e lanternas de cobre ainda têm o azul antigo.
 - **Cavalo esqueleto (22/12):** simplificar. Tem informação demais: os ossos dos dois lados se embaralham quando se vê através dele.
