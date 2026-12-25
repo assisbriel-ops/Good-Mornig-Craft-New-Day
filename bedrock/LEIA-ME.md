@@ -58,3 +58,11 @@ Produção de natal: a arte nova do Java levada para cá. `natal/montar.py` roda
 - Entraram: tocha, chama e lanternas de cobre no azul novo (a chama fica nas casas verdes de `particle/particles.png`), folhas de carvalho pálido, folhelho cinzelado, prateleira, barcos e placas das madeiras novas, alçapão de choupo, folhas secas, clarão do End, enjoo, tela congelando (`ui/frozen_effect`), neve, armadura de cobre de bebê, abelhinhas, capas de mundo, pacote e Realms sem foto, Alex.
 - `GM-skins.mcpack`: as nove skins, braço largo e fino, num pacote de skins à parte, porque as do próprio jogo são fechadas.
 - Sem lugar no Bedrock: blocos de teste, sombra, vinheta e borda do mundo (o jogo desenha sozinho), ícones de estatísticas e telas do Realms (interface fechada). Letras: não conferido se o jogo aceita, ficaram de fora.
+
+## O resto (0.9.0, 25/12, produção de natal)
+`resto/montar.py` roda por último e só preenche nome que nenhuma frente fez: mesmo desenho e claridade do jogo, nas cores da GM (madeira e papel nos cinzas; lã, ouro e tábua nas cores), e arte do Java onde há par. `resto/letras.py` faz `font/default8.png` (casas de 8x8; maiúscula com acento fica mais baixa) e `font/ascii_sga.png`.
+Conta: a lista do jogo (1.26.70) tem 5.126 imagens; o pacote cobre 4.745. Das 381 que ficam:
+- 117 são máscara lisa (branco ou preto) que o jogo pinta sozinho, 30 têm função técnica (calibração, mapas de cor iguais ao Java), 33 são sobras de versões antigas e 6 já vêm estragadas no original.
+- 59 são marcas (Xbox, Realms, parceiros, letreiros da loja).
+- 136 são ilustrações e personagens (dicas animadas, "Como jogar", bichos da loja, Alex e Steve posando): pedem arte nova.
+Fechado a pacotes (Ore UI): jogar, criar e editar mundo, quase todas as configurações, perfil, conquistas, morte, dormir, Realms e a página principal da loja. O resto da loja e o provador têm peças prontas aqui; falta ver no jogo se ele aceita.
