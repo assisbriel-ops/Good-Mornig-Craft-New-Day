@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 25/12: skins padrão novas, braço largo e fino: ruivo de flanela (Ari), moreno de jaqueta jeans (Zuri), ruiva meio gótica (Alex) e loira de rosa com flor no cabelo (Kai). Aprovado; falta ver no jogo.
 - 25/12: **criação de natal** (produção de natal), 476 imagens na primeira parte que põem a GM em dia com a 26.4.1 (camas, lua, selas, arreios, mapas, mobs, partículas e nomes novos). Também luz, clima e tela (11 peças). Lista e decisões em `docs/criacao-de-natal.md`. Aprovado; falta ver no jogo.
 - 25/12: folhas novas aprovadas, guardadas em `prototipos/folhas/`: 14 (cheia, 55% de cobertura) e 17 (miúda, 33%), as folhas originais do carvalho em outra disposição. Falta o Gabriel dizer em qual árvore cada uma entra; nenhuma folha do pacote mudou.
 - 25/12: carvalho pálido completo em `proximas/`, menos as folhas: cerca e portão, placas (molde antigo e o da 26.2), barco e barco com baú, coração seco (1.21.5) e enfeite de armadura em resina. O musgo pendente passou para a cor do musgo (cor provisória). Aprovado; falta ver no jogo.
