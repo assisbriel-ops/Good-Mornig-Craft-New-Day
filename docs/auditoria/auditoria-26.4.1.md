@@ -11,29 +11,23 @@ Atualizada em 25/12/2026, com a leva "Criação de natal". Planilha com prévias
 | Efeitos | 41 | 0 | 0 | 0 | 41 |
 | Quadros | 52 | 0 | 0 | 0 | 52 |
 | Mapas | 42 | 0 | 0 | 0 | 42 |
-| Telas e menus | 511 | 4 | 0 | 59 | 574 |
-| Céu e tela | 28 | 0 | 0 | 2 | 30 |
-| Skins padrão | 2 | 0 | 0 | 16 | 18 |
+| Telas e menus | 541 | 4 | 0 | 29 | 574 |
+| Céu e tela | 30 | 0 | 0 | 0 | 30 |
+| Skins padrão | 10 | 0 | 0 | 8 | 18 |
 | Letras | 1 | 0 | 0 | 4 | 5 |
 | Outros | 0 | 2 | 0 | 0 | 2 |
-| **Total** | **3892** | **32** | **0** | **86** | **4010** |
+| **Total** | **3932** | **32** | **0** | **46** | **4010** |
 
 ## Aguardando aprovação (0)
 
 
-## Criar (86)
+## Criar (46)
 
 - **Blocos:** Blocos de teste (só para criadores de mapa) (5): pouca prioridade · `block/test_block_accept` …
 - **Telas e menus:** Logos e capa de mundo plano (3): opcional · `gui/presets/isles` …
 - **Telas e menus:** Realms: capas, avisos e ícones (25): opcional, só para quem usa Realms · `gui/realms/adventure` …
-- **Telas e menus:** Contorno do coração piscando (1): hoje igual ao do Vanilla · `gui/sprites/hud/heart/container_blinking`
-- **Telas e menus:** Iconezinhos de menu: busca, link, vídeo, informação (10) · `gui/sprites/icon/chat_modified` …
-- **Telas e menus:** Lista de mundos e servidores: setas e avisos (10) · `gui/sprites/server_list/move_down` …
-- **Telas e menus:** Ícones da tela de estatísticas (9) · `gui/sprites/statistics/block_mined` …
 - **Telas e menus:** Moldura de slot do Realms (1): opcional · `gui/sprites/widget/slot_frame`
-- **Céu e tela:** Capa de pacote sem imagem (1) · `misc/unknown_pack`
-- **Céu e tela:** Capa de servidor sem imagem (1) · `misc/unknown_server`
-- **Skins padrão:** Skins padrão do jogador (8 personagens, 2 braços) (16): opcional · `entity/player/slim/alex` …
+- **Skins padrão:** Skins padrão do jogador (8 personagens, 2 braços) (8): opcional · `entity/player/slim/efe` …
 - **Letras:** Letras: acentos, línguas europeias, runas da mesa e dos illagers (4): opcional · `font/accented` …
 
 ## Não precisa (32)
