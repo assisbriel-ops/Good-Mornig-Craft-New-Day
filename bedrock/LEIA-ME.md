@@ -52,3 +52,9 @@ Continua sendo um pacote só (`pacote/`). Cada frente entrega em `interface-bedr
 
 ## Vibrant Visuals (0.7.0)
 `textures/**/*_mers.tga` e `*.texture_set.json`, `lighting/`, `color_grading/`, `local_lighting/` e `pbr/` vêm de `vibrant/` (gerador próprio). Se uma textura mudar de tamanho, refazer com `vibrant/montar.sh`. O manifest tem `"capabilities": ["pbr"]` e versão mínima 1.21.120.
+
+## Criação de natal (0.8.0, 25/12)
+Produção de natal: a arte nova do Java levada para cá. `natal/montar.py` roda **por último**, por cima de `blocos/`, `itens/`, `mobs/`, `jogo/` e `revisao/`, porque troca peças que elas desenharam pelas aprovadas no Java. Depois dele, refazer `vibrant/montar.sh`.
+- Entraram: tocha, chama e lanternas de cobre no azul novo (a chama fica nas casas verdes de `particle/particles.png`), folhas de carvalho pálido, folhelho cinzelado, prateleira, barcos e placas das madeiras novas, alçapão de choupo, folhas secas, clarão do End, enjoo, tela congelando (`ui/frozen_effect`), neve, armadura de cobre de bebê, abelhinhas, capas de mundo, pacote e Realms sem foto, Alex.
+- `GM-skins.mcpack`: as nove skins, braço largo e fino, num pacote de skins à parte, porque as do próprio jogo são fechadas.
+- Sem lugar no Bedrock: blocos de teste, sombra, vinheta e borda do mundo (o jogo desenha sozinho), ícones de estatísticas e telas do Realms (interface fechada). Letras: não conferido se o jogo aceita, ficaram de fora.

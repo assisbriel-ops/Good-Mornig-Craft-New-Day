@@ -31,8 +31,8 @@ for x in('crafter_east','crafter_west','crafter_south','crafter_north'):
 for x in('copper','exposed_copper','weathered_copper','oxidized_copper'):
     n={'copper':1,'exposed_copper':.85,'weathered_copper':.7,'oxidized_copper':.55}[x]
     for y in('','_powered'):LUZ[f'{x}_bulb_lit{y}']=(('diferenca','blocks/%s'+x+'_bulb',.1,.6),int(58*n),None)
-    LUZ[x+'_lantern']=(('cor',(225,275),.04,.5),56,None)
-LUZ['copper_torch']=(('cor',(200,275),.03,.5),38,None)
+    LUZ[x+'_lantern']=(('cor',(190,275),.02,.7),56,None)
+LUZ['copper_torch']=(('cor',(190,275),.02,.7),38,None)
 for x in('ochre','pearlescent','verdant'):
     for y in('side','top'):LUZ[f'{x}_froglight_{y}']=_tudo(16)
 for x in('trial_spawner_side_active','trial_spawner_top_active','trial_spawner_top_ejecting_reward','trial_spawner_top_open'):LUZ[x]=LUZ[x+'_ominous']=_frio(45)
