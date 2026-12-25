@@ -13,17 +13,16 @@ Atualizada em 25/12/2026, com a leva "Criação de natal". Planilha com prévias
 | Mapas | 42 | 0 | 0 | 0 | 42 |
 | Telas e menus | 570 | 4 | 0 | 0 | 574 |
 | Céu e tela | 30 | 0 | 0 | 0 | 30 |
-| Skins padrão | 10 | 0 | 0 | 8 | 18 |
+| Skins padrão | 18 | 0 | 0 | 0 | 18 |
 | Letras | 5 | 0 | 0 | 0 | 5 |
 | Outros | 0 | 2 | 0 | 0 | 2 |
-| **Total** | **3970** | **32** | **0** | **8** | **4010** |
+| **Total** | **3978** | **32** | **0** | **0** | **4010** |
 
 ## Aguardando aprovação (0)
 
 
-## Criar (8)
+## Criar (0)
 
-- **Skins padrão:** Skins padrão do jogador (8 personagens, 2 braços) (8): opcional · `entity/player/slim/efe` …
 
 ## Não precisa (32)
 

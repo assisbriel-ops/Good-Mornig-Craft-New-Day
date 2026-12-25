@@ -391,7 +391,7 @@
 - 03/12: raízes do mangue com corte entre as duas da esquerda; raiz com lama refeita (lateral e topo) a partir delas; propágulo pendurado sem folhinhas. Aprovado.
 
 ## 📋 Próximo
-- **Criação de natal, o que resta:** terminar as skins padrão (em outra conversa) e ver tudo no jogo com o pacote de teste da 26.4.1 (`tools/pacote_teste_26_4.py`). O que falta: `docs/auditoria/`.
+- **Criação de natal, o que resta:** passar a lanterna de cobre para o azul da chama (em outra conversa) e ver tudo no jogo com o pacote de teste da 26.4.1 (`tools/pacote_teste_26_4.py`). Contagem: `docs/auditoria/`.
 - **Cavalo esqueleto (22/12):** simplificar. Tem informação demais: os ossos dos dois lados se embaralham quando se vê através dele.
 - **Ferramentas de cobre (16/12):** Gabriel vai dar uma olhada à mão nas 5 (`proximas/1.21.9/.../item/copper_*`).
 - **Pendências de 07/12 (Gabriel):**
