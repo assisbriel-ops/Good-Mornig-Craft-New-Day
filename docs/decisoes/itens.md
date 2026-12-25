@@ -58,3 +58,4 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `item/pale_oak_door` (1.21.4) · 24-12 · ícone da porta de padaria, 10x15 como os outros: seis vidros vazados, rodapé de tábua, dobradiças e puxador comprido, só com pixels e cores da porta. Em `proximas/1.21.4/`.
 - `item/poplar_door` (26.3) · 24-12 · ícone da porta de folha, 10x15 como os outros: folha vazada, ripas deitadas e a maçaneta da `item/mangrove_door`, nas cores da porta. Em `proximas/26.3/`.
 - Criação de natal, itens: 16 `item/*_harness`, 16 `item/*_map`, armadura e pepita de cobre, `copper_horse_armor`, 2 moldes de estandarte, `music_disc_bounce`, `leaf_litter`, `wildflowers`, `trims/items/*` · 25/12 · desenhos da nossa Bedrock. Lista em `docs/criacao-de-natal.md`.
+- `proximas/1.21.9/.../item/*copper_lantern` (4 estágios) · 25/12 · produção de natal · só a luz mudou: azul da lâmpada de cobre, igual ao bloco. Antigas em `alternativos/`.

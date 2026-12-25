@@ -16,7 +16,7 @@
 - 24/12: porta do choupo (26.3) em `proximas/`, com o ícone: folha vazada, ripas deitadas claras e maçaneta simples. Versão escura em `alternativos/`. Aprovado; falta ver no jogo.
 - 24/12: musgo pálido (1.21.4) em `proximas/`: o nosso musgo em verde bem lavado, tapete subindo na parede em fios ondulados, e o pendente em fios finos que terminam em caracol, na cor da casca. Aprovado; falta ver no jogo.
 - 24/12: prateleiras (1.21.9) em `proximas/`, um modelo por madeira: carvalho (caixote), pinheiro (cabana), bétula (arquinhos), selva (cipó), mangue (arco), cerejeira (torii), bambu (corda do bote), acácia (ripas largas), carvalho escuro (cornija e colunas), carmesim (chapéu de cogumelo), distorcido (fitas de ferro) e choupo (ripas em pé, 26.3), com lateral própria. E carvalho pálido (filete escuro corrido). Coleção completa, 13 madeiras. Aprovado; falta ver no jogo.
-- 24/12: corrente nova, de elos ovais, no ferro (já neste pacote) e no cobre, e lanterna de cobre com a luz azul da tocha, nos 4 estágios (1.21.9, em `proximas/`). Corrente antiga em `alternativos/`. Aprovado; falta ver no jogo.
+- 24/12: corrente nova, de elos ovais, no ferro (já neste pacote) e no cobre, e lanterna de cobre com a luz azul da tocha (em 25/12, no azul da chama), nos 4 estágios (1.21.9, em `proximas/`). Corrente antiga em `alternativos/`. Aprovado; falta ver no jogo.
 - 24/12: muda do choupo (26.3) em `proximas/`: em forma de chama, do amarelo ao vermelho em degradê. Aprovado; falta ver no jogo.
 - 24/12: madeira do choupo (26.3) em `proximas/`: branca, com fumaça leve só nas frestas. Tábua, topo do tronco e tronco descascado com o topo dele. Aprovado; falta ver no jogo.
 - 24/12: mudas novas: cerejeira em bonsai com três nuvens de flor (antiga em `alternativos/`) e carvalho pálido com barbas de folha (1.21.4, em `proximas/`). Aprovado; falta ver no jogo.
@@ -391,7 +391,7 @@
 - 03/12: raízes do mangue com corte entre as duas da esquerda; raiz com lama refeita (lateral e topo) a partir delas; propágulo pendurado sem folhinhas. Aprovado.
 
 ## 📋 Próximo
-- **Criação de natal, o que resta:** passar a lanterna de cobre para o azul da chama (em outra conversa) e ver tudo no jogo com o pacote de teste da 26.4.1 (`tools/pacote_teste_26_4.py`). Contagem: `docs/auditoria/`.
+- **Criação de natal, o que resta:** ver tudo no jogo com o pacote de teste da 26.4.1 (`tools/pacote_teste_26_4.py`). Lista da auditoria: 100%, `docs/auditoria/`. No Bedrock, tocha e lanternas de cobre ainda têm o azul antigo.
 - **Cavalo esqueleto (22/12):** simplificar. Tem informação demais: os ossos dos dois lados se embaralham quando se vê através dele.
 - **Ferramentas de cobre (16/12):** Gabriel vai dar uma olhada à mão nas 5 (`proximas/1.21.9/.../item/copper_*`).
 - **Pendências de 07/12 (Gabriel):**

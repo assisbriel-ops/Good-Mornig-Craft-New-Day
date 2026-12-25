@@ -285,3 +285,4 @@ Regra das variações (25-11): toda variação = bloco principal intacto por bai
 - `block/pale_oak_leaves` (1.21.4, 1.21.11) e `block/chiseled_soulshale` (26.4), criação de natal · 25/12 · folhas mais cheias (55%), sem sobreposição: disposição da `prototipos/folhas/carvalho_14` na cor do musgo pálido; folhelho em verde-água: mesmo desenho, cor meio a meio com o `oxidized_copper` GM.
 - `proximas/1.21.9/.../block/copper_torch` · 25/12 · só o miolo mudou: azul da lâmpada de cobre, igual à chama nova. Antiga em `alternativos/`.
 - `block/test_*` (1.21.5) · 25-12 · produção de natal · base do bloco de estrutura, um desenho colorido por função.
+- `proximas/1.21.9/.../block/*copper_lantern` (4 estágios) · 25/12 · produção de natal · só a luz mudou: azul da lâmpada de cobre, igual à tocha e à chama. Antigas em `alternativos/`.
