@@ -66,3 +66,6 @@ Conta: a lista do jogo (1.26.70) tem 5.126 imagens; o pacote cobre 4.745. Das 38
 - 59 são marcas (Xbox, Realms, parceiros, letreiros da loja).
 - 136 são ilustrações e personagens (dicas animadas, "Como jogar", bichos da loja, Alex e Steve posando): pedem arte nova.
 Fechado a pacotes (Ore UI): jogar, criar e editar mundo, quase todas as configurações, perfil, conquistas, morte, dormir, Realms e a página principal da loja. O resto da loja e o provador têm peças prontas aqui; falta ver no jogo se ele aceita.
+
+## Artes de natal (0.10.0, 25/12)
+As 136 ilustrações que faltavam, aprovadas pelo Ilan em 25/12: bichos da loja e personagens (`natal-loja/`), telas do "Como jogar" (`natal-como-jogar/`, em 4x o tamanho do jogo) e dicas animadas e sobras (`natal-dicas/`). O pacote cobre agora 4.881 das 5.126 imagens do jogo; as 245 restantes são marcas (59) e peças que não precisam mudar (186).

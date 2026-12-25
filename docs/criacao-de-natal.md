@@ -175,6 +175,6 @@ Na versão 1.21.1 vale para o pacote atual; as demais estão em `proximas/<vers�
 ## Lanterna de cobre no azul da chama (8 imagens)
 - 1.21.9: `block/copper_lantern`, `block/exposed_copper_lantern`, `block/oxidized_copper_lantern`, `block/weathered_copper_lantern`, `item/copper_lantern`, `item/exposed_copper_lantern`, `item/oxidized_copper_lantern`, `item/weathered_copper_lantern`
 
-## Bedrock (0.8.0 e 0.9.0)
+## Bedrock (0.8.0 a 0.10.0)
 O pacote `bedrock/` recebeu as peças desta leva que têm lugar lá, com a mesma arte do Java, e as nove skins num pacote à parte (`bedrock/GM-skins.mcpack`). Lista e o que ficou de fora: `bedrock/LEIA-ME.md`, seção Criação de natal. Falta ver no jogo.
-A 0.9.0 fechou o que não era criativo: letras, botões de controle, peças da loja, do Realms e do personagem, livro de receitas (847 arquivos). Para baixar: `bedrock/GM-bedrock.mcpack` e `bedrock/GM-skins.mcpack`.
+A 0.9.0 fechou o que não era criativo: letras, botões de controle, peças da loja, do Realms e do personagem, livro de receitas (847 arquivos). A 0.10.0 trouxe as 136 ilustrações aprovadas pelo Ilan: bichos da loja, personagens, telas do "Como jogar" e dicas animadas. Para baixar: `bedrock/GM-bedrock.mcpack` e `bedrock/GM-skins.mcpack`.
