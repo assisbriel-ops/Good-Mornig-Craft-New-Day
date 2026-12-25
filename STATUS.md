@@ -383,6 +383,7 @@
 - 03/12: raízes do mangue com corte entre as duas da esquerda; raiz com lama refeita (lateral e topo) a partir delas; propágulo pendurado sem folhinhas. Aprovado.
 
 ## 📋 Próximo
+- **Atualizar para a 26.4.1 (24/12):** lista completa do que falta, com contagem e prévias, em `docs/auditoria/` (planilha e `.md`).
 - **Cavalo esqueleto (22/12):** simplificar. Tem informação demais: os ossos dos dois lados se embaralham quando se vê através dele.
 - **Ferramentas de cobre (16/12):** Gabriel vai dar uma olhada à mão nas 5 (`proximas/1.21.9/.../item/copper_*`).
 - **Pendências de 07/12 (Gabriel):**
