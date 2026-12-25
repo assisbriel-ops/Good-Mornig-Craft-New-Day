@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 25/12: cerca e portão do choupo (26.3) em `proximas/`: brancos, no mesmo recorte das outras madeiras. Aprovado; falta ver no jogo.
 - 24/12: alçapão do choupo (26.3) em `proximas/`: a folha vazada da porta, deitada na diagonal, sem puxador. Aprovado; falta ver no jogo.
 - 24/12: porta do choupo (26.3) em `proximas/`, com o ícone: folha vazada, ripas deitadas claras e maçaneta simples. Versão escura em `alternativos/`. Aprovado; falta ver no jogo.
 - 24/12: musgo pálido (1.21.4) em `proximas/`: o nosso musgo em verde bem lavado, tapete subindo na parede em fios ondulados, e o pendente em fios finos que terminam em caracol, na cor da casca. Aprovado; falta ver no jogo.

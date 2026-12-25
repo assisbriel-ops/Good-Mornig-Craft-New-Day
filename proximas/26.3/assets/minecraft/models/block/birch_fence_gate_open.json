@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/gm_fence_gate_open",
+  "textures": {
+    "texture": "minecraft:block/poplar_fence_gate",
+    "particle": "minecraft:block/poplar_planks"
+  }
+}
