@@ -1,0 +1,166 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:stored_enchantments",
+    "cases": [
+      {
+        "when": [
+          {
+            "minecraft:sharpness": 1
+          },
+          {
+            "minecraft:sharpness": 2
+          },
+          {
+            "minecraft:sharpness": 3
+          },
+          {
+            "minecraft:sharpness": 4
+          },
+          {
+            "minecraft:sharpness": 5
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/sharpness"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:protection": 1
+          },
+          {
+            "minecraft:protection": 2
+          },
+          {
+            "minecraft:protection": 3
+          },
+          {
+            "minecraft:protection": 4
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/protection"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:fire_aspect": 1
+          },
+          {
+            "minecraft:fire_aspect": 2
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/fire_aspect"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:frost_walker": 1
+          },
+          {
+            "minecraft:frost_walker": 2
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/frost_walker"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:silk_touch": 1
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/silk_touch"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:mending": 1
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/mending"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:smite": 1
+          },
+          {
+            "minecraft:smite": 2
+          },
+          {
+            "minecraft:smite": 3
+          },
+          {
+            "minecraft:smite": 4
+          },
+          {
+            "minecraft:smite": 5
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/smite"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:bane_of_arthropods": 1
+          },
+          {
+            "minecraft:bane_of_arthropods": 2
+          },
+          {
+            "minecraft:bane_of_arthropods": 3
+          },
+          {
+            "minecraft:bane_of_arthropods": 4
+          },
+          {
+            "minecraft:bane_of_arthropods": 5
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/bane_of_arthropods"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:knockback": 1
+          },
+          {
+            "minecraft:knockback": 2
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/knockback"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/enchanted_book"
+    }
+  }
+}

@@ -25,6 +25,7 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Definições de item (`items/shield.json` e 36 `items/waxed_*.json`, 25/12): desde a 1.21.4 o jogo não lê mais o `overrides` do modelo. Com elas, o escudo e os cobres encerados da GM continuam aparecendo. Pacote de teste: `tools/pacote_teste_26_4.py`. Falta ver no jogo.
 
 ## 1.21.5
+- Livros encantados (`items/enchanted_book.json`, `models/item/enchanted_book/`, `textures/item/enchanted_book/`): um desenho por encantamento, sem mod. O que ainda não tem desenho, ou tem vários encantamentos, usa o livro GM de sempre. Gerados por `tools/livros_encantados/livros.py`. Falta ver no jogo.
 - Flor de cacto (`block/cactus_flower`, serve também de ícone): mandacaru branca, encostada no topo do cacto. Falta ver no jogo.
 - Capim seco (`block/short_dry_grass`, `tall_dry_grass`, servem também de ícone): tufo em chafariz, na cor do arbusto seco. Falta ver no jogo.
 - Ovos de criatura (`item/<bicho>_spawn_egg`, 81 aqui): da 1.21.5 em diante o jogo não colore mais o ovo, cada um é uma imagem. Desenho do ovo GM (`item/spawn_egg` + `_overlay`) multiplicado pelas 2 cores que o jogo usava na 1.21.4; nunca com a cara do bicho. Os bichos mais novos estão na pasta da versão deles (1.21.6 ghast feliz; 1.21.9 golem de cobre; 1.21.11 náutilo, náutilo zumbi, camelo e esqueleto ressecados; 26.2 cubo de enxofre; 26.4 zumbi congelado), com 2 cores tiradas do ovo Vanilla de cada um. Bicho novo: somar em `tools/ovos_criatura/`. Falta ver no jogo.
