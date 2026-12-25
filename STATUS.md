@@ -4,6 +4,7 @@
 
 ## ✅ Feito
 - 25/12: cogumelo prateleira refeito (26.3) em `proximas/`, 2 tamanhos e a partícula: anéis que acompanham a caixa do bloco, laranja virando a quina, beira creme e fundo em anéis lisos. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
+- 25/12: barco e barco com baú do choupo (26.3) em `proximas/`, brancos, com os ícones. Madeira do choupo completa. Aprovado; falta ver no jogo.
 - 25/12: placas do choupo (26.3) em `proximas/`: placa e placa pendurada todas brancas, com ícones e telas de escrever. Aprovado; falta ver no jogo.
 - 25/12: cerca e portão do choupo (26.3) em `proximas/`: brancos, no mesmo recorte das outras madeiras. Aprovado; falta ver no jogo.
 - 24/12: alçapão do choupo (26.3) em `proximas/`: a folha vazada da porta, deitada na diagonal, sem puxador. Aprovado; falta ver no jogo.
