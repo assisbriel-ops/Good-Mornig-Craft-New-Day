@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/calibrated_sculk_sensor",
+  "textures": {
+    "amethyst": "minecraft:block/calibrated_sculk_sensor_amethyst_active",
+    "side": "minecraft:block/sculk_sensor_side_active",
+    "calibrated_side": "minecraft:block/calibrated_sculk_sensor_input_side_active"
+  }
+}

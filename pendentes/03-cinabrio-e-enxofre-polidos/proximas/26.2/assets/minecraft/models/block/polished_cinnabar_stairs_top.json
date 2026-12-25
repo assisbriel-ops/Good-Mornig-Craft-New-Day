@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/gm_stairs_top",
+  "textures": {
+    "stairs": "minecraft:block/polished_cinnabar_stairs",
+    "block": "minecraft:block/polished_cinnabar"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/gm_stairs_inner",
+  "textures": {
+    "stairs": "minecraft:block/polished_sulfur_stairs",
+    "block": "minecraft:block/polished_sulfur"
+  }
+}

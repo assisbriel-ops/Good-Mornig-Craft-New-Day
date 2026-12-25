@@ -390,12 +390,26 @@
 
 - 03/12: raízes do mangue com corte entre as duas da esquerda; raiz com lama refeita (lateral e topo) a partir delas; propágulo pendurado sem folhinhas. Aprovado.
 
+## 👀 Para o Ilan ver (ajustes de 25/12, ainda não aprovados)
+Artes em `pendentes/`, uma pasta por número; antes e depois em `pendentes/pranchas/`. Fora do download.
+- [ ] **2. Tijolo de ardósia cinzelado:** 4% mais claro.
+- [ ] **3. Cinábrio e enxofre polidos:** lajes, escadas e muros com moldura própria (26.2).
+- [ ] **4. Citrino:** três variações sorteadas.
+- [ ] **5. Citrino de um amarelo só (sem arte):** era um teste da lista antiga. **Pergunta:** posso riscar? Sugestão: sim, o atual já está aprovado.
+- [ ] **6. Farinha de osso:** montinho de pó com o osso fincado.
+- [ ] **7. Centáurea:** pétalas mais cheias perto do miolo. **Pergunta:** era ela o "catavento" da anotação de 05/12?
+- [ ] **8. Espaços vazios da armadura e do escudo:** pintados como os outros. **Pergunta:** troco junto o da armadura do náutilo, aprovado em 24/12?
+- [ ] **9. Bloco de sculk e seus fios:** os verdes acendem devagar e as luzinhas vermelhas piscam.
+- [ ] **10. Catalisador e sensor calibrado:** a agulha treme quando ativado; o sensor acende quando ouve algo.
+- [ ] **11. Chama da fornalha:** mesmo desenho, nos laranjas da seta.
+- [ ] **12. Grama da planície:** mais verde, com os tufos mais claros. **Pergunta:** o verde também muda praia, rio, bétulas, prado e cerejeiral, e os tufos clareiam em todo o mundo. Pode? Sugestão: sim.
+- [ ] **13. Baú duplo:** um pontinho escuro solto, limpo na quina de trás.
+
 ## 📋 Próximo
 - **Criação de natal, o que resta:** ver tudo no jogo com o pacote de teste da 26.4.1 (`tools/pacote_teste_26_4.py`). Lista da auditoria: 100%, `docs/auditoria/`. No Bedrock, tocha e lanternas de cobre ainda têm o azul antigo.
 - **Cavalo esqueleto (22/12):** simplificar. Tem informação demais: os ossos dos dois lados se embaralham quando se vê através dele.
 - **Ferramentas de cobre (16/12):** Gabriel vai dar uma olhada à mão nas 5 (`proximas/1.21.9/.../item/copper_*`).
 - **Pendências de 07/12 (Gabriel):**
-  - Sculk: ajustar/colocar animação nas peças.
   - Água do cânone (vanilla) no pacote.
   - Terracota vitrificada preta: mais lisa e brilhante, superfície levemente reflexiva.
   - Besta: diferença sutil de cor em relação ao arco (hoje é o arco com um cabo).
@@ -405,13 +419,9 @@
   - Prismarinho: tirar o desenho de pá de terra que aparece no bloco.
   - Fornalhas: fazer o template/layout.
   - Estante de livros: livros nas cores dos canônicos (rosa e roxo misturados não funcionam de longe).
-- **Retoques de 05/12 que faltam:** baús (normal, duplo e do Ender: base, topo e dentro; mancha virada para a fechadura); fornalhas (contêiner e chama, em outro chat); grama da planície parecida demais com a vegetação; item farinha de osso refeito; catavento mais cheio no meio; variação do Enderman (Gabriel manda a referência).
+- **Retoques de 05/12 que faltam:** baús (normal, duplo e do Ender: base, topo e dentro; mancha virada para a fechadura); fornalhas (contêiner e chama, em outro chat); variação do Enderman (Gabriel manda a referência).
 - Cerejeiral: vegetação com cor própria travada no bioma (#B6DB61); só muda por datapack (junto com o bloco de grama de lá) ou repintando a vegetação para todos os biomas. Gabriel deixou para lá em 06/12.
-- Família do enxofre: cinábrio (rampa e textura); depois polido, tijolos e demais peças do conjunto.
-- Citrino: variações sorteadas do bloco (macro entre blocos); derivada de matiz fixa para comparar.
-- Tijolo de ardósia cinzelado: conferir se não está escuro demais.
-- Rodada 29/11 em espera (opções já mostradas): para-raios simplificado, cobre cortado com menos grão.
-- Ícones de slot vazio da armadura (`empty_armor_slot_*`, também no inventário) em contorno marrom, diferente dos outros cinza pintados: Gabriel decide depois.
+- Rodada 29/11 em espera (opções já mostradas): para-raios simplificado. Cobre cortado com menos grão: dispensado pelo Ilan em 25/12, fica o atual.
 - Piglin bruto "sem uma orelha" no jogo: a textura tem as duas orelhas (iguais às do piglin); falta print para achar a causa.
 
 ## 📥 Inbox (imagens soltas para organizar)

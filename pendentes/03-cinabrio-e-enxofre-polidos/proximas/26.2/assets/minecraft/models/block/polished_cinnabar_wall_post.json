@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/gm_wall_post",
+  "textures": {
+    "wall": "minecraft:block/polished_cinnabar_wall",
+    "particle": "minecraft:block/polished_cinnabar"
+  }
+}
