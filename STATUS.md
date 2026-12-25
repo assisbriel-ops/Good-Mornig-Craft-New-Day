@@ -408,7 +408,7 @@ Artes em `pendentes/`, uma pasta por número; antes e depois em `pendentes/pranc
 ## 🎨 Produção de natal: protótipos (25/12)
 Em `prototipos/producao-de-natal/`, com pranchas. Fora do download; falta o Ilan escolher o que entra.
 - **Tijolos** (8), **plantas** (12), **ferramentas e itens** (12): a escolher.
-- **Dimensão nova (The Sift):** o Ilan gostou de verdade. Salvos o terreno (27 peças) e a pesquisa; as madeiras entram na versão mais perto do anúncio.
+- **Dimensão nova (The Sift):** o Ilan gostou de verdade. Salvos o terreno (27 peças), as madeiras (salgueiro branco e samambaia gigante, 27 imagens) e a pesquisa. O salgueiro e o Blub seguem o anúncio; a versão anterior está em `madeiras/alternativos/`, e o Ilan ainda não comentou a troca.
 - **Quadros** (10 pequenos e 8 grandes): o Ilan achou cheios de elementos e informação. Em produção: modelos mais simples para cada tamanho.
 
 ## 📋 Próximo
