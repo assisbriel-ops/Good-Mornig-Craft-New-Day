@@ -6,6 +6,7 @@ from PIL import Image
 AQUI=os.path.dirname(os.path.abspath(__file__))
 R=os.environ.get('GM_REPO','/home/user/good-mornig-craft-new-day')+'/'
 V=os.environ.get('BEDROCK','/tmp/bedrock-samples')+'/resource_pack/textures/'
+REPETIDO=[]
 OUT=os.environ.get('SAIDA',AQUI)+'/para-a-base/textures/'
 sys.path.insert(0,R+'tools')
 from gm_tools import oklab,rgb,de_hex,lch
@@ -23,7 +24,7 @@ FEITO={}
 def grava(a,nome,origem):
     """nome com extensão, ex. 'items/apple.png'. TGA de 32 bits sem compressão, como o do jogo."""
     assert os.path.exists(V+nome),'nome não existe no Bedrock: '+nome
-    assert nome not in FEITO,'repetido: '+nome
+    if nome in FEITO:REPETIDO.append(nome);return      # o Java ja tem a peca: vale a dele
     a=np.clip(np.rint(a),0,255).astype(np.uint8);a[a[...,3]==0]=0
     os.makedirs(os.path.dirname(OUT+nome),exist_ok=True);Image.fromarray(a,'RGBA').save(OUT+nome,**({'orientation':1} if nome.endswith('.tga') else {}));FEITO[nome]=origem
 def chave(a):return a.shape,hashlib.md5((a//4).tobytes()).hexdigest()

@@ -26,11 +26,11 @@
    "light_type": "point_light"
   },
   "minecraft:copper_torch": {
-   "light_color": "#90C0FF",
+   "light_color": "#BBF7FF",
    "light_type": "point_light"
   },
   "minecraft:copper_lantern": {
-   "light_color": "#90C0FF",
+   "light_color": "#BBF7FF",
    "light_type": "point_light"
   },
   "minecraft:end_rod": {
