@@ -1,86 +1,89 @@
 {
-  "namespace": "loom_pocket",
-  "left_panel/content/bg": {
-    "$dialog_background": "pocket_containers.gm_painel",
-    "$gm_chao": "textures/ui/gm/celular/chao_papel"
-  },
-  "right_panel/content/bg": {
-    "$dialog_background": "pocket_containers.gm_painel",
-    "$gm_chao": "textures/ui/gm/celular/chao_fios"
-  },
-  "right_panel/content": {
-    "modifications": [
-      {
-        "array_name": "controls",
-        "operation": "insert_after",
-        "control_name": "bg",
-        "value": [
-          {
-            "gm_pano": {
-              "type": "image",
-              "texture": "textures/ui/gm/celular/pano",
-              "size": [
-                112,
-                "100% - 8px"
-              ],
-              "layer": 1
-            }
-          }
-        ]
+ "namespace": "loom_pocket",
+ "left_panel/content/bg": {
+  "$dialog_background": "pocket_containers.gm_painel",
+  "$gm_chao": "textures/ui/gm/celular/chao_papel"
+ },
+ "right_panel/content/bg": {
+  "$dialog_background": "pocket_containers.gm_painel",
+  "$gm_chao": "textures/ui/gm/celular/chao_fios"
+ },
+ "right_panel/content": {
+  "modifications": [
+   {
+    "array_name": "controls",
+    "operation": "insert_after",
+    "control_name": "bg",
+    "value": [
+     {
+      "gm_pano": {
+       "type": "image",
+       "texture": "textures/ui/gm/celular/pano",
+       "size": [
+        112,
+        "100% - 8px"
+       ],
+       "layer": 1
       }
+     }
     ]
-  },
-  "vertical_arrow_icon": {
-    "texture": "textures/ui/gm/celular/seta_baixo",
-    "size": [
-      20,
-      22
-    ]
-  },
-  "pattern_scroll_panel": {
-    "$scroll_view_port_size_touch": [
-      "100% - 18px",
-      "100% - 2px"
-    ],
-    "$scroll_view_port_size": [
-      "100% - 2px",
-      "100% - 2px"
-    ],
-    "$scrolling_pane_size_touch": [
-      "100% + 10px",
-      "100%"
-    ],
-    "$scroll_size": [
-      6,
-      "100%"
-    ],
-    "$scroll_size_touch": [
-      18,
-      "100%"
-    ],
-    "$scroll_box_mouse_image_control": "gm.livro_puxador",
-    "$scroll_box_touch_image_control": "common.container_touch_scrollbar_box_image"
-  },
-  "loom_content_stack_panel/label_holder": {
-    "modifications": [
-      {
-        "array_name": "controls",
-        "operation": "insert_back",
-        "value": [
-          {
-            "gm_titulo": {
-              "type": "label",
-              "text": "container.loom",
-              "color": [
-                1,
-                1,
-                1
-              ],
-              "layer": 2
-            }
-          }
-        ]
+   }
+  ]
+ },
+ "vertical_arrow_icon": {
+  "texture": "textures/ui/gm/celular/seta_baixo",
+  "size": [
+   20,
+   22
+  ]
+ },
+ "pattern_scroll_panel": {
+  "$scroll_view_port_size_touch": [
+   "100% - 18px",
+   "100% - 2px"
+  ],
+  "$scroll_view_port_size": [
+   "100% - 2px",
+   "100% - 2px"
+  ],
+  "$scrolling_pane_size_touch": [
+   "100% + 10px",
+   "100%"
+  ],
+  "$scroll_size": [
+   6,
+   "100%"
+  ],
+  "$scroll_size_touch": [
+   18,
+   "100%"
+  ],
+  "$scroll_box_mouse_image_control": "gm.livro_puxador",
+  "$scroll_box_touch_image_control": "common.container_touch_scrollbar_box_image"
+ },
+ "loom_content_stack_panel/label_holder": {
+  "modifications": [
+   {
+    "array_name": "controls",
+    "operation": "insert_back",
+    "value": [
+     {
+      "gm_titulo": {
+       "type": "label",
+       "text": "container.loom",
+       "color": [
+        1,
+        1,
+        1
+       ],
+       "layer": 2
       }
+     }
     ]
-  }
+   }
+  ]
+ },
+ "inventory_scroll_panel": {
+  "$scroll_background_image_control": "pocket_containers.gm_nada"
+ }
 }

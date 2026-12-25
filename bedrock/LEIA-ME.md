@@ -69,3 +69,10 @@ Fechado a pacotes (Ore UI): jogar, criar e editar mundo, quase todas as configur
 
 ## Artes de natal (0.10.0, 25/12)
 As 136 ilustrações que faltavam, aprovadas pelo Ilan em 25/12: bichos da loja e personagens (`natal-loja/`), telas do "Como jogar" (`natal-como-jogar/`, em 4x o tamanho do jogo) e dicas animadas e sobras (`natal-dicas/`). O pacote cobre agora 4.881 das 5.126 imagens do jogo; as 245 restantes são marcas (59) e peças que não precisam mudar (186).
+
+## Refino do telefone (0.11.0, 25/12)
+Primeiro teste no jogo, no celular do Ilan. `refino/montar.py PACOTE ORIGINAIS` roda por último, depois das outras frentes:
+- mira sem quadrado (o jogo soma a cor até do pixel transparente; agora transparente é sempre 0,0,0);
+- botões, campos e barras que esticam ficaram lisos no sentido em que esticam, com o canto inteiro;
+- papel, chapa, pedra do fim, madeira e fios refeitos sem marcas de espaço nem emendas;
+- caixa marrom que sobrava atrás do inventário em cinco telas foi retirada.

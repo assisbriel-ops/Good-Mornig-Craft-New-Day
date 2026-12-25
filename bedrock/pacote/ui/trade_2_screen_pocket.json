@@ -1,217 +1,220 @@
 {
-  "namespace": "trade2_pocket",
-  "gm_solta": {
-    "type": "panel",
-    "controls": [
+ "namespace": "trade2_pocket",
+ "gm_solta": {
+  "type": "panel",
+  "controls": [
+   {
+    "gm_da@common_toggles.toggle_unchecked": {
+     "$new_ui_button_texture": "textures/ui/gm/celular/linha",
+     "bindings": [
       {
-        "gm_da@common_toggles.toggle_unchecked": {
-          "$new_ui_button_texture": "textures/ui/gm/celular/linha",
-          "bindings": [
-            {
-              "binding_type": "collection_details"
-            },
-            {
-              "binding_name": "#trade_possible",
-              "binding_name_override": "#visible"
-            }
-          ]
-        }
+       "binding_type": "collection_details"
       },
       {
-        "gm_nao_da@common_toggles.toggle_unchecked": {
-          "$new_ui_button_texture": "textures/ui/gm/celular/linha_off",
-          "bindings": [
-            {
-              "binding_type": "collection_details"
-            },
-            {
-              "binding_name": "(not #trade_possible)",
-              "binding_name_override": "#visible"
-            }
-          ]
-        }
+       "binding_name": "#trade_possible",
+       "binding_name_override": "#visible"
       }
-    ]
-  },
-  "gm_escolhida": {
-    "type": "panel",
-    "controls": [
-      {
-        "gm_da@common_toggles.toggle_checked": {
-          "$new_ui_button_texture": "textures/ui/gm/celular/linha_on",
-          "bindings": [
-            {
-              "binding_type": "collection_details"
-            },
-            {
-              "binding_name": "#trade_possible",
-              "binding_name_override": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "gm_nao_da@common_toggles.toggle_checked": {
-          "$new_ui_button_texture": "textures/ui/gm/celular/linha_off",
-          "bindings": [
-            {
-              "binding_type": "collection_details"
-            },
-            {
-              "binding_name": "(not #trade_possible)",
-              "binding_name_override": "#visible"
-            }
-          ]
-        }
-      }
-    ]
-  },
-  "gm_linha_botao@trade2.trade_toggle": {
-    "$default_border_visible": false,
-    "$hover_border_visible": false,
-    "$locked_texture": "textures/ui/gm/celular/linha_off",
-    "$pressed_texture": "textures/ui/gm/celular/linha_on",
-    "$pressed_no_hover_texture": "textures/ui/gm/celular/linha_on",
-    "$unchecked_control": "trade2_pocket.gm_solta",
-    "$checked_control": "trade2_pocket.gm_escolhida"
-  },
-  "gm_linha": {
-    "type": "panel",
-    "size": [
-      "100%",
-      33
-    ],
-    "controls": [
-      {
-        "trade_toggle@trade2_pocket.gm_linha_botao": {
-          "anchor_from": "top_middle",
-          "anchor_to": "top_middle"
-        }
-      }
-    ]
-  },
-  "gm_linhas@trade2.trade_toggle_stack_panel": {
-    "factory": {
-      "name": "selected_pack_factory",
-      "control_name": "trade2_pocket.gm_linha"
+     ]
     }
-  },
-  "gm_nivel@trade2.tier_stack_panel": {
-    "controls": [
+   },
+   {
+    "gm_nao_da@common_toggles.toggle_unchecked": {
+     "$new_ui_button_texture": "textures/ui/gm/celular/linha_off",
+     "bindings": [
       {
-        "gm_respiro": {
-          "type": "panel",
-          "size": [
-            0,
-            2
-          ]
-        }
+       "binding_type": "collection_details"
       },
       {
-        "gm_nome_nivel": {
-          "type": "panel",
-          "size": [
-            "100%",
-            "100%cm"
-          ],
-          "controls": [
-            {
-              "tier_label@trade2.tier_label": {
-                "size": [
-                  "100%",
-                  "default"
-                ],
-                "offset": [
-                  2,
-                  0
-                ],
-                "layer": 2,
-                "color": [
-                  0.25,
-                  0.19,
-                  0.16
-                ]
-              }
-            },
-            {
-              "tier_label_locked@trade2.tier_label_locked": {
-                "size": [
-                  "100%",
-                  "default"
-                ],
-                "offset": [
-                  2,
-                  0
-                ],
-                "layer": 2,
-                "color": [
-                  0.25,
-                  0.19,
-                  0.16
-                ]
-              }
-            }
-          ],
-          "bindings": [
-            {
-              "binding_name": "#show_level",
-              "binding_name_override": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "gm_linhas@trade2_pocket.gm_linhas": {}
+       "binding_name": "(not #trade_possible)",
+       "binding_name_override": "#visible"
       }
-    ]
-  },
-  "gm_niveis@trade2.trade_selector_stack_panel": {
-    "factory": {
-      "name": "selected_pack_factory",
-      "control_name": "trade2_pocket.gm_nivel"
+     ]
     }
-  },
-  "gm_dentro@trade2.scroll_inner_input_panel": {
-    "controls": [
+   }
+  ]
+ },
+ "gm_escolhida": {
+  "type": "panel",
+  "controls": [
+   {
+    "gm_da@common_toggles.toggle_checked": {
+     "$new_ui_button_texture": "textures/ui/gm/celular/linha_on",
+     "bindings": [
       {
-        "gm_niveis@trade2_pocket.gm_niveis": {}
-      }
-    ]
-  },
-  "left_panel/content/bg": {
-    "$dialog_background": "pocket_containers.gm_painel",
-    "$gm_chao": "textures/ui/gm/celular/chao_papel"
-  },
-  "right_panel/content/bg": {
-    "$dialog_background": "pocket_containers.gm_painel",
-    "$gm_chao": "textures/ui/gm/celular/chao_papel"
-  },
-  "left_panel/content/trade_scroll_panel": {
-    "$scroll_background_image_control": "pocket_containers.gm_nada",
-    "$scrolling_content": "trade2_pocket.gm_dentro"
-  },
-  "arrow_right_image": {
-    "texture": "textures/ui/gm/aldeao/trade_arrow",
-    "size": [
-      20,
-      18
-    ]
-  },
-  "trade_slots_panel": {
-    "texture": "textures/ui/gm/celular/caixa"
-  },
-  "name_and_trade_slots_stack_panel/exp_progress_bar_holder": {
-    "controls": [
+       "binding_type": "collection_details"
+      },
       {
-        "gm_experiencia@trade2.gm_experiencia": {
-          "offset": [
-            0,
-            0
-          ],
-          "anchor_from": "center",
-          "anchor_to": "center"
-        }
+       "binding_name": "#trade_possible",
+       "binding_name_override": "#visible"
       }
-    ]
+     ]
+    }
+   },
+   {
+    "gm_nao_da@common_toggles.toggle_checked": {
+     "$new_ui_button_texture": "textures/ui/gm/celular/linha_off",
+     "bindings": [
+      {
+       "binding_type": "collection_details"
+      },
+      {
+       "binding_name": "(not #trade_possible)",
+       "binding_name_override": "#visible"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "gm_linha_botao@trade2.trade_toggle": {
+  "$default_border_visible": false,
+  "$hover_border_visible": false,
+  "$locked_texture": "textures/ui/gm/celular/linha_off",
+  "$pressed_texture": "textures/ui/gm/celular/linha_on",
+  "$pressed_no_hover_texture": "textures/ui/gm/celular/linha_on",
+  "$unchecked_control": "trade2_pocket.gm_solta",
+  "$checked_control": "trade2_pocket.gm_escolhida"
+ },
+ "gm_linha": {
+  "type": "panel",
+  "size": [
+   "100%",
+   33
+  ],
+  "controls": [
+   {
+    "trade_toggle@trade2_pocket.gm_linha_botao": {
+     "anchor_from": "top_middle",
+     "anchor_to": "top_middle"
+    }
+   }
+  ]
+ },
+ "gm_linhas@trade2.trade_toggle_stack_panel": {
+  "factory": {
+   "name": "selected_pack_factory",
+   "control_name": "trade2_pocket.gm_linha"
   }
+ },
+ "gm_nivel@trade2.tier_stack_panel": {
+  "controls": [
+   {
+    "gm_respiro": {
+     "type": "panel",
+     "size": [
+      0,
+      2
+     ]
+    }
+   },
+   {
+    "gm_nome_nivel": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%cm"
+     ],
+     "controls": [
+      {
+       "tier_label@trade2.tier_label": {
+        "size": [
+         "100%",
+         "default"
+        ],
+        "offset": [
+         2,
+         0
+        ],
+        "layer": 2,
+        "color": [
+         0.25,
+         0.19,
+         0.16
+        ]
+       }
+      },
+      {
+       "tier_label_locked@trade2.tier_label_locked": {
+        "size": [
+         "100%",
+         "default"
+        ],
+        "offset": [
+         2,
+         0
+        ],
+        "layer": 2,
+        "color": [
+         0.25,
+         0.19,
+         0.16
+        ]
+       }
+      }
+     ],
+     "bindings": [
+      {
+       "binding_name": "#show_level",
+       "binding_name_override": "#visible"
+      }
+     ]
+    }
+   },
+   {
+    "gm_linhas@trade2_pocket.gm_linhas": {}
+   }
+  ]
+ },
+ "gm_niveis@trade2.trade_selector_stack_panel": {
+  "factory": {
+   "name": "selected_pack_factory",
+   "control_name": "trade2_pocket.gm_nivel"
+  }
+ },
+ "gm_dentro@trade2.scroll_inner_input_panel": {
+  "controls": [
+   {
+    "gm_niveis@trade2_pocket.gm_niveis": {}
+   }
+  ]
+ },
+ "left_panel/content/bg": {
+  "$dialog_background": "pocket_containers.gm_painel",
+  "$gm_chao": "textures/ui/gm/celular/chao_papel"
+ },
+ "right_panel/content/bg": {
+  "$dialog_background": "pocket_containers.gm_painel",
+  "$gm_chao": "textures/ui/gm/celular/chao_papel"
+ },
+ "left_panel/content/trade_scroll_panel": {
+  "$scroll_background_image_control": "pocket_containers.gm_nada",
+  "$scrolling_content": "trade2_pocket.gm_dentro"
+ },
+ "arrow_right_image": {
+  "texture": "textures/ui/gm/aldeao/trade_arrow",
+  "size": [
+   20,
+   18
+  ]
+ },
+ "trade_slots_panel": {
+  "texture": "textures/ui/gm/celular/caixa"
+ },
+ "name_and_trade_slots_stack_panel/exp_progress_bar_holder": {
+  "controls": [
+   {
+    "gm_experiencia@trade2.gm_experiencia": {
+     "offset": [
+      0,
+      0
+     ],
+     "anchor_from": "center",
+     "anchor_to": "center"
+    }
+   }
+  ]
+ },
+ "inventory_scroll_panel": {
+  "$scroll_background_image_control": "pocket_containers.gm_nada"
+ }
 }

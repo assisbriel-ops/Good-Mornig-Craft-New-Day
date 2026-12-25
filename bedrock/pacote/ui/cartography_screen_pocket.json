@@ -1,60 +1,63 @@
 {
-  "namespace": "cartography_pocket",
-  "left_panel/content/bg": {
-    "$dialog_background": "pocket_containers.gm_painel",
-    "$gm_chao": "textures/ui/gm/celular/chao_papel"
-  },
-  "right_panel/content/bg": {
-    "$dialog_background": "pocket_containers.gm_painel",
-    "$gm_chao": "textures/ui/gm/celular/chao_mapa"
-  },
-  "gm_campo": {
-    "type": "image",
-    "texture": "textures/ui/edit_box_indent"
-  },
-  "input_slots/plus_centerer": {
-    "modifications": [
-      {
-        "array_name": "controls",
-        "operation": "insert_front",
-        "value": [
-          {
-            "gm_mais": {
-              "type": "image",
-              "texture": "textures/ui/gm/celular/mais",
-              "size": [
-                18,
-                18
-              ],
-              "anchor_from": "center",
-              "anchor_to": "center",
-              "offset": [
-                0,
-                0
-              ],
-              "layer": 1
-            }
-          }
-        ]
+ "namespace": "cartography_pocket",
+ "left_panel/content/bg": {
+  "$dialog_background": "pocket_containers.gm_painel",
+  "$gm_chao": "textures/ui/gm/celular/chao_papel"
+ },
+ "right_panel/content/bg": {
+  "$dialog_background": "pocket_containers.gm_painel",
+  "$gm_chao": "textures/ui/gm/celular/chao_mapa"
+ },
+ "gm_campo": {
+  "type": "image",
+  "texture": "textures/ui/edit_box_indent"
+ },
+ "input_slots/plus_centerer": {
+  "modifications": [
+   {
+    "array_name": "controls",
+    "operation": "insert_front",
+    "value": [
+     {
+      "gm_mais": {
+       "type": "image",
+       "texture": "textures/ui/gm/celular/mais",
+       "size": [
+        18,
+        18
+       ],
+       "anchor_from": "center",
+       "anchor_to": "center",
+       "offset": [
+        0,
+        0
+       ],
+       "layer": 1
       }
+     }
     ]
-  },
-  "cartography_content_stack_panel/text_box_panel": {
-    "controls": [
-      {
-        "map_name_label": {
-          "type": "label",
-          "text": "map.name",
-          "color": "$title_text_color",
-          "layer": 2
-        }
-      },
-      {
-        "text_edit_control@cartography.text_edit_control": {
-          "$text_background_default": "cartography_pocket.gm_campo",
-          "$text_background_hover": "cartography_pocket.gm_campo"
-        }
-      }
-    ]
-  }
+   }
+  ]
+ },
+ "cartography_content_stack_panel/text_box_panel": {
+  "controls": [
+   {
+    "map_name_label": {
+     "type": "label",
+     "text": "map.name",
+     "color": "$title_text_color",
+     "layer": 2
+    }
+   },
+   {
+    "text_edit_control@cartography.text_edit_control": {
+     "$text_background_default": "cartography_pocket.gm_campo",
+     "$text_background_hover": "cartography_pocket.gm_campo"
+    }
+   }
+  ]
+ },
+ "inventory_scroll_panel": {
+  "$scroll_background_image_control": "pocket_containers.gm_nada"
+ }
 }

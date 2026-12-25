@@ -1,126 +1,129 @@
 {
-  "namespace": "smithing_table_2_pocket",
-  "left_panel/content/bg": {
-    "$dialog_background": "pocket_containers.gm_painel",
-    "$gm_chao": "textures/ui/gm/celular/chao_papel"
-  },
-  "right_panel/content/bg": {
-    "$dialog_background": "pocket_containers.gm_painel",
-    "$gm_chao": "textures/ui/gm/celular/chao_madeira"
-  },
-  "gm_escuro@pocket_containers.gm_lugar": {
-    "$gm_lugar": "textures/ui/gm/celular/lugar_escuro"
-  },
-  "slot_grid_item/slot": {
-    "$background_images": "smithing_table_2_pocket.gm_escuro"
-  },
-  "right_panel/content": {
-    "modifications": [
-      {
-        "array_name": "controls",
-        "operation": "insert_after",
-        "control_name": "bg",
-        "value": [
-          {
-            "gm_aco": {
-              "type": "image",
-              "texture": "textures/ui/gm/celular/bancada_aco",
-              "tiled": "x",
-              "size": [
-                "100% - 6px",
-                28
-              ],
-              "anchor_from": "top_middle",
-              "anchor_to": "top_middle",
-              "offset": [
-                0,
-                3
-              ],
-              "layer": 1,
-              "controls": [
-                {
-                  "gm_titulo": {
-                    "type": "label",
-                    "text": "container.smithing_table.upgrade",
-                    "color": [
-                      0.2,
-                      0.2,
-                      0.2
-                    ],
-                    "layer": 2,
-                    "offset": [
-                      -12,
-                      0
-                    ]
-                  }
-                }
-              ]
-            }
-          },
-          {
-            "gm_martelo": {
-              "type": "image",
-              "texture": "textures/ui/gm/celular/martelo",
-              "size": [
-                35,
-                35
-              ],
-              "anchor_from": "top_right",
-              "anchor_to": "top_right",
-              "offset": [
-                -12,
-                8
-              ],
-              "layer": 3
-            }
-          }
-        ]
+ "namespace": "smithing_table_2_pocket",
+ "left_panel/content/bg": {
+  "$dialog_background": "pocket_containers.gm_painel",
+  "$gm_chao": "textures/ui/gm/celular/chao_papel"
+ },
+ "right_panel/content/bg": {
+  "$dialog_background": "pocket_containers.gm_painel",
+  "$gm_chao": "textures/ui/gm/celular/chao_madeira"
+ },
+ "gm_escuro@pocket_containers.gm_lugar": {
+  "$gm_lugar": "textures/ui/gm/celular/lugar_escuro"
+ },
+ "slot_grid_item/slot": {
+  "$background_images": "smithing_table_2_pocket.gm_escuro"
+ },
+ "right_panel/content": {
+  "modifications": [
+   {
+    "array_name": "controls",
+    "operation": "insert_after",
+    "control_name": "bg",
+    "value": [
+     {
+      "gm_aco": {
+       "type": "image",
+       "texture": "textures/ui/gm/celular/bancada_aco",
+       "tiled": "x",
+       "size": [
+        "100% - 6px",
+        28
+       ],
+       "anchor_from": "top_middle",
+       "anchor_to": "top_middle",
+       "offset": [
+        0,
+        3
+       ],
+       "layer": 1,
+       "controls": [
+        {
+         "gm_titulo": {
+          "type": "label",
+          "text": "container.smithing_table.upgrade",
+          "color": [
+           0.2,
+           0.2,
+           0.2
+          ],
+          "layer": 2,
+          "offset": [
+           -12,
+           0
+          ]
+         }
+        }
+       ]
       }
+     },
+     {
+      "gm_martelo": {
+       "type": "image",
+       "texture": "textures/ui/gm/celular/martelo",
+       "size": [
+        35,
+        35
+       ],
+       "anchor_from": "top_right",
+       "anchor_to": "top_right",
+       "offset": [
+        -12,
+        8
+       ],
+       "layer": 3
+      }
+     }
     ]
-  },
-  "smithing_input_image_templates": {
-    "texture": "textures/ui/gm/ferraria/moldes"
-  },
-  "smithing_input_image_armors": {
-    "texture": "textures/ui/gm/ferraria/armaduras"
-  },
-  "smithing_input_image_armors_and_tools": {
-    "texture": "textures/ui/gm/ferraria/pecas"
-  },
-  "smithing_material_image_all": {
-    "texture": "textures/ui/gm/ferraria/materiais"
-  },
-  "smithing_material_image_ingot": {
-    "texture": "textures/ui/gm/ferraria/lingote"
-  },
-  "smithing_icon": {
-    "texture": "textures/ui/gm/celular/martelo",
-    "size": [
-      35,
-      35
-    ]
-  },
-  "upgrade_label": {
-    "ignored": true
-  },
-  "smithing_table_contents_panel": {
-    "offset": [
-      0,
-      14
-    ],
-    "size": [
-      "100% - 40px",
-      "100% - 52px"
-    ]
-  },
-  "crafting_arrow": {
-    "texture": "textures/ui/gm/celular/seta_clara",
-    "max_size": [
-      26,
-      22
-    ]
-  },
-  "cross_out_image": {
-    "texture": "textures/ui/gm/celular/erro"
-  }
+   }
+  ]
+ },
+ "smithing_input_image_templates": {
+  "texture": "textures/ui/gm/ferraria/moldes"
+ },
+ "smithing_input_image_armors": {
+  "texture": "textures/ui/gm/ferraria/armaduras"
+ },
+ "smithing_input_image_armors_and_tools": {
+  "texture": "textures/ui/gm/ferraria/pecas"
+ },
+ "smithing_material_image_all": {
+  "texture": "textures/ui/gm/ferraria/materiais"
+ },
+ "smithing_material_image_ingot": {
+  "texture": "textures/ui/gm/ferraria/lingote"
+ },
+ "smithing_icon": {
+  "texture": "textures/ui/gm/celular/martelo",
+  "size": [
+   35,
+   35
+  ]
+ },
+ "upgrade_label": {
+  "ignored": true
+ },
+ "smithing_table_contents_panel": {
+  "offset": [
+   0,
+   14
+  ],
+  "size": [
+   "100% - 40px",
+   "100% - 52px"
+  ]
+ },
+ "crafting_arrow": {
+  "texture": "textures/ui/gm/celular/seta_clara",
+  "max_size": [
+   26,
+   22
+  ]
+ },
+ "cross_out_image": {
+  "texture": "textures/ui/gm/celular/erro"
+ },
+ "inventory_scroll_panel": {
+  "$scroll_background_image_control": "pocket_containers.gm_nada"
+ }
 }
