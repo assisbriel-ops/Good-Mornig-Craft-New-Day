@@ -2,7 +2,7 @@
 import shutil
 from cogu2 import *
 def particula():
-    t=np.full((16,16,4),255.);campo=[(TALO,.92),(ABOB,.95),(ABOB,.78),(ABOB,.42),(ABOB,.64),(ABOB,.20),(MARR,.75),(MARR,.5)]
+    t=np.full((16,16,4),255.);campo=[(TALO,.92),(ABOB,.95),(ABOB,.78),(ABOB,.42),(ABOB,.64),(ABOB,.46),(ABOB,.38),(ABOB,.46)]
     for y in range(16):
         for x in range(16):
             r,v=campo[min(x,y,15-x,15-y)];t[y,x,:3]=tom(r,v+ruido(x,y,3,3)*.13)

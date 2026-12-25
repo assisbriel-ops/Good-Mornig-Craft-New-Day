@@ -55,7 +55,7 @@ def cor1(est):
     X0,_,Z0=cap['from'];X1=cap['to'][0]
     def topo(x,z,k=0):
         d=int(min(x-X0,X1-x,z-Z0)+k);t=(16-z);n=ruido(x,z,est)*.12
-        seq=[(ABOB,.97),(ABOB,.80),(ABOB,.40),(ABOB,.66),(ABOB,.46),(ABOB,.16),(MARR,.75)] if est else [(ABOB,.95),(ABOB,.72),(ABOB,.36),(ABOB,.14),(MARR,.7)]
+        seq=[(ABOB,.97),(ABOB,.80),(ABOB,.40),(ABOB,.66),(ABOB,.46),(ABOB,.38),(ABOB,.46)] if est else [(ABOB,.95),(ABOB,.72),(ABOB,.36),(ABOB,.50),(ABOB,.42)]
         r,v=seq[min(d,len(seq)-1)]
         if t<2: r,v=MARR,.62 if t<1 else .95                # encosta no tronco
         return tom(r,v+n)*(.90 if t<1 else 1)
