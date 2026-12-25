@@ -2,6 +2,8 @@
 
 Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o pacote mudar de versão, copiar a pasta `assets/` da versão para a raiz.
 
+**Criação de natal (25/12):** a leva que completa estas pastas até a 26.4.1 está listada, por versão, em `docs/criacao-de-natal.md`.
+
 ## 1.21.2
 - Realce do slot sob o mouse (`gui/sprites/container/slot_highlight_back`, `_front`): vale para todos os contêineres; mesma forma do realce do saco. Falta ver no jogo.
 - Sacos coloridos (`item/<cor>_bundle`, 16): saco GM tingido inteiro com a lã média da cor (dose 0,5).
