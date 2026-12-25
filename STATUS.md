@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 25/12: cogumelo prateleira refeito (26.3) em `proximas/`, 2 tamanhos e a partícula: anéis que acompanham a caixa do bloco, laranja virando a quina, beira creme e fundo em anéis lisos. Antigo em `alternativos/`. Aprovado; falta ver no jogo.
 - 25/12: placas do choupo (26.3) em `proximas/`: placa e placa pendurada todas brancas, com ícones e telas de escrever. Aprovado; falta ver no jogo.
 - 25/12: cerca e portão do choupo (26.3) em `proximas/`: brancos, no mesmo recorte das outras madeiras. Aprovado; falta ver no jogo.
 - 24/12: alçapão do choupo (26.3) em `proximas/`: a folha vazada da porta, deitada na diagonal, sem puxador. Aprovado; falta ver no jogo.
@@ -136,7 +137,6 @@
 - 22/12: cinzelados de ardósia, tufo (lateral e topo), tijolo do Nether e pedra-negra com o grão do próprio bloco, sem o grão da pedra. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: 16 vidros coloridos com o grão do vidro fumê (luz na diagonal, clara em cima e densa embaixo). Vidro transparente não muda. Antigos em `alternativos/`. Aprovado; falta ver no jogo.
 - 22/12: 18 plantas de teste do Gabriel guardadas em `prototipos/plantas/` (fora do download): 14 novas e 4 em `folhas_do_jogo/` (carvalho escuro, azaleia florida, planta plataforma, mangue), candidatas a entrar no pacote.
-- 19/12: cogumelo prateleira (26.3, em `proximas/26.3/`, 2 tamanhos): anéis em volume, laranja da abóbora dominante, marrom do bloco de cogumelo perto do tronco, borda e poros caqui. Aprovado; falta a partícula e ver no jogo.
 - 18/12: bioma de outono (26.3, floresta salpicada) começou em `proximas/26.3/`: folhas de choupo vermelha, laranja e amarela (maçã, abóbora, mel no desenho da folha de carvalho GM, puxando pra grama ferrugem do jogo) e tronco de carvalho GM −35% de saturação; folhas no chão (`leaf_litter`, 1.21.5) em bolinhas a partir de 2x2. Aprovado; falta ver no jogo. Arbusto vermelho pulado (laboratório em espera).
 - 16/12: cama de palha do 26.3 (`proximas/26.3/`): enxergão com capa do tatami, costura e tufos do feno, travesseiro de linho sépia e pano de estopa no chão (placas da palha do molde). Aprovado; falta ver no jogo.
 - 16/12: grade de cobre (elos alternados) e para-raios com os 3 estágios de oxidação + 4 encerados (1.21.9, em `proximas/1.21.9/`). Aprovado; falta ver no jogo. Corrente, lanterna, baú e golem (baú ambulante, 4 estágios) prontos em 24/12.
