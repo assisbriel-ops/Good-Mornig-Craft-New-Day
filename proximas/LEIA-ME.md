@@ -22,6 +22,8 @@ Peças prontas para versões depois da 1.21.1. Não entram no download. Quando o
 - Musgo pálido (`block/pale_moss_block`, `pale_moss_carpet`, `_side_small`, `_side_tall`, `pale_hanging_moss`, `_tip`): musgo GM em verde lavado; pendente de fio fino com caracol na ponta, na cor do musgo (cor provisória; a da casca em `alternativos/`). Falta ver no jogo.
 - Carvalho pálido, resto da madeira: cerca e portão (`block/pale_oak_fence`, `_gate`, modelos `gm_fence_*` do pacote), placas (`entity/signs/`, `item/`, `gui/hanging_signs/`; na 26.2 `block/` e `gui/signs/`), barcos (`entity/boat`, `entity/chest_boat`, ícones). Enfeite de armadura em resina (`trims/color_palettes/resin`; na 26.3 `palettes/trim/resin`). Falta ver no jogo. Código: `tools/jardim_palido/`.
 
+- Definições de item (`items/shield.json` e 36 `items/waxed_*.json`, 25/12): desde a 1.21.4 o jogo não lê mais o `overrides` do modelo. Com elas, o escudo e os cobres encerados da GM continuam aparecendo. Pacote de teste: `tools/pacote_teste_26_4.py`. Falta ver no jogo.
+
 ## 1.21.5
 - Flor de cacto (`block/cactus_flower`, serve também de ícone): mandacaru branca, encostada no topo do cacto. Falta ver no jogo.
 - Capim seco (`block/short_dry_grass`, `tall_dry_grass`, servem também de ícone): tufo em chafariz, na cor do arbusto seco. Falta ver no jogo.

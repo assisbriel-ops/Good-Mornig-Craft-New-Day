@@ -39,7 +39,7 @@ Atualizada em 25/12/2026, com a leva "Criação de natal". Planilha com prévias
 
 ## Conferir no jogo
 
-- Escudo: na 1.21.1 é um modelo próprio; da 1.21.4 em diante o jogo pede `items/shield.json`. Sem ele, valem as imagens novas do escudo.
+- Escudo e cobres encerados: usam as definições de item em `proximas/1.21.4/`.
 - Lã da ovelha tosquiada e capa de couro do cavalo: a segunda camada fica vazia de propósito.
 - `gui/sprites/social_interactions/background`: sem o arquivo de esticar que o Vanilla tem.
 
