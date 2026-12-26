@@ -227,3 +227,4 @@ Formato: `caminho(s)` · data · o que ficou (forma, cor e fonte da cor). Só qu
 - `entity/illager/ravager` · 25/12 · marrom, cara e anel como eram; atrás, lombo claro contínuo da nuca à garupa, pernas no mesmo marrom dos quatro lados, rabo inteiro com tufo claro.
 - `proximas/26.1/.../sniffer/snifflet` · 25/12 · filhote com 4 patas, como o pai.
 - Bedrock, `copper_golem` (4 estágios) · 25/12 · no telefone o golem de cobre é a versão lâmpada (`proximas/1.21.9/alternativos/`), com antena; nos outros estágios só o cobre muda de cor. No Java o oficial segue o baú ambulante.
+- Bedrock, `shulker` (17 cores) · 26/12 · só no telefone: a mesma abertura 2 pixels acima, base e bicho sobem juntos e encaixam sem fresta; fechada fica igual. Antigo em `alternativos/bedrock/`. No Java segue como era.

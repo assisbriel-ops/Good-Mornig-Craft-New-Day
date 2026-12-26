@@ -8,7 +8,8 @@ Roda por ultimo e uma vez so sobre cada pacote novo (depois do vibrant).
 3. Perna de tras do tatuzinho (faltava): a perna da frente dele.
 4. Tartaruga: o molde do Bedrock fica 1 pixel a esquerda do molde do Java.
 5. Golem de cobre: a versao lampada (proximas/1.21.9/alternativos), com antena, nos 4 estagios.
-6. Shulker (EM REVISAO): a mesma abertura 3 pixels acima, com a base e o bicho subindo juntos.
+6. Shulker: a mesma abertura 2 pixels acima, com a base e o bicho subindo juntos.
+   Este passo pode repetir: python3 montar.py <pacote> <resource_pack> shulker
    Para voltar ao antigo: apagar models/entity/shulker.geo.json (as texturas so ganharam desenho em area livre)
    ou usar as de alternativos/bedrock/.
 """
@@ -163,7 +164,7 @@ def golem():
 
 
 LUZ = (0, 60, 60, 0)
-SOBE = 3  # quantos pixels a abertura do shulker sobe
+SOBE = 2  # quantos pixels a abertura do shulker sobe
 LIVRE = ((0, 0), (48, 0), (0, 28), (48, 28))  # cantos da folha que nem o bicho nem a caixa usam
 
 
@@ -178,13 +179,13 @@ def shulker():
         corte = 8 - tampa.sum(0) + SOBE  # altura da linha em cada coluna
         y = 11 - np.arange(8)[:, None]  # as 8 fileiras do meio: y 11 a 4
         for a in (cor, mat):
-            vazio = a[0, 0].copy()
+            vazio = a[63, 63].copy()
             meio = np.concatenate([a[20:24], np.where(tampa[..., None], a[24:28], a[44:48])])
-            cima = np.where((y >= corte)[..., None], meio, vazio)[:5]
-            baixo = np.where(((y < corte) & ~((y < 8) & (np.pad(cor[44:48, :, 3] > 0, ((4, 0), (0, 0))))))[..., None], meio, vazio)[1:]
+            cima = np.where((y >= corte)[..., None], meio, vazio)[:8 - SOBE]
+            baixo = np.where(((y < corte) & ~((y < 8) & (np.pad(cor[44:48, :, 3] > 0, ((4, 0), (0, 0))))))[..., None], meio, vazio)[4 - SOBE:]
             for i, (u, v) in enumerate(LIVRE):
-                a[v:v + 5, u:u + 16] = cima[:, 16 * i:16 * i + 16]
-                a[v + 5:v + 12, u:u + 16] = baixo[:, 16 * i:16 * i + 16]
+                a[v:v + 8 - SOBE, u:u + 16] = cima[:, 16 * i:16 * i + 16]
+                a[v + 8 - SOBE:v + 12, u:u + 16] = baixo[:, 16 * i:16 * i + 16]
         salvar(cor, f'shulker/{n}.png')
         salvar(mat, f'shulker/{n}_mers.tga')
     # ordem das faces na folha: leste, norte, oeste, sul
@@ -195,15 +196,18 @@ def shulker():
         'bones': [
             {'name': 'base', 'pivot': [0, 0, 0], 'cubes': [
                 {'origin': [-8, 0, -8], 'size': [16, 8, 16], 'uv': [0, 28]},
-                {'origin': [-8, 4, -8], 'size': [16, 7, 16], 'uv': faces(5, 7)}]},
+                {'origin': [-8, 4, -8], 'size': [16, 4 + SOBE, 16], 'uv': faces(8 - SOBE, 4 + SOBE)}]},
             {'name': 'lid', 'parent': 'base', 'pivot': [0, 0, 0], 'cubes': [
                 {'origin': [-8, 12, -8], 'size': [16, 4, 16], 'uv': [0, 0]},
-                {'origin': [-8, 7, -8], 'size': [16, 5, 16], 'uv': faces(0, 5)}]},
+                {'origin': [-8, 4 + SOBE, -8], 'size': [16, 8 - SOBE, 16], 'uv': faces(0, 8 - SOBE)}]},
             {'name': 'head', 'parent': 'base', 'pivot': [0, 12 + SOBE, 0], 'cubes': [
                 {'origin': [-3, 6 + SOBE, -3], 'size': [6, 6, 6], 'uv': [0, 52]}]}]}]}
     json.dump(geo, open(f'{P}/{M}shulker.geo.json', 'w', encoding='utf-8'), indent=1)
 
 
+if sys.argv[3:] == ['shulker']:
+    shulker()
+    sys.exit()
 modelos()
 texturas()
 golem()
