@@ -59,7 +59,11 @@
    "100%"
   ],
   "$scroll_box_mouse_image_control": "gm.livro_puxador",
-  "$scroll_box_touch_image_control": "common.container_touch_scrollbar_box_image"
+  "$scroll_box_touch_image_control": "common.container_touch_scrollbar_box_image",
+  "$scroll_box_size": [
+   4,
+   "100%"
+  ]
  },
  "loom_content_stack_panel/label_holder": {
   "modifications": [
@@ -72,9 +76,9 @@
        "type": "label",
        "text": "container.loom",
        "color": [
-        1,
-        1,
-        1
+        0.173,
+        0.106,
+        0.071
        ],
        "layer": 2
       }

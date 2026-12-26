@@ -35,7 +35,7 @@ TELAS={
  'Rebolo':t('grindstone_pocket.grindstone_panel','Rebolo',{'input_slot':'iron_sword','additional_slot':'iron_sword','result_slot':'iron_sword'},['cross_out_icon','cross_out']),
  'Mesa de encantamento':t('enchanting_pocket.enchanting_panel','Encantar',{'input_slot':'diamond_sword','lapis_slot':'lapis_lazuli','input_item_renderer':'diamond_sword','output_item_renderer':'enchanted_book'},['unselectable_button','dust_image_unselectable','arrow_inactive','player_level_label'],nomes={'enchant_cost':'8','level_label':'30','rune_text':''}),
  'Suporte de poções':t('brewing_stand_pocket.brewing_stand_panel','Suporte de poções',{'fuel_slot':'blaze_powder','input_slot':'nether_wart','output_slot1':'experience_bottle'},clip={'brewing_arrow_full_image':.5,'brewing_fuel_bar_full_image':.8}),
- 'Farol':t('beacon_pocket.beacon_panel','Farol',gemas,['haste_secondary','resist_secondary','jump_secondary','strength_secondary']),
+ 'Farol':t('beacon_pocket.beacon_panel','Sinalizador',gemas,['haste_secondary','resist_secondary','jump_secondary','strength_secondary']),
  'Tear':t('loom_pocket.loom_panel','Tear',{'input_item_slot':'white_banner' and 'item/white_dye','right_tab_loom':'block/loom_front'},['inventory_panel','dye_empty_image'],totais={'pattern_items':38}),
  'Cortador de pedra':t('stonecutter_pocket.stonecutter_panel','Cortador',{'input_item_slot':'block/stone','result_item_slot':'block/stone_bricks'},['inventory_panel']),
  'Mesa de cartografia':t('cartography_pocket.cartography_panel','Cartografia',{'input_item_slot':'filled_map','additional_item_slot':'paper','result_item_slot':'filled_map'},['output_description_label']),

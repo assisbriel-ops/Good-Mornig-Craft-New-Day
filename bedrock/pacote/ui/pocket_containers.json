@@ -1,269 +1,270 @@
 {
-  "namespace": "pocket_containers",
-  "gm_painel": {
-    "type": "panel",
-    "$gm_chao|default": "textures/ui/gm/celular/chao_papel",
-    "controls": [
-      {
-        "gm_chao": {
-          "type": "image",
-          "texture": "$gm_chao",
-          "tiled": true,
-          "size": [
-            "100%",
-            "100%"
-          ],
-          "layer": -1
-        }
-      },
-      {
-        "gm_degrade": {
-          "type": "image",
-          "texture": "textures/ui/gm/celular/degrade",
-          "size": [
-            "100%",
-            "100%"
-          ],
-          "layer": 0
-        }
-      },
-      {
-        "gm_borda": {
-          "type": "image",
-          "texture": "textures/ui/gm/celular/borda",
-          "size": [
-            "100%",
-            "100%"
-          ],
-          "layer": 0
-        }
-      }
-    ]
-  },
-  "gm_nada": {
-    "type": "panel"
-  },
-  "gm_lugar": {
-    "type": "panel",
-    "$gm_lugar|default": "textures/ui/gm/celular/lugar_redondo",
-    "controls": [
-      {
-        "gm_desenho": {
-          "type": "image",
-          "texture": "$gm_lugar",
-          "layer": 0
-        }
-      },
-      {
-        "gm_escolha@gm.espacos": {
-          "layer": 1
-        }
-      }
-    ]
-  },
-  "gm_furo@pocket_containers.gm_lugar": {
-    "$gm_lugar": "textures/ui/gm/celular/lugar_furo"
-  },
-  "gm_redondo@pocket_containers.gm_lugar": {},
-  "gm_redondo_grande@pocket_containers.gm_lugar": {
-    "$gm_lugar": "textures/ui/gm/celular/lugar_redondo_grande"
-  },
-  "gm_item@common.pocket_ui_container_item": {
-    "$gm_fundo_lugar|default": "common.cell_image_panel",
-    "$background_images": "$gm_fundo_lugar"
-  },
-  "inventory_grid": {
-    "grid_item_template": "pocket_containers.gm_item"
-  },
-  "inventory_panel": {
-    "$gm_tam|default": [
-      "100% - 12px",
-      "95%"
-    ],
-    "size": "$gm_tam",
-    "modifications": [
-      {
-        "array_name": "controls",
-        "operation": "insert_front",
-        "value": [
-          {
-            "gm_enfeite@$gm_enfeite": {
-              "layer": 1
-            }
-          }
-        ]
-      }
-    ]
-  },
-  "inventory_panel/scrolling_panel": {
-    "$scroll_background_image_control": "pocket_containers.gm_nada"
-  },
-  "half_screen": {
-    "$gm_lado|default": "textures/ui/gm/celular/chao_papel",
-    "$gm_enfeite|default": "pocket_containers.gm_nada",
-    "$gm_fundo_lugar|default": "common.cell_image_panel",
-    "modifications": [
-      {
-        "array_name": "controls",
-        "operation": "insert_front",
-        "value": [
-          {
-            "gm_lado@pocket_containers.gm_painel": {
-              "$gm_chao": "$gm_lado"
-            }
-          }
-        ]
-      }
-    ]
-  },
-  "panel/bg": {
-    "ignored": true
-  },
-  "panel": {
-    "modifications": [
-      {
-        "array_name": "controls",
-        "operation": "insert_front",
-        "value": [
-          {
-            "gm_tudo@pocket_containers.gm_painel": {
-              "layer": -3,
-              "$gm_chao": "$gm_lado_inventario"
-            }
-          }
-        ]
-      }
-    ],
-    "$gm_tam_bau|default": [
-      "100% - 12px",
-      "95%"
-    ],
-    "$gm_lado_bau|default": "textures/ui/gm/celular/chao_papel",
-    "$gm_lado_inventario|default": "textures/ui/gm/celular/chao_papel",
-    "$gm_enfeite_bau|default": "pocket_containers.gm_nada",
-    "$gm_lugar_bau|default": "common.cell_image_panel"
-  },
-  "panel/inventory": {
-    "$gm_lado": "$gm_lado_inventario"
-  },
-  "panel/container": {
-    "$gm_lado": "$gm_lado_bau",
-    "$gm_enfeite": "$gm_enfeite_bau",
-    "$gm_fundo_lugar": "$gm_lugar_bau",
-    "$gm_tam": "$gm_tam_bau"
-  },
-  "header_panel/header_background": {
-    "layer": 2
-  },
-  "header_panel/title_label": {
-    "layer": 3
-  },
-  "shulker_box_panel": {
-    "$gm_lado_bau": "textures/ui/gm/celular/chao_fim",
-    "$gm_lado_inventario": "textures/ui/gm/celular/chao_fim",
-    "$gm_lugar_bau": "pocket_containers.gm_furo"
-  },
-  "gm_funil": {
-    "type": "panel",
-    "size": [
+ "namespace": "pocket_containers",
+ "gm_painel": {
+  "type": "panel",
+  "$gm_chao|default": "textures/ui/gm/celular/chao_papel",
+  "controls": [
+   {
+    "gm_chao": {
+     "type": "image",
+     "texture": "$gm_chao",
+     "tiled": true,
+     "size": [
       "100%",
       "100%"
-    ],
-    "controls": [
-      {
-        "gm_f": {
-          "type": "image",
-          "texture": "textures/ui/gm/celular/funil",
-          "size": [
-            152,
-            54
-          ],
-          "anchor_from": "top_left",
-          "anchor_to": "top_left",
-          "offset": [
-            -6,
-            -8
-          ],
-          "layer": 0
-        }
-      }
-    ]
-  },
-  "hopper_panel": {
-    "$gm_lado_bau": "textures/ui/gm/celular/chao_papel",
-    "$gm_enfeite_bau": "pocket_containers.gm_funil"
-  },
-  "gm_disco": {
-    "type": "panel",
-    "size": [
+     ],
+     "layer": -1
+    }
+   },
+   {
+    "gm_degrade": {
+     "type": "image",
+     "texture": "textures/ui/gm/celular/degrade",
+     "size": [
       "100%",
       "100%"
-    ],
-    "$gm_disco_x|default": 0,
-    "controls": [
-      {
-        "gm_d": {
-          "type": "image",
-          "texture": "textures/ui/gm/celular/ejetor",
-          "size": [
-            132,
-            132
-          ],
-          "anchor_from": "center",
-          "anchor_to": "center",
-          "offset": [
-            0,
-            0
-          ],
-          "layer": 0
-        }
+     ],
+     "layer": 0,
+     "keep_ratio": false
+    }
+   },
+   {
+    "gm_borda": {
+     "type": "image",
+     "texture": "textures/ui/gm/celular/borda",
+     "size": [
+      "100%",
+      "100%"
+     ],
+     "layer": 0
+    }
+   }
+  ]
+ },
+ "gm_nada": {
+  "type": "panel"
+ },
+ "gm_lugar": {
+  "type": "panel",
+  "$gm_lugar|default": "textures/ui/gm/celular/lugar_redondo",
+  "controls": [
+   {
+    "gm_desenho": {
+     "type": "image",
+     "texture": "$gm_lugar",
+     "layer": 0
+    }
+   },
+   {
+    "gm_escolha@gm.espacos": {
+     "layer": 1
+    }
+   }
+  ]
+ },
+ "gm_furo@pocket_containers.gm_lugar": {
+  "$gm_lugar": "textures/ui/gm/celular/lugar_furo"
+ },
+ "gm_redondo@pocket_containers.gm_lugar": {},
+ "gm_redondo_grande@pocket_containers.gm_lugar": {
+  "$gm_lugar": "textures/ui/gm/celular/lugar_redondo_grande"
+ },
+ "gm_item@common.pocket_ui_container_item": {
+  "$gm_fundo_lugar|default": "common.cell_image_panel",
+  "$background_images": "$gm_fundo_lugar"
+ },
+ "inventory_grid": {
+  "grid_item_template": "pocket_containers.gm_item"
+ },
+ "inventory_panel": {
+  "$gm_tam|default": [
+   "100% - 12px",
+   "95%"
+  ],
+  "size": "$gm_tam",
+  "modifications": [
+   {
+    "array_name": "controls",
+    "operation": "insert_front",
+    "value": [
+     {
+      "gm_enfeite@$gm_enfeite": {
+       "layer": 1
       }
+     }
     ]
-  },
-  "dispenser_panel": {
-    "$gm_lado_bau": "textures/ui/gm/celular/chao_papel",
-    "$gm_enfeite_bau": "pocket_containers.gm_disco",
-    "variables": [
-      {
-        "requires": "$touch",
-        "$gm_tam_bau": [
-          84,
-          86
-        ]
-      },
-      {
-        "requires": "(not $touch)",
-        "$gm_tam_bau": [
-          96,
-          86
-        ]
+   }
+  ]
+ },
+ "inventory_panel/scrolling_panel": {
+  "$scroll_background_image_control": "pocket_containers.gm_nada"
+ },
+ "half_screen": {
+  "$gm_lado|default": "textures/ui/gm/celular/chao_papel",
+  "$gm_enfeite|default": "pocket_containers.gm_nada",
+  "$gm_fundo_lugar|default": "common.cell_image_panel",
+  "modifications": [
+   {
+    "array_name": "controls",
+    "operation": "insert_front",
+    "value": [
+     {
+      "gm_lado@pocket_containers.gm_painel": {
+       "$gm_chao": "$gm_lado"
       }
+     }
     ]
-  },
-  "dropper_panel": {
-    "$gm_lado_bau": "textures/ui/gm/celular/chao_papel",
-    "$gm_enfeite_bau": "pocket_containers.gm_disco",
-    "variables": [
-      {
-        "requires": "$touch",
-        "$gm_tam_bau": [
-          84,
-          86
-        ]
-      },
-      {
-        "requires": "(not $touch)",
-        "$gm_tam_bau": [
-          96,
-          86
-        ]
+   }
+  ]
+ },
+ "panel/bg": {
+  "ignored": true
+ },
+ "panel": {
+  "modifications": [
+   {
+    "array_name": "controls",
+    "operation": "insert_front",
+    "value": [
+     {
+      "gm_tudo@pocket_containers.gm_painel": {
+       "layer": -3,
+       "$gm_chao": "$gm_lado_inventario"
       }
+     }
     ]
-  },
-  "inventory_scroll_shadow/top_shadow": {
-    "visible": false
-  },
-  "inventory_scroll_shadow/top_overlay": {
-    "visible": false
-  }
+   }
+  ],
+  "$gm_tam_bau|default": [
+   "100% - 12px",
+   "95%"
+  ],
+  "$gm_lado_bau|default": "textures/ui/gm/celular/chao_papel",
+  "$gm_lado_inventario|default": "textures/ui/gm/celular/chao_papel",
+  "$gm_enfeite_bau|default": "pocket_containers.gm_nada",
+  "$gm_lugar_bau|default": "common.cell_image_panel"
+ },
+ "panel/inventory": {
+  "$gm_lado": "$gm_lado_inventario"
+ },
+ "panel/container": {
+  "$gm_lado": "$gm_lado_bau",
+  "$gm_enfeite": "$gm_enfeite_bau",
+  "$gm_fundo_lugar": "$gm_lugar_bau",
+  "$gm_tam": "$gm_tam_bau"
+ },
+ "header_panel/header_background": {
+  "layer": 2
+ },
+ "header_panel/title_label": {
+  "layer": 3
+ },
+ "shulker_box_panel": {
+  "$gm_lado_bau": "textures/ui/gm/celular/chao_fim",
+  "$gm_lado_inventario": "textures/ui/gm/celular/chao_fim",
+  "$gm_lugar_bau": "pocket_containers.gm_furo"
+ },
+ "gm_funil": {
+  "type": "panel",
+  "size": [
+   "100%",
+   "100%"
+  ],
+  "controls": [
+   {
+    "gm_f": {
+     "type": "image",
+     "texture": "textures/ui/gm/celular/funil",
+     "size": [
+      152,
+      54
+     ],
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      -6,
+      -8
+     ],
+     "layer": 0
+    }
+   }
+  ]
+ },
+ "hopper_panel": {
+  "$gm_lado_bau": "textures/ui/gm/celular/chao_papel",
+  "$gm_enfeite_bau": "pocket_containers.gm_funil"
+ },
+ "gm_disco": {
+  "type": "panel",
+  "size": [
+   "100%",
+   "100%"
+  ],
+  "$gm_disco_x|default": 0,
+  "controls": [
+   {
+    "gm_d": {
+     "type": "image",
+     "texture": "textures/ui/gm/celular/ejetor",
+     "size": [
+      132,
+      132
+     ],
+     "anchor_from": "center",
+     "anchor_to": "center",
+     "offset": [
+      0,
+      0
+     ],
+     "layer": 0
+    }
+   }
+  ]
+ },
+ "dispenser_panel": {
+  "$gm_lado_bau": "textures/ui/gm/celular/chao_papel",
+  "$gm_enfeite_bau": "pocket_containers.gm_disco",
+  "variables": [
+   {
+    "requires": "$touch",
+    "$gm_tam_bau": [
+     84,
+     86
+    ]
+   },
+   {
+    "requires": "(not $touch)",
+    "$gm_tam_bau": [
+     96,
+     86
+    ]
+   }
+  ]
+ },
+ "dropper_panel": {
+  "$gm_lado_bau": "textures/ui/gm/celular/chao_papel",
+  "$gm_enfeite_bau": "pocket_containers.gm_disco",
+  "variables": [
+   {
+    "requires": "$touch",
+    "$gm_tam_bau": [
+     84,
+     86
+    ]
+   },
+   {
+    "requires": "(not $touch)",
+    "$gm_tam_bau": [
+     96,
+     86
+    ]
+   }
+  ]
+ },
+ "inventory_scroll_shadow/top_shadow": {
+  "visible": false
+ },
+ "inventory_scroll_shadow/top_overlay": {
+  "visible": false
+ }
 }

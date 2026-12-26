@@ -37,7 +37,11 @@
    "100%"
   ],
   "$scroll_box_mouse_image_control": "gm.livro_puxador",
-  "$scroll_box_touch_image_control": "common.container_touch_scrollbar_box_image"
+  "$scroll_box_touch_image_control": "common.container_touch_scrollbar_box_image",
+  "$scroll_box_size": [
+   4,
+   "100%"
+  ]
  },
  "stonecutter_content_stack_panel/label_holder": {
   "modifications": [
@@ -59,5 +63,8 @@
  },
  "inventory_scroll_panel": {
   "$scroll_background_image_control": "pocket_containers.gm_nada"
+ },
+ "right_navigation_tabs/close": {
+  "texture": "textures/ui/gm/abas/fechar_29"
  }
 }

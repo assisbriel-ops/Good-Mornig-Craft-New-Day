@@ -61,7 +61,7 @@ class Sim:
             j=load(f);ns=j.pop('namespace',None)
             if ns:
                 for k,v in j.items():n,_,b=k.partition('@');s.D.setdefault(ns,{})[n]=[b,v]
-        s.G=load(V+'/ui/_global_variables.json');s.G.update({'$pocket_screen':True,'$desktop_screen':False,'$is_pocket':True,'$touch':True})
+        s.G=load(V+'/ui/_global_variables.json');[s.G.update(load(p+'/ui/_global_variables.json')) for p in pacotes if os.path.exists(p+'/ui/_global_variables.json')];s.G.update({'$pocket_screen':True,'$desktop_screen':False,'$is_pocket':True,'$touch':True})
         for P in pacotes:
             for f in sorted(glob.glob(P+'/ui/*.json')):
                 if os.path.basename(f).startswith('_'):continue
@@ -99,6 +99,8 @@ class Sim:
                 for x in range(0,w,b.width):
                     for y in range(0,h,b.height):o.paste(b,(x,y))
                 return o
+            if e.get('keep_ratio',True) is not False and i.width*h!=i.height*w:   # o jogo guarda a proporcao da imagem e centra
+                k=min(w/i.width,h/i.height);a,b=max(1,round(i.width*k)),max(1,round(i.height*k));o=Image.new('RGBA',(w,h));o.paste(i.resize((a,b),0),((w-a)//2,(h-b)//2));return o
             return i.resize((w,h),0)
         q=q if isinstance(q,list) else [q]*4;bw,bh=ns.get('base_size',i.size);f=i.width/bw
         l,tp,r_,b=[int(a*f) for a in q];L,TP,R_,B_=[int(a*S) for a in q];o=Image.new('RGBA',(w,h))

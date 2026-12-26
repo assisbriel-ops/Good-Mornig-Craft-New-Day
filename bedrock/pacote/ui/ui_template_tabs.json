@@ -1,45 +1,82 @@
 {
-  "namespace": "common_tabs",
-  "base_tab": {
-    "$unchecked_text_color": [
-      0.169,
-      0.125,
-      0.125
-    ],
-    "$unchecked_hover_text_color": [
-      0.169,
-      0.125,
-      0.125
-    ],
-    "$unchecked_locked_text_color": [
-      0.169,
-      0.125,
-      0.125
-    ],
-    "$unchecked_locked_hover_text_color": [
-      0.169,
-      0.125,
-      0.125
-    ],
-    "$checked_text_color": [
-      0.169,
-      0.125,
-      0.125
-    ],
-    "$checked_hover_text_color": [
-      0.169,
-      0.125,
-      0.125
-    ],
-    "$checked_locked_text_color": [
-      0.169,
-      0.125,
-      0.125
-    ],
-    "$checked_locked_hover_text_color": [
-      0.169,
-      0.125,
-      0.125
-    ]
-  }
+ "namespace": "common_tabs",
+ "base_tab": {
+  "$unchecked_text_color": [
+   0.169,
+   0.125,
+   0.125
+  ],
+  "$unchecked_hover_text_color": [
+   0.169,
+   0.125,
+   0.125
+  ],
+  "$unchecked_locked_text_color": [
+   0.169,
+   0.125,
+   0.125
+  ],
+  "$unchecked_locked_hover_text_color": [
+   0.169,
+   0.125,
+   0.125
+  ],
+  "$checked_text_color": [
+   0.169,
+   0.125,
+   0.125
+  ],
+  "$checked_hover_text_color": [
+   0.169,
+   0.125,
+   0.125
+  ],
+  "$checked_locked_text_color": [
+   0.169,
+   0.125,
+   0.125
+  ],
+  "$checked_locked_hover_text_color": [
+   0.169,
+   0.125,
+   0.125
+  ]
+ },
+ "gm_aba_redonda@common_tabs.tab_image": {
+  "controls": [
+   {
+    "gm_circulo": {
+     "type": "image",
+     "size": [
+      18,
+      18
+     ],
+     "layer": 0,
+     "texture": "$gm_circulo",
+     "$gm_circulo|default": "textures/ui/gm/abas/circulo_apagado",
+     "variables": [
+      {
+       "requires": "($is_checked_state or $is_hover_state)",
+       "$gm_circulo": "textures/ui/gm/abas/circulo_aceso"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "tab_left": {
+  "$tab_image": "common_tabs.gm_aba_redonda"
+ },
+ "tab_right": {
+  "$tab_image": "common_tabs.gm_aba_redonda"
+ },
+ "pocket_tab_close_button": {
+  "texture": "textures/ui/gm/abas/fechar_33"
+ },
+ "pocket_tab_help_button": {
+  "texture": "textures/ui/gm/abas/fechar_33"
+ },
+ "pocket_tab_close_and_help_button": {
+  "texture": "textures/ui/gm/abas/fechar_ajuda"
+ }
 }

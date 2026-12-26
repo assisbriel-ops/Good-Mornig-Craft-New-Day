@@ -878,5 +878,26 @@
    "side": "gm_quartz_slab_side",
    "up": "quartz_slab_top"
   }
+ },
+ "brewing_stand": {
+  "sound": "stone",
+  "textures": {
+   "down": "brewing_stand_base",
+   "side": "brewing_stand",
+   "up": "brewing_stand"
+  },
+  "ambient_occlusion_exponent": 0.01
+ },
+ "stonecutter_block": {
+  "sound": "stone",
+  "textures": {
+   "down": "stonecutter2_bottom",
+   "east": "stonecutter2_saw",
+   "north": "stonecutter2_side",
+   "south": "stonecutter2_side",
+   "up": "stonecutter2_top",
+   "west": "stonecutter2_saw"
+  },
+  "ambient_occlusion_exponent": 0.01
  }
 }

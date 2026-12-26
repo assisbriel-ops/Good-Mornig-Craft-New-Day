@@ -1,24 +1,30 @@
 {
-  "namespace": "horse_pocket",
-  "horse_panel/base_panel/bg": {
-    "$dialog_background": "pocket_containers.gm_painel",
-    "$gm_chao": "textures/ui/gm/celular/chao_papel"
-  },
-  "base_grid_panel/panel_outline": {
-    "visible": false
-  },
-  "base_grid_panel/dark_bg": {
-    "visible": false
-  },
-  "half_screen_renderer/renderer_bg": {
-    "texture": "textures/ui/gm/celular/foto_montaria",
-    "size": [
-      "100%y",
-      "90%"
-    ],
-    "max_size": [
-      171,
-      171
-    ]
-  }
+ "namespace": "horse_pocket",
+ "horse_panel/base_panel/bg": {
+  "$dialog_background": "pocket_containers.gm_painel",
+  "$gm_chao": "textures/ui/gm/celular/chao_papel"
+ },
+ "base_grid_panel/panel_outline": {
+  "visible": false
+ },
+ "base_grid_panel/dark_bg": {
+  "visible": false
+ },
+ "half_screen_renderer/renderer_bg": {
+  "texture": "textures/ui/gm/celular/foto_montaria",
+  "size": [
+   "100%y",
+   "90%"
+  ],
+  "max_size": [
+   171,
+   171
+  ]
+ },
+ "tab_front": {
+  "texture": "textures/ui/gm/abas/cavalo_acesa"
+ },
+ "tab_back": {
+  "texture": "textures/ui/gm/abas/cavalo_apagada"
+ }
 }

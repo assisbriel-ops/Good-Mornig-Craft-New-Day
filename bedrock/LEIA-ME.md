@@ -79,3 +79,9 @@ Primeiro teste no jogo, no celular do Ilan. `refino/montar.py PACOTE ORIGINAIS` 
 
 ## Ajustes dos mobs (`geradores/ajustes-mobs/`)
 `montar.py <pacote> <bedrock-samples/resource_pack>` roda por último, depois do vibrant, e **uma vez só** por pacote novo: tira do modelo as peças que a GM deixou vazias, vira os baús de burro, mula e lhama para fora, põe o golem de cobre lâmpada e sobe a abertura do shulker (em revisão). O `pacote/` do repositório já passou por ele. O camelo, o camelo ressecado, o cordeirinho, o náutilo, o devastador e o filhote do farejador vêm dos aprovados do Java.
+
+## Interface aprovada no telefone (0.11.7, 26/12)
+Depois de `refino/montar.py`, nesta ordem, cada um com `PACOTE ORIGINAIS` (podem repetir):
+- `refino/telefone.py`: sem o risco nos painéis (imagem esticada pede `"keep_ratio": false`), telas acima do escurecido do mundo, barra de rolagem fina, cortador de pedra e suporte de poções sem a sombra de canto;
+- `refino/abas.py`: a aba é só a pedra lisa; o círculo é uma imagem à parte, de tamanho fixo, sempre redondo;
+- `refino/polimento.py`: títulos em marrom escuro, sinalizador redesenhado, ejetor, funil, fabricador e ferraria mais claros.

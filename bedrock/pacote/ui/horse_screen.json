@@ -1,355 +1,358 @@
 {
-  "namespace": "horse",
-  "gm_espaco": {
-    "type": "panel",
-    "controls": [
-      {
-        "gm_pintura": {
-          "type": "image",
-          "texture": "textures/ui/gm/cavalo/espaco",
-          "layer": 1
-        }
-      },
-      {
-        "gm_escolha@gm.espacos": {
-          "layer": 1
-        }
-      }
-    ]
-  },
-  "gm_equipamento": {
-    "type": "panel",
-    "anchor_from": "top_left",
-    "anchor_to": "top_left",
-    "offset": [
-      7,
-      17
-    ],
-    "size": [
+ "namespace": "horse",
+ "gm_espaco": {
+  "type": "panel",
+  "controls": [
+   {
+    "gm_pintura": {
+     "type": "image",
+     "texture": "textures/ui/gm/cavalo/espaco",
+     "layer": 1
+    }
+   },
+   {
+    "gm_escolha@gm.espacos": {
+     "layer": 1
+    }
+   }
+  ]
+ },
+ "gm_equipamento": {
+  "type": "panel",
+  "anchor_from": "top_left",
+  "anchor_to": "top_left",
+  "offset": [
+   7,
+   17
+  ],
+  "size": [
+   18,
+   36
+  ],
+  "layer": 3,
+  "controls": [
+   {
+    "equip_grid@horse.equip_grid": {
+     "layer": 2,
+     "$background_images": "gm.espacos"
+    }
+   },
+   {
+    "sela": {
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
       18,
-      36
-    ],
-    "layer": 3,
-    "controls": [
+      18
+     ],
+     "type": "image",
+     "texture": "textures/ui/gm/cavalo/saddle_slot",
+     "layer": 1,
+     "bindings": [
       {
-        "equip_grid@horse.equip_grid": {
-          "layer": 2,
-          "$background_images": "gm.espacos"
-        }
-      },
-      {
-        "sela": {
-          "anchor_from": "top_left",
-          "anchor_to": "top_left",
-          "offset": [
-            0,
-            0
-          ],
-          "size": [
-            18,
-            18
-          ],
-          "type": "image",
-          "texture": "textures/ui/gm/cavalo/saddle_slot",
-          "layer": 1,
-          "bindings": [
-            {
-              "binding_name": "#has_saddle_slot",
-              "binding_name_override": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "armadura_0": {
-          "anchor_from": "top_left",
-          "anchor_to": "top_left",
-          "offset": [
-            0,
-            0
-          ],
-          "size": [
-            18,
-            18
-          ],
-          "type": "image",
-          "texture": "textures/ui/gm/cavalo/armor_slot",
-          "layer": 1,
-          "bindings": [
-            {
-              "binding_name": "#has_only_horse_armor_slot",
-              "binding_name_override": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "tapete_0": {
-          "anchor_from": "top_left",
-          "anchor_to": "top_left",
-          "offset": [
-            0,
-            0
-          ],
-          "size": [
-            18,
-            18
-          ],
-          "type": "image",
-          "texture": "textures/ui/gm/cavalo/llama_armor_slot",
-          "layer": 1,
-          "bindings": [
-            {
-              "binding_name": "#has_only_carpet_slot",
-              "binding_name_override": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "nautilo_0": {
-          "anchor_from": "top_left",
-          "anchor_to": "top_left",
-          "offset": [
-            0,
-            0
-          ],
-          "size": [
-            18,
-            18
-          ],
-          "type": "image",
-          "texture": "textures/ui/gm/cavalo/nautilus_armor_slot",
-          "layer": 1,
-          "bindings": [
-            {
-              "binding_name": "#has_only_nautilus_armor_slot",
-              "binding_name_override": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "armadura_1": {
-          "anchor_from": "top_left",
-          "anchor_to": "top_left",
-          "offset": [
-            0,
-            18
-          ],
-          "size": [
-            18,
-            18
-          ],
-          "type": "image",
-          "texture": "textures/ui/gm/cavalo/armor_slot",
-          "layer": 1,
-          "bindings": [
-            {
-              "binding_name": "#has_horse_armor_and_saddle_slot",
-              "binding_name_override": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "tapete_1": {
-          "anchor_from": "top_left",
-          "anchor_to": "top_left",
-          "offset": [
-            0,
-            18
-          ],
-          "size": [
-            18,
-            18
-          ],
-          "type": "image",
-          "texture": "textures/ui/gm/cavalo/llama_armor_slot",
-          "layer": 1,
-          "bindings": [
-            {
-              "binding_name": "#has_carpet_and_saddle_slot",
-              "binding_name_override": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "nautilo_1": {
-          "anchor_from": "top_left",
-          "anchor_to": "top_left",
-          "offset": [
-            0,
-            18
-          ],
-          "size": [
-            18,
-            18
-          ],
-          "type": "image",
-          "texture": "textures/ui/gm/cavalo/nautilus_armor_slot",
-          "layer": 1,
-          "bindings": [
-            {
-              "binding_name": "#has_nautilus_armor_and_saddle_slot",
-              "binding_name_override": "#visible"
-            }
-          ]
-        }
+       "binding_name": "#has_saddle_slot",
+       "binding_name_override": "#visible"
       }
-    ]
-  },
-  "gm_bau": {
-    "type": "panel",
-    "anchor_from": "top_left",
-    "anchor_to": "top_left",
-    "offset": [
-      79,
-      17
-    ],
-    "size": [
-      90,
-      54
-    ],
-    "layer": 3,
-    "controls": [
+     ]
+    }
+   },
+   {
+    "armadura_0": {
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      18,
+      18
+     ],
+     "type": "image",
+     "texture": "textures/ui/gm/cavalo/armor_slot",
+     "layer": 1,
+     "bindings": [
       {
-        "inv_grid@horse.inv_grid": {
-          "$background_images": "horse.gm_espaco"
-        }
+       "binding_name": "#has_only_horse_armor_slot",
+       "binding_name_override": "#visible"
       }
-    ],
-    "bindings": [
+     ]
+    }
+   },
+   {
+    "tapete_0": {
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      18,
+      18
+     ],
+     "type": "image",
+     "texture": "textures/ui/gm/cavalo/llama_armor_slot",
+     "layer": 1,
+     "bindings": [
       {
-        "binding_name": "#is_chested",
-        "binding_name_override": "#visible"
+       "binding_name": "#has_only_carpet_slot",
+       "binding_name_override": "#visible"
       }
-    ]
-  },
-  "gm_retrato": {
-    "type": "panel",
-    "anchor_from": "top_left",
-    "anchor_to": "top_left",
-    "offset": [
-      25,
-      17
-    ],
-    "size": [
-      54,
-      54
-    ],
-    "layer": 3,
-    "controls": [
+     ]
+    }
+   },
+   {
+    "nautilo_0": {
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      0,
+      0
+     ],
+     "size": [
+      18,
+      18
+     ],
+     "type": "image",
+     "texture": "textures/ui/gm/cavalo/nautilus_armor_slot",
+     "layer": 1,
+     "bindings": [
       {
-        "horse_custom_panel": {
-          "type": "panel",
-          "size": [
-            "30%",
-            "30%"
-          ],
-          "offset": [
-            0,
-            "30%"
-          ],
-          "controls": [
-            {
-              "horse_custom": {
-                "type": "custom",
-                "renderer": "live_horse_renderer",
-                "layer": 4,
-                "anchor_from": "center",
-                "anchor_to": "center",
-                "animation_reset_name": "screen_animation_reset",
-                "anims": [
-                  "@common.screen_exit_size_animation_push",
-                  "@common.screen_exit_size_animation_pop",
-                  "@common.screen_entrance_size_animation_push",
-                  "@common.screen_entrance_size_animation_pop"
-                ],
-                "bindings": [
-                  {
-                    "binding_name": "#entity_id"
-                  }
-                ]
-              }
-            }
-          ]
-        }
+       "binding_name": "#has_only_nautilus_armor_slot",
+       "binding_name_override": "#visible"
       }
-    ]
-  },
-  "horse_panel/root_panel/horse_section_label": {
-    "ignored": true
-  },
-  "horse_panel/root_panel/inv_panel": {
-    "ignored": true
-  },
-  "horse_panel/root_panel/equipment": {
-    "ignored": true
-  },
-  "horse_panel/root_panel/renderer": {
-    "ignored": true
-  },
-  "horse_panel/root_panel/inventory_panel_bottom_half_with_label": {
-    "ignored": true
-  },
-  "horse_panel/root_panel/hotbar_grid_template": {
-    "ignored": true
-  },
-  "horse_panel/root_panel/common_panel": {
-    "$dialog_background": "gm.fundo",
-    "$gm_fundo": "textures/ui/gm/cavalo/fundo"
-  },
-  "horse_panel/root_panel": {
-    "modifications": [
+     ]
+    }
+   },
+   {
+    "armadura_1": {
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      0,
+      18
+     ],
+     "size": [
+      18,
+      18
+     ],
+     "type": "image",
+     "texture": "textures/ui/gm/cavalo/armor_slot",
+     "layer": 1,
+     "bindings": [
       {
-        "array_name": "controls",
-        "operation": "insert_back",
-        "value": [
-          {
-            "gm_titulo@horse.horse_label": {
-              "anchor_from": "top_left",
-              "anchor_to": "top_left",
-              "offset": [
-                8,
-                6
-              ]
-            }
-          },
-          {
-            "gm_equipamento@horse.gm_equipamento": {}
-          },
-          {
-            "gm_bau@horse.gm_bau": {}
-          },
-          {
-            "gm_retrato@horse.gm_retrato": {}
-          },
-          {
-            "gm_rotulo_inventario@common.section_heading_label": {
-              "anchor_from": "top_left",
-              "anchor_to": "top_left",
-              "offset": [
-                8,
-                72
-              ],
-              "layer": 2,
-              "text": "container.inventory"
-            }
-          },
-          {
-            "gm_inventario@gm.inventario": {
-              "layer": 2
-            }
-          },
-          {
-            "gm_barra@gm.barra": {
-              "layer": 2
-            }
-          }
+       "binding_name": "#has_horse_armor_and_saddle_slot",
+       "binding_name_override": "#visible"
+      }
+     ]
+    }
+   },
+   {
+    "tapete_1": {
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      0,
+      18
+     ],
+     "size": [
+      18,
+      18
+     ],
+     "type": "image",
+     "texture": "textures/ui/gm/cavalo/llama_armor_slot",
+     "layer": 1,
+     "bindings": [
+      {
+       "binding_name": "#has_carpet_and_saddle_slot",
+       "binding_name_override": "#visible"
+      }
+     ]
+    }
+   },
+   {
+    "nautilo_1": {
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      0,
+      18
+     ],
+     "size": [
+      18,
+      18
+     ],
+     "type": "image",
+     "texture": "textures/ui/gm/cavalo/nautilus_armor_slot",
+     "layer": 1,
+     "bindings": [
+      {
+       "binding_name": "#has_nautilus_armor_and_saddle_slot",
+       "binding_name_override": "#visible"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "gm_bau": {
+  "type": "panel",
+  "anchor_from": "top_left",
+  "anchor_to": "top_left",
+  "offset": [
+   79,
+   17
+  ],
+  "size": [
+   90,
+   54
+  ],
+  "layer": 3,
+  "controls": [
+   {
+    "inv_grid@horse.inv_grid": {
+     "$background_images": "horse.gm_espaco"
+    }
+   }
+  ],
+  "bindings": [
+   {
+    "binding_name": "#is_chested",
+    "binding_name_override": "#visible"
+   }
+  ]
+ },
+ "gm_retrato": {
+  "type": "panel",
+  "anchor_from": "top_left",
+  "anchor_to": "top_left",
+  "offset": [
+   25,
+   17
+  ],
+  "size": [
+   54,
+   54
+  ],
+  "layer": 3,
+  "controls": [
+   {
+    "horse_custom_panel": {
+     "type": "panel",
+     "size": [
+      "30%",
+      "30%"
+     ],
+     "offset": [
+      0,
+      "30%"
+     ],
+     "controls": [
+      {
+       "horse_custom": {
+        "type": "custom",
+        "renderer": "live_horse_renderer",
+        "layer": 4,
+        "anchor_from": "center",
+        "anchor_to": "center",
+        "animation_reset_name": "screen_animation_reset",
+        "anims": [
+         "@common.screen_exit_size_animation_push",
+         "@common.screen_exit_size_animation_pop",
+         "@common.screen_entrance_size_animation_push",
+         "@common.screen_entrance_size_animation_pop"
+        ],
+        "bindings": [
+         {
+          "binding_name": "#entity_id"
+         }
         ]
+       }
       }
+     ]
+    }
+   }
+  ]
+ },
+ "horse_panel/root_panel/horse_section_label": {
+  "ignored": true
+ },
+ "horse_panel/root_panel/inv_panel": {
+  "ignored": true
+ },
+ "horse_panel/root_panel/equipment": {
+  "ignored": true
+ },
+ "horse_panel/root_panel/renderer": {
+  "ignored": true
+ },
+ "horse_panel/root_panel/inventory_panel_bottom_half_with_label": {
+  "ignored": true
+ },
+ "horse_panel/root_panel/hotbar_grid_template": {
+  "ignored": true
+ },
+ "horse_panel/root_panel/common_panel": {
+  "$dialog_background": "gm.fundo",
+  "$gm_fundo": "textures/ui/gm/cavalo/fundo"
+ },
+ "horse_panel/root_panel": {
+  "modifications": [
+   {
+    "array_name": "controls",
+    "operation": "insert_back",
+    "value": [
+     {
+      "gm_titulo@horse.horse_label": {
+       "anchor_from": "top_left",
+       "anchor_to": "top_left",
+       "offset": [
+        8,
+        6
+       ]
+      }
+     },
+     {
+      "gm_equipamento@horse.gm_equipamento": {}
+     },
+     {
+      "gm_bau@horse.gm_bau": {}
+     },
+     {
+      "gm_retrato@horse.gm_retrato": {}
+     },
+     {
+      "gm_rotulo_inventario@common.section_heading_label": {
+       "anchor_from": "top_left",
+       "anchor_to": "top_left",
+       "offset": [
+        8,
+        72
+       ],
+       "layer": 2,
+       "text": "container.inventory"
+      }
+     },
+     {
+      "gm_inventario@gm.inventario": {
+       "layer": 2
+      }
+     },
+     {
+      "gm_barra@gm.barra": {
+       "layer": 2
+      }
+     }
     ]
-  }
+   }
+  ]
+ },
+ "horse_screen": {
+  "$safezone_screen_matrix_layer": 8
+ }
 }

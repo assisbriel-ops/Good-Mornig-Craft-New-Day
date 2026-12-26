@@ -1,770 +1,773 @@
 {
-  "namespace": "trade2",
-  "gm_espaco": {
-    "type": "panel",
-    "controls": [
+ "namespace": "trade2",
+ "gm_espaco": {
+  "type": "panel",
+  "controls": [
+   {
+    "gm_escolha@gm.espacos": {}
+   },
+   {
+    "gm_vermelho": {
+     "type": "image",
+     "layer": 1,
+     "texture": "textures/ui/gm/aldeao/espaco_vermelho",
+     "bindings": [
       {
-        "gm_escolha@gm.espacos": {}
-      },
-      {
-        "gm_vermelho": {
-          "type": "image",
-          "layer": 1,
-          "texture": "textures/ui/gm/aldeao/espaco_vermelho",
-          "bindings": [
-            {
-              "binding_name": "(not #item_valid)",
-              "binding_name_override": "#visible",
-              "binding_type": "collection",
-              "binding_collection_name": "$item_collection_name",
-              "binding_condition": "always"
-            }
-          ]
-        }
+       "binding_name": "(not #item_valid)",
+       "binding_name_override": "#visible",
+       "binding_type": "collection",
+       "binding_collection_name": "$item_collection_name",
+       "binding_condition": "always"
       }
-    ]
-  },
-  "gm_ingrediente_1@common.container_item": {
-    "$item_collection_name": "trade2_ingredient1_item",
-    "$background_images": "trade2.gm_espaco",
-    "$item_renderer_binding_condition": "always_when_visible",
-    "$stack_count_binding_condition": "always_when_visible",
-    "anchor_from": "top_left",
-    "anchor_to": "top_left"
-  },
-  "gm_ingrediente_2@common.container_item": {
-    "$item_collection_name": "trade2_ingredient2_item",
-    "$background_images": "trade2.gm_espaco",
-    "$item_renderer_binding_condition": "always_when_visible",
-    "$stack_count_binding_condition": "always_when_visible",
-    "anchor_from": "top_left",
-    "anchor_to": "top_left"
-  },
-  "gm_resultado@common.container_item": {
-    "$item_collection_name": "trade2_result_item",
-    "$background_images": "trade2.gm_espaco",
-    "$item_renderer_binding_condition": "always_when_visible",
-    "$stack_count_binding_condition": "always_when_visible",
-    "anchor_from": "top_left",
-    "anchor_to": "top_left",
-    "$button_ref": "trade2.trade_result_item_slot_button"
-  },
-  "gm_detalhe_1@trade2.trade_details_1_button": {
-    "$default_button_texture": "textures/ui/gm/aldeao/mini_button",
-    "$hover_button_texture": "textures/ui/gm/aldeao/mini_button_highlighted",
-    "$pressed_button_texture": "textures/ui/gm/aldeao/mini_button_highlighted",
-    "$locked_button_texture": "textures/ui/gm/aldeao/mini_button_disabled",
-    "$button_image_size": [
-      "100%",
-      "100%"
-    ],
-    "$border_visible": false,
-    "$default_text_color": [
-      1,
-      1,
-      1
-    ],
-    "$locked_text_color": [
-      0.75,
-      0.75,
-      0.75
-    ]
-  },
-  "gm_detalhe_2@trade2.trade_details_2_button": {
-    "$default_button_texture": "textures/ui/gm/aldeao/mini_button",
-    "$hover_button_texture": "textures/ui/gm/aldeao/mini_button_highlighted",
-    "$pressed_button_texture": "textures/ui/gm/aldeao/mini_button_highlighted",
-    "$locked_button_texture": "textures/ui/gm/aldeao/mini_button_disabled",
-    "$button_image_size": [
-      "100%",
-      "100%"
-    ],
-    "$border_visible": false,
-    "$default_text_color": [
-      1,
-      1,
-      1
-    ],
-    "$locked_text_color": [
-      0.75,
-      0.75,
-      0.75
-    ]
-  },
-  "gm_detalhe_3@trade2.enchantment_details_button": {
-    "$default_button_texture": "textures/ui/gm/aldeao/mini_button",
-    "$hover_button_texture": "textures/ui/gm/aldeao/mini_button_highlighted",
-    "$pressed_button_texture": "textures/ui/gm/aldeao/mini_button_highlighted",
-    "$locked_button_texture": "textures/ui/gm/aldeao/mini_button_disabled",
-    "$button_image_size": [
-      "100%",
-      "100%"
-    ],
-    "$border_visible": false,
-    "$default_text_color": [
-      1,
-      1,
-      1
-    ],
-    "$locked_text_color": [
-      0.75,
-      0.75,
-      0.75
-    ]
-  },
-  "gm_seta": {
-    "type": "panel",
-    "size": [
-      10,
-      9
-    ],
-    "controls": [
-      {
-        "gm_seta_boa": {
-          "type": "image",
-          "texture": "textures/ui/gm/aldeao/trade_arrow",
-          "bindings": [
-            {
-              "binding_type": "collection_details"
-            },
-            {
-              "binding_name": "((not #trade_cross_out_visible) and #trade_toggle_enabled)",
-              "binding_name_override": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "gm_seta_ruim": {
-          "type": "image",
-          "texture": "textures/ui/gm/aldeao/trade_arrow_out_of_stock",
-          "bindings": [
-            {
-              "binding_type": "collection_details"
-            },
-            {
-              "binding_name": "#trade_cross_out_visible",
-              "binding_name_override": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "gm_cadeado@trade2.lock_image": {
-          "bindings": [
-            {
-              "binding_type": "collection_details"
-            },
-            {
-              "binding_name": "(not #trade_toggle_enabled)",
-              "binding_name_override": "#visible"
-            }
-          ]
-        }
-      }
-    ]
-  },
-  "gm_troca": {
-    "type": "panel",
-    "size": [
-      "100%",
-      "100%"
-    ],
-    "controls": [
-      {
-        "gm_pede_1@trade2.trade_item_1": {
-          "anchor_from": "top_left",
-          "anchor_to": "top_left",
-          "offset": [
-            5,
-            2
-          ],
-          "layer": 10
-        }
-      },
-      {
-        "gm_pede_2@trade2.trade_item_2": {
-          "anchor_from": "top_left",
-          "anchor_to": "top_left",
-          "offset": [
-            35,
-            2
-          ],
-          "layer": 10
-        }
-      },
-      {
-        "gm_seta@trade2.gm_seta": {
-          "anchor_from": "top_left",
-          "anchor_to": "top_left",
-          "offset": [
-            55,
-            5
-          ],
-          "layer": 2
-        }
-      },
-      {
-        "gm_da_item@trade2.sell_item": {
-          "anchor_from": "top_left",
-          "anchor_to": "top_left",
-          "offset": [
-            68,
-            2
-          ],
-          "layer": 10
-        }
-      }
-    ]
-  },
-  "gm_solta": {
-    "type": "panel",
-    "controls": [
-      {
-        "gm_da@common_toggles.toggle_unchecked": {
-          "$new_ui_button_texture": "textures/ui/gm/aldeao/linha_button",
-          "bindings": [
-            {
-              "binding_type": "collection_details"
-            },
-            {
-              "binding_name": "#trade_possible",
-              "binding_name_override": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "gm_nao_da@common_toggles.toggle_unchecked": {
-          "$new_ui_button_texture": "textures/ui/gm/aldeao/linha_button_disabled",
-          "bindings": [
-            {
-              "binding_type": "collection_details"
-            },
-            {
-              "binding_name": "(not #trade_possible)",
-              "binding_name_override": "#visible"
-            }
-          ]
-        }
-      }
-    ]
-  },
-  "gm_escolhida": {
-    "type": "panel",
-    "controls": [
-      {
-        "gm_da@common_toggles.toggle_checked": {
-          "$new_ui_button_texture": "textures/ui/gm/aldeao/linha_button_highlighted",
-          "bindings": [
-            {
-              "binding_type": "collection_details"
-            },
-            {
-              "binding_name": "#trade_possible",
-              "binding_name_override": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "gm_nao_da@common_toggles.toggle_checked": {
-          "$new_ui_button_texture": "textures/ui/gm/aldeao/linha_button_disabled",
-          "bindings": [
-            {
-              "binding_type": "collection_details"
-            },
-            {
-              "binding_name": "(not #trade_possible)",
-              "binding_name_override": "#visible"
-            }
-          ]
-        }
-      }
-    ]
-  },
-  "gm_linha_botao@trade2.trade_toggle": {
-    "$toggle_size": [
-      88,
-      20
-    ],
-    "$button_content": "trade2.gm_troca",
-    "$button_content_size": [
-      "100%",
-      "100%"
-    ],
-    "$button_image_size": [
-      "100%",
-      "100%"
-    ],
-    "$default_border_visible": false,
-    "$hover_border_visible": false,
-    "$locked_texture": "textures/ui/gm/aldeao/linha_button_disabled",
-    "$pressed_texture": "textures/ui/gm/aldeao/linha_button_highlighted",
-    "$pressed_no_hover_texture": "textures/ui/gm/aldeao/linha_button_highlighted",
-    "$unchecked_control": "trade2.gm_solta",
-    "$checked_control": "trade2.gm_escolhida"
-  },
-  "gm_linha": {
-    "type": "panel",
-    "size": [
-      "100%",
-      20
-    ],
-    "controls": [
-      {
-        "trade_toggle@trade2.gm_linha_botao": {}
-      }
-    ]
-  },
-  "gm_linhas@trade2.trade_toggle_stack_panel": {
-    "factory": {
-      "name": "selected_pack_factory",
-      "control_name": "trade2.gm_linha"
+     ]
     }
-  },
-  "gm_nivel@trade2.tier_stack_panel": {
-    "controls": [
+   }
+  ]
+ },
+ "gm_ingrediente_1@common.container_item": {
+  "$item_collection_name": "trade2_ingredient1_item",
+  "$background_images": "trade2.gm_espaco",
+  "$item_renderer_binding_condition": "always_when_visible",
+  "$stack_count_binding_condition": "always_when_visible",
+  "anchor_from": "top_left",
+  "anchor_to": "top_left"
+ },
+ "gm_ingrediente_2@common.container_item": {
+  "$item_collection_name": "trade2_ingredient2_item",
+  "$background_images": "trade2.gm_espaco",
+  "$item_renderer_binding_condition": "always_when_visible",
+  "$stack_count_binding_condition": "always_when_visible",
+  "anchor_from": "top_left",
+  "anchor_to": "top_left"
+ },
+ "gm_resultado@common.container_item": {
+  "$item_collection_name": "trade2_result_item",
+  "$background_images": "trade2.gm_espaco",
+  "$item_renderer_binding_condition": "always_when_visible",
+  "$stack_count_binding_condition": "always_when_visible",
+  "anchor_from": "top_left",
+  "anchor_to": "top_left",
+  "$button_ref": "trade2.trade_result_item_slot_button"
+ },
+ "gm_detalhe_1@trade2.trade_details_1_button": {
+  "$default_button_texture": "textures/ui/gm/aldeao/mini_button",
+  "$hover_button_texture": "textures/ui/gm/aldeao/mini_button_highlighted",
+  "$pressed_button_texture": "textures/ui/gm/aldeao/mini_button_highlighted",
+  "$locked_button_texture": "textures/ui/gm/aldeao/mini_button_disabled",
+  "$button_image_size": [
+   "100%",
+   "100%"
+  ],
+  "$border_visible": false,
+  "$default_text_color": [
+   1,
+   1,
+   1
+  ],
+  "$locked_text_color": [
+   0.75,
+   0.75,
+   0.75
+  ]
+ },
+ "gm_detalhe_2@trade2.trade_details_2_button": {
+  "$default_button_texture": "textures/ui/gm/aldeao/mini_button",
+  "$hover_button_texture": "textures/ui/gm/aldeao/mini_button_highlighted",
+  "$pressed_button_texture": "textures/ui/gm/aldeao/mini_button_highlighted",
+  "$locked_button_texture": "textures/ui/gm/aldeao/mini_button_disabled",
+  "$button_image_size": [
+   "100%",
+   "100%"
+  ],
+  "$border_visible": false,
+  "$default_text_color": [
+   1,
+   1,
+   1
+  ],
+  "$locked_text_color": [
+   0.75,
+   0.75,
+   0.75
+  ]
+ },
+ "gm_detalhe_3@trade2.enchantment_details_button": {
+  "$default_button_texture": "textures/ui/gm/aldeao/mini_button",
+  "$hover_button_texture": "textures/ui/gm/aldeao/mini_button_highlighted",
+  "$pressed_button_texture": "textures/ui/gm/aldeao/mini_button_highlighted",
+  "$locked_button_texture": "textures/ui/gm/aldeao/mini_button_disabled",
+  "$button_image_size": [
+   "100%",
+   "100%"
+  ],
+  "$border_visible": false,
+  "$default_text_color": [
+   1,
+   1,
+   1
+  ],
+  "$locked_text_color": [
+   0.75,
+   0.75,
+   0.75
+  ]
+ },
+ "gm_seta": {
+  "type": "panel",
+  "size": [
+   10,
+   9
+  ],
+  "controls": [
+   {
+    "gm_seta_boa": {
+     "type": "image",
+     "texture": "textures/ui/gm/aldeao/trade_arrow",
+     "bindings": [
       {
-        "gm_respiro": {
-          "type": "panel",
-          "size": [
-            0,
-            2
-          ]
-        }
+       "binding_type": "collection_details"
       },
       {
-        "gm_nome_nivel": {
-          "type": "panel",
-          "size": [
-            "100%",
-            "100%cm"
-          ],
-          "controls": [
-            {
-              "tier_label@trade2.tier_label": {
-                "size": [
-                  "100%",
-                  "default"
-                ],
-                "offset": [
-                  2,
-                  0
-                ],
-                "layer": 2
-              }
-            },
-            {
-              "tier_label_locked@trade2.tier_label_locked": {
-                "size": [
-                  "100%",
-                  "default"
-                ],
-                "offset": [
-                  2,
-                  0
-                ],
-                "layer": 2
-              }
-            }
-          ],
-          "bindings": [
-            {
-              "binding_name": "#show_level",
-              "binding_name_override": "#visible"
-            }
-          ]
-        }
-      },
-      {
-        "gm_linhas@trade2.gm_linhas": {}
+       "binding_name": "((not #trade_cross_out_visible) and #trade_toggle_enabled)",
+       "binding_name_override": "#visible"
       }
-    ]
-  },
-  "gm_niveis@trade2.trade_selector_stack_panel": {
-    "size": [
-      "100%",
-      "default"
-    ],
-    "factory": {
-      "name": "selected_pack_factory",
-      "control_name": "trade2.gm_nivel"
+     ]
     }
-  },
-  "gm_dentro@trade2.scroll_inner_input_panel": {
-    "controls": [
+   },
+   {
+    "gm_seta_ruim": {
+     "type": "image",
+     "texture": "textures/ui/gm/aldeao/trade_arrow_out_of_stock",
+     "bindings": [
       {
-        "gm_niveis@trade2.gm_niveis": {}
+       "binding_type": "collection_details"
+      },
+      {
+       "binding_name": "#trade_cross_out_visible",
+       "binding_name_override": "#visible"
       }
-    ]
-  },
-  "gm_trilho": {
-    "type": "panel"
-  },
-  "gm_puxador": {
-    "type": "image",
-    "texture": "textures/ui/gm/aldeao/scroller"
-  },
-  "gm_rolagem@trade2.trade_scroll_panel": {
-    "anchor_from": "top_left",
-    "anchor_to": "top_left",
-    "offset": [
+     ]
+    }
+   },
+   {
+    "gm_cadeado@trade2.lock_image": {
+     "bindings": [
+      {
+       "binding_type": "collection_details"
+      },
+      {
+       "binding_name": "(not #trade_toggle_enabled)",
+       "binding_name_override": "#visible"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "gm_troca": {
+  "type": "panel",
+  "size": [
+   "100%",
+   "100%"
+  ],
+  "controls": [
+   {
+    "gm_pede_1@trade2.trade_item_1": {
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
       5,
-      18
-    ],
-    "size": [
-      95,
-      140
-    ],
-    "$scrolling_content": "trade2.gm_dentro",
-    "$scroll_background_image_control": "common.empty_panel",
-    "$scroll_track_image_control": "trade2.gm_trilho",
-    "$scroll_box_mouse_image_control": "trade2.gm_puxador",
-    "$scroll_view_port_size": [
+      2
+     ],
+     "layer": 10
+    }
+   },
+   {
+    "gm_pede_2@trade2.trade_item_2": {
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      35,
+      2
+     ],
+     "layer": 10
+    }
+   },
+   {
+    "gm_seta@trade2.gm_seta": {
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      55,
+      5
+     ],
+     "layer": 2
+    }
+   },
+   {
+    "gm_da_item@trade2.sell_item": {
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      68,
+      2
+     ],
+     "layer": 10
+    }
+   }
+  ]
+ },
+ "gm_solta": {
+  "type": "panel",
+  "controls": [
+   {
+    "gm_da@common_toggles.toggle_unchecked": {
+     "$new_ui_button_texture": "textures/ui/gm/aldeao/linha_button",
+     "bindings": [
+      {
+       "binding_type": "collection_details"
+      },
+      {
+       "binding_name": "#trade_possible",
+       "binding_name_override": "#visible"
+      }
+     ]
+    }
+   },
+   {
+    "gm_nao_da@common_toggles.toggle_unchecked": {
+     "$new_ui_button_texture": "textures/ui/gm/aldeao/linha_button_disabled",
+     "bindings": [
+      {
+       "binding_type": "collection_details"
+      },
+      {
+       "binding_name": "(not #trade_possible)",
+       "binding_name_override": "#visible"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "gm_escolhida": {
+  "type": "panel",
+  "controls": [
+   {
+    "gm_da@common_toggles.toggle_checked": {
+     "$new_ui_button_texture": "textures/ui/gm/aldeao/linha_button_highlighted",
+     "bindings": [
+      {
+       "binding_type": "collection_details"
+      },
+      {
+       "binding_name": "#trade_possible",
+       "binding_name_override": "#visible"
+      }
+     ]
+    }
+   },
+   {
+    "gm_nao_da@common_toggles.toggle_checked": {
+     "$new_ui_button_texture": "textures/ui/gm/aldeao/linha_button_disabled",
+     "bindings": [
+      {
+       "binding_type": "collection_details"
+      },
+      {
+       "binding_name": "(not #trade_possible)",
+       "binding_name_override": "#visible"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "gm_linha_botao@trade2.trade_toggle": {
+  "$toggle_size": [
+   88,
+   20
+  ],
+  "$button_content": "trade2.gm_troca",
+  "$button_content_size": [
+   "100%",
+   "100%"
+  ],
+  "$button_image_size": [
+   "100%",
+   "100%"
+  ],
+  "$default_border_visible": false,
+  "$hover_border_visible": false,
+  "$locked_texture": "textures/ui/gm/aldeao/linha_button_disabled",
+  "$pressed_texture": "textures/ui/gm/aldeao/linha_button_highlighted",
+  "$pressed_no_hover_texture": "textures/ui/gm/aldeao/linha_button_highlighted",
+  "$unchecked_control": "trade2.gm_solta",
+  "$checked_control": "trade2.gm_escolhida"
+ },
+ "gm_linha": {
+  "type": "panel",
+  "size": [
+   "100%",
+   20
+  ],
+  "controls": [
+   {
+    "trade_toggle@trade2.gm_linha_botao": {}
+   }
+  ]
+ },
+ "gm_linhas@trade2.trade_toggle_stack_panel": {
+  "factory": {
+   "name": "selected_pack_factory",
+   "control_name": "trade2.gm_linha"
+  }
+ },
+ "gm_nivel@trade2.tier_stack_panel": {
+  "controls": [
+   {
+    "gm_respiro": {
+     "type": "panel",
+     "size": [
+      0,
+      2
+     ]
+    }
+   },
+   {
+    "gm_nome_nivel": {
+     "type": "panel",
+     "size": [
+      "100%",
+      "100%cm"
+     ],
+     "controls": [
+      {
+       "tier_label@trade2.tier_label": {
+        "size": [
+         "100%",
+         "default"
+        ],
+        "offset": [
+         2,
+         0
+        ],
+        "layer": 2
+       }
+      },
+      {
+       "tier_label_locked@trade2.tier_label_locked": {
+        "size": [
+         "100%",
+         "default"
+        ],
+        "offset": [
+         2,
+         0
+        ],
+        "layer": 2
+       }
+      }
+     ],
+     "bindings": [
+      {
+       "binding_name": "#show_level",
+       "binding_name_override": "#visible"
+      }
+     ]
+    }
+   },
+   {
+    "gm_linhas@trade2.gm_linhas": {}
+   }
+  ]
+ },
+ "gm_niveis@trade2.trade_selector_stack_panel": {
+  "size": [
+   "100%",
+   "default"
+  ],
+  "factory": {
+   "name": "selected_pack_factory",
+   "control_name": "trade2.gm_nivel"
+  }
+ },
+ "gm_dentro@trade2.scroll_inner_input_panel": {
+  "controls": [
+   {
+    "gm_niveis@trade2.gm_niveis": {}
+   }
+  ]
+ },
+ "gm_trilho": {
+  "type": "panel"
+ },
+ "gm_puxador": {
+  "type": "image",
+  "texture": "textures/ui/gm/aldeao/scroller"
+ },
+ "gm_rolagem@trade2.trade_scroll_panel": {
+  "anchor_from": "top_left",
+  "anchor_to": "top_left",
+  "offset": [
+   5,
+   18
+  ],
+  "size": [
+   95,
+   140
+  ],
+  "$scrolling_content": "trade2.gm_dentro",
+  "$scroll_background_image_control": "common.empty_panel",
+  "$scroll_track_image_control": "trade2.gm_trilho",
+  "$scroll_box_mouse_image_control": "trade2.gm_puxador",
+  "$scroll_view_port_size": [
+   "100%",
+   "100%"
+  ],
+  "$scroll_view_port_offset": [
+   0,
+   0
+  ],
+  "$scroll_view_port_size_touch": [
+   "100% - 10px",
+   "100%"
+  ],
+  "$scroll_view_port_offset_touch": [
+   0,
+   0
+  ],
+  "$scroll_size": [
+   6,
+   "100%"
+  ],
+  "$scroll_box_size": [
+   6,
+   "100%"
+  ],
+  "$scroll_bar_left_padding_size": [
+   1,
+   0
+  ]
+ },
+ "gm_experiencia@trade2.exp_progress_bar": {
+  "anchor_from": "top_left",
+  "anchor_to": "top_left",
+  "offset": [
+   136,
+   16
+  ],
+  "size": [
+   102,
+   5
+  ],
+  "layer": 2,
+  "controls": [
+   {
+    "gm_vazia": {
+     "type": "image",
+     "size": [
       "100%",
       "100%"
-    ],
-    "$scroll_view_port_offset": [
-      0,
-      0
-    ],
-    "$scroll_view_port_size_touch": [
-      "100% - 10px",
+     ],
+     "texture": "textures/ui/gm/aldeao/experience_bar_background",
+     "layer": 1,
+     "keep_ratio": false
+    }
+   },
+   {
+    "gm_ganho": {
+     "type": "image",
+     "size": [
+      "100%",
       "100%"
-    ],
-    "$scroll_view_port_offset_touch": [
-      0,
-      0
-    ],
-    "$scroll_size": [
-      6,
+     ],
+     "texture": "textures/ui/gm/aldeao/experience_bar_result",
+     "layer": 2,
+     "clip_direction": "left",
+     "clip_pixelperfect": false,
+     "bindings": [
+      {
+       "binding_name": "#exp_possible_progress",
+       "binding_name_override": "#clip_ratio",
+       "binding_type": "global",
+       "binding_condition": "always_when_visible"
+      }
+     ],
+     "keep_ratio": false
+    }
+   },
+   {
+    "gm_atual": {
+     "type": "image",
+     "size": [
+      "100%",
       "100%"
-    ],
-    "$scroll_box_size": [
-      6,
-      "100%"
-    ],
-    "$scroll_bar_left_padding_size": [
-      1,
-      0
-    ]
-  },
-  "gm_experiencia@trade2.exp_progress_bar": {
-    "anchor_from": "top_left",
-    "anchor_to": "top_left",
-    "offset": [
-      136,
-      16
-    ],
-    "size": [
-      102,
-      5
-    ],
-    "layer": 2,
-    "controls": [
+     ],
+     "texture": "textures/ui/gm/aldeao/experience_bar_current",
+     "layer": 3,
+     "clip_direction": "left",
+     "clip_pixelperfect": false,
+     "bindings": [
       {
-        "gm_vazia": {
-          "type": "image",
-          "size": [
-            "100%",
-            "100%"
-          ],
-          "texture": "textures/ui/gm/aldeao/experience_bar_background",
-          "layer": 1
-        }
-      },
-      {
-        "gm_ganho": {
-          "type": "image",
-          "size": [
-            "100%",
-            "100%"
-          ],
-          "texture": "textures/ui/gm/aldeao/experience_bar_result",
-          "layer": 2,
-          "clip_direction": "left",
-          "clip_pixelperfect": false,
-          "bindings": [
-            {
-              "binding_name": "#exp_possible_progress",
-              "binding_name_override": "#clip_ratio",
-              "binding_type": "global",
-              "binding_condition": "always_when_visible"
-            }
-          ]
-        }
-      },
-      {
-        "gm_atual": {
-          "type": "image",
-          "size": [
-            "100%",
-            "100%"
-          ],
-          "texture": "textures/ui/gm/aldeao/experience_bar_current",
-          "layer": 3,
-          "clip_direction": "left",
-          "clip_pixelperfect": false,
-          "bindings": [
-            {
-              "binding_name": "#exp_progress",
-              "binding_name_override": "#clip_ratio",
-              "binding_type": "global",
-              "binding_condition": "always_when_visible"
-            }
-          ]
-        }
+       "binding_name": "#exp_progress",
+       "binding_name_override": "#clip_ratio",
+       "binding_type": "global",
+       "binding_condition": "always_when_visible"
       }
-    ]
-  },
-  "gm_lado_lista@common.root_panel": {
-    "anchor_from": "top_left",
-    "anchor_to": "top_left",
-    "offset": [
-      0,
+     ],
+     "keep_ratio": false
+    }
+   }
+  ]
+ },
+ "gm_lado_lista@common.root_panel": {
+  "anchor_from": "top_left",
+  "anchor_to": "top_left",
+  "offset": [
+   0,
+   0
+  ],
+  "size": [
+   104,
+   166
+  ],
+  "layer": 2,
+  "controls": [
+   {
+    "gm_rolagem@trade2.gm_rolagem": {}
+   }
+  ]
+ },
+ "gm_lado_troca@common.root_panel": {
+  "anchor_from": "top_left",
+  "anchor_to": "top_left",
+  "offset": [
+   104,
+   0
+  ],
+  "size": [
+   172,
+   166
+  ],
+  "layer": 2,
+  "controls": [
+   {
+    "gm_conteudo": {
+     "type": "panel",
+     "anchor_from": "top_left",
+     "anchor_to": "top_left",
+     "offset": [
+      -104,
       0
-    ],
-    "size": [
-      104,
-      166
-    ],
-    "layer": 2,
-    "controls": [
-      {
-        "gm_rolagem@trade2.gm_rolagem": {}
-      }
-    ]
-  },
-  "gm_lado_troca@common.root_panel": {
-    "anchor_from": "top_left",
-    "anchor_to": "top_left",
-    "offset": [
-      104,
-      0
-    ],
-    "size": [
-      172,
-      166
-    ],
-    "layer": 2,
-    "controls": [
-      {
-        "gm_conteudo": {
-          "type": "panel",
-          "anchor_from": "top_left",
-          "anchor_to": "top_left",
-          "offset": [
-            -104,
-            0
-          ],
-          "size": [
-            276,
-            166
-          ],
-          "layer": 2,
-          "controls": [
-            {
-              "gm_nome@trade2.villager_name_label": {
-                "offset": [
-                  49,
-                  5
-                ]
-              }
-            },
-            {
-              "gm_experiencia@trade2.gm_experiencia": {}
-            },
-            {
-              "gm_ingrediente_1@trade2.item_slot_holder": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "offset": [
-                  135,
-                  36
-                ],
-                "size": [
-                  18,
-                  30
-                ],
-                "$item_slot_control": "trade2.gm_ingrediente_1",
-                "$item_details_control": "trade2.gm_detalhe_1",
-                "$factory_name": "trade_details_1_factory",
-                "$factory_layer": 1
-              }
-            },
-            {
-              "gm_ingrediente_2@trade2.item_slot_holder": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "offset": [
-                  161,
-                  36
-                ],
-                "size": [
-                  18,
-                  30
-                ],
-                "$item_slot_control": "trade2.gm_ingrediente_2",
-                "$item_details_control": "trade2.gm_detalhe_2",
-                "$factory_name": "trade_details_2_factory",
-                "$factory_layer": 4
-              }
-            },
-            {
-              "gm_resultado@trade2.item_slot_holder": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "offset": [
-                  219,
-                  36
-                ],
-                "size": [
-                  18,
-                  30
-                ],
-                "$item_slot_control": "trade2.gm_resultado",
-                "$item_details_control": "trade2.gm_detalhe_3",
-                "$factory_name": "trade_enchantment_details_factory",
-                "$factory_layer": 7
-              }
-            },
-            {
-              "gm_trocar@trade2.trade_button": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "offset": [
-                  180,
-                  62
-                ],
-                "size": [
-                  48,
-                  18
-                ],
-                "$default_button_texture": "textures/ui/gm/aldeao/botao_button",
-                "$hover_button_texture": "textures/ui/gm/aldeao/botao_button_highlighted",
-                "$pressed_button_texture": "textures/ui/gm/aldeao/botao_button_highlighted",
-                "$locked_button_texture": "textures/ui/gm/aldeao/botao_button_disabled",
-                "$button_image_size": [
-                  "100%",
-                  "100%"
-                ],
-                "$border_visible": false,
-                "$default_text_color": [
-                  1,
-                  1,
-                  1
-                ],
-                "$locked_text_color": [
-                  0.75,
-                  0.75,
-                  0.75
-                ]
-              }
-            },
-            {
-              "gm_ajuda@trade2.how_to_play_button": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "offset": [
-                  247,
-                  36
-                ],
-                "size": [
-                  18,
-                  18
-                ],
-                "$default_button_texture": "textures/ui/gm/aldeao/mini_button",
-                "$hover_button_texture": "textures/ui/gm/aldeao/mini_button_highlighted",
-                "$pressed_button_texture": "textures/ui/gm/aldeao/mini_button_highlighted",
-                "$locked_button_texture": "textures/ui/gm/aldeao/mini_button_disabled",
-                "$button_image_size": [
-                  "100%",
-                  "100%"
-                ],
-                "$border_visible": false,
-                "$default_text_color": [
-                  1,
-                  1,
-                  1
-                ],
-                "$locked_text_color": [
-                  0.75,
-                  0.75,
-                  0.75
-                ]
-              }
-            },
-            {
-              "gm_rotulo_inventario@common.section_heading_label": {
-                "anchor_from": "top_left",
-                "anchor_to": "top_left",
-                "offset": [
-                  108,
-                  72
-                ],
-                "layer": 2,
-                "text": "container.inventory"
-              }
-            },
-            {
-              "gm_inventario@gm.inventario": {
-                "$gm_inventario_pos": [
-                  107,
-                  83
-                ]
-              }
-            },
-            {
-              "gm_barra@gm.barra": {
-                "$gm_barra_pos": [
-                  107,
-                  141
-                ]
-              }
-            }
-          ]
-        }
-      }
-    ]
-  },
-  "gm_quadro": {
-    "type": "panel",
-    "size": [
+     ],
+     "size": [
       276,
       166
-    ],
-    "controls": [
+     ],
+     "layer": 2,
+     "controls": [
       {
-        "common_panel@common.common_panel": {
-          "$dialog_background": "gm.fundo",
-          "$gm_fundo": "textures/ui/gm/aldeao/fundo"
-        }
-      },
-      {
-        "gm_lado_lista@trade2.gm_lado_lista": {}
-      },
-      {
-        "gm_lado_troca@trade2.gm_lado_troca": {}
-      }
-    ]
-  },
-  "screen_panel/screen_stack_panel": {
-    "ignored": true
-  },
-  "screen_panel": {
-    "modifications": [
-      {
-        "array_name": "controls",
-        "operation": "insert_front",
-        "value": [
-          {
-            "gm_quadro@trade2.gm_quadro": {
-              "layer": 1
-            }
-          }
+       "gm_nome@trade2.villager_name_label": {
+        "offset": [
+         49,
+         5
         ]
+       }
+      },
+      {
+       "gm_experiencia@trade2.gm_experiencia": {}
+      },
+      {
+       "gm_ingrediente_1@trade2.item_slot_holder": {
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         135,
+         36
+        ],
+        "size": [
+         18,
+         30
+        ],
+        "$item_slot_control": "trade2.gm_ingrediente_1",
+        "$item_details_control": "trade2.gm_detalhe_1",
+        "$factory_name": "trade_details_1_factory",
+        "$factory_layer": 1
+       }
+      },
+      {
+       "gm_ingrediente_2@trade2.item_slot_holder": {
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         161,
+         36
+        ],
+        "size": [
+         18,
+         30
+        ],
+        "$item_slot_control": "trade2.gm_ingrediente_2",
+        "$item_details_control": "trade2.gm_detalhe_2",
+        "$factory_name": "trade_details_2_factory",
+        "$factory_layer": 4
+       }
+      },
+      {
+       "gm_resultado@trade2.item_slot_holder": {
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         219,
+         36
+        ],
+        "size": [
+         18,
+         30
+        ],
+        "$item_slot_control": "trade2.gm_resultado",
+        "$item_details_control": "trade2.gm_detalhe_3",
+        "$factory_name": "trade_enchantment_details_factory",
+        "$factory_layer": 7
+       }
+      },
+      {
+       "gm_trocar@trade2.trade_button": {
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         180,
+         62
+        ],
+        "size": [
+         48,
+         18
+        ],
+        "$default_button_texture": "textures/ui/gm/aldeao/botao_button",
+        "$hover_button_texture": "textures/ui/gm/aldeao/botao_button_highlighted",
+        "$pressed_button_texture": "textures/ui/gm/aldeao/botao_button_highlighted",
+        "$locked_button_texture": "textures/ui/gm/aldeao/botao_button_disabled",
+        "$button_image_size": [
+         "100%",
+         "100%"
+        ],
+        "$border_visible": false,
+        "$default_text_color": [
+         1,
+         1,
+         1
+        ],
+        "$locked_text_color": [
+         0.75,
+         0.75,
+         0.75
+        ]
+       }
+      },
+      {
+       "gm_ajuda@trade2.how_to_play_button": {
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         247,
+         36
+        ],
+        "size": [
+         18,
+         18
+        ],
+        "$default_button_texture": "textures/ui/gm/aldeao/mini_button",
+        "$hover_button_texture": "textures/ui/gm/aldeao/mini_button_highlighted",
+        "$pressed_button_texture": "textures/ui/gm/aldeao/mini_button_highlighted",
+        "$locked_button_texture": "textures/ui/gm/aldeao/mini_button_disabled",
+        "$button_image_size": [
+         "100%",
+         "100%"
+        ],
+        "$border_visible": false,
+        "$default_text_color": [
+         1,
+         1,
+         1
+        ],
+        "$locked_text_color": [
+         0.75,
+         0.75,
+         0.75
+        ]
+       }
+      },
+      {
+       "gm_rotulo_inventario@common.section_heading_label": {
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "offset": [
+         108,
+         72
+        ],
+        "layer": 2,
+        "text": "container.inventory"
+       }
+      },
+      {
+       "gm_inventario@gm.inventario": {
+        "$gm_inventario_pos": [
+         107,
+         83
+        ]
+       }
+      },
+      {
+       "gm_barra@gm.barra": {
+        "$gm_barra_pos": [
+         107,
+         141
+        ]
+       }
       }
+     ]
+    }
+   }
+  ]
+ },
+ "gm_quadro": {
+  "type": "panel",
+  "size": [
+   276,
+   166
+  ],
+  "controls": [
+   {
+    "common_panel@common.common_panel": {
+     "$dialog_background": "gm.fundo",
+     "$gm_fundo": "textures/ui/gm/aldeao/fundo"
+    }
+   },
+   {
+    "gm_lado_lista@trade2.gm_lado_lista": {}
+   },
+   {
+    "gm_lado_troca@trade2.gm_lado_troca": {}
+   }
+  ]
+ },
+ "screen_panel/screen_stack_panel": {
+  "ignored": true
+ },
+ "screen_panel": {
+  "modifications": [
+   {
+    "array_name": "controls",
+    "operation": "insert_front",
+    "value": [
+     {
+      "gm_quadro@trade2.gm_quadro": {
+       "layer": 1
+      }
+     }
     ]
-  }
+   }
+  ]
+ }
 }
