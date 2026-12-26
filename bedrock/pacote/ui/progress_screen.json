@@ -1,24 +1,31 @@
 {
-  "namespace": "progress",
-  "overworld_loading_background": {
-    "texture": "textures/ui/gm/menu/terra"
-  },
-  "nether_loading_background": {
-    "texture": "textures/ui/gm/menu/netherrack"
-  },
-  "theend_loading_background": {
-    "texture": "textures/ui/gm/menu/pedra_do_fim"
-  },
-  "progress_loading_bars": {
-    "color": [
-      1,
-      1,
-      1,
-      1
-    ]
-  },
-  "simple_popup_dialog_base/dialog_background_hollow_3/control": {
-    "texture": "textures/ui/gm/menu/casca_escura",
-    "tiled": true
-  }
+ "namespace": "progress",
+ "overworld_loading_background": {
+  "texture": "textures/ui/gm/menu/terra"
+ },
+ "nether_loading_background": {
+  "texture": "textures/ui/gm/menu/netherrack"
+ },
+ "theend_loading_background": {
+  "texture": "textures/ui/gm/menu/pedra_do_fim"
+ },
+ "progress_loading_bars": {
+  "color": [
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ "simple_popup_dialog_base/dialog_background_hollow_3/control": {
+  "texture": "textures/ui/gm/menu/casca_escura",
+  "tiled": true,
+  "layer": -1
+ },
+ "modal_progress_panel_no_cancel": {
+  "$background_fill_alpha|default": 1.0
+ },
+ "modal_progress_panel_with_cancel": {
+  "$background_fill_alpha|default": 1.0
+ }
 }
