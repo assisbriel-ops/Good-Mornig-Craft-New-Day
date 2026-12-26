@@ -31,9 +31,12 @@ Pacote em [`bedrock/GM-bedrock.mcpack`](bedrock/GM-bedrock.mcpack) e skins em [`
 - [Tijolos, plantas, ferramentas e itens, quadros e dimensão nova](prototipos/producao-de-natal)
 - [Céu Aquarela](prototipos/ceu), para OptiFine
 - [Livros encantados com nível](prototipos/livros-encantados), do I ao V, e o [livro remendado](prototipos/livros-encantados/personagens)
-<!-- animada -->
+
+## ✨ GM Animada, variação à parte
+Em [`animada/`](animada), fora do download: 44 texturas de blocos com luzes, lâmpadas e magia em movimento, para usar por cima da GM.
 
 ## 👀 Esperando o Ilan
+- GM Animada: minérios e itens, na versão nova
 - [Ajustes de 25/12](pendentes): 12 itens, na lista "Para o Ilan ver" do [STATUS](STATUS.md)
 - Luz do mundo (OptiFine): três opções, nenhuma escolhida
 

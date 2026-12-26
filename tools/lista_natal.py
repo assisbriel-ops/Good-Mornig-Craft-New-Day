@@ -7,6 +7,7 @@ FIM = sys.argv[1] if len(sys.argv) > 1 else 'HEAD'
 PARTES = [('No download do computador (1.21.1)', ['assets/']),
           ('Das versões seguintes do Java, em `proximas/`', ['proximas/']),
           ('No telefone (Bedrock)', ['bedrock/pacote/']),
+          ('GM Animada (variação à parte)', ['animada/']),
           ('Protótipos', ['prototipos/']),
           ('Guardados para o Ilan ver', ['pendentes/'])]
 TIPOS = ('.png', '.tga', '.gif', '.json', '.properties', '.mcmeta')

@@ -1190,6 +1190,20 @@ Gerada por `tools/lista_natal.py`: tudo o que entrou ou mudou no repositório de
 
 </details>
 
+## GM Animada (variação à parte): 90 arquivos
+
+<details><summary><code>animada</code> (2)</summary>
+
+`pack.mcmeta`, `pack.png`
+
+</details>
+
+<details><summary><code>animada/assets/minecraft/textures/block</code> (88)</summary>
+
+`beacon.png`, `beacon.png.mcmeta`, `copper_bulb_lit.png`, `copper_bulb_lit.png.mcmeta`, `copper_bulb_lit_powered.png`, `copper_bulb_lit_powered.png.mcmeta`, `cornflower.png`, `cornflower.png.mcmeta`, `enchanting_table_side.png`, `enchanting_table_side.png.mcmeta`, `enchanting_table_top.png`, `enchanting_table_top.png.mcmeta`, `end_portal_frame_eye.png`, `end_portal_frame_eye.png.mcmeta`, `end_rod.png`, `end_rod.png.mcmeta`, `exposed_copper_bulb_lit.png`, `exposed_copper_bulb_lit.png.mcmeta`, `exposed_copper_bulb_lit_powered.png`, `exposed_copper_bulb_lit_powered.png.mcmeta`, `glowstone.png`, `glowstone.png.mcmeta`, `jack_o_lantern.png`, `jack_o_lantern.png.mcmeta`, `ochre_froglight_side.png`, `ochre_froglight_side.png.mcmeta`, `ochre_froglight_top.png`, `ochre_froglight_top.png.mcmeta`, `oxidized_copper_bulb_lit.png`, `oxidized_copper_bulb_lit.png.mcmeta`, `oxidized_copper_bulb_lit_powered.png`, `oxidized_copper_bulb_lit_powered.png.mcmeta`, `pearlescent_froglight_side.png`, `pearlescent_froglight_side.png.mcmeta`, `pearlescent_froglight_top.png`, `pearlescent_froglight_top.png.mcmeta`, `redstone_lamp_on.png`, `redstone_lamp_on.png.mcmeta`, `respawn_anchor_side1.png`, `respawn_anchor_side1.png.mcmeta`, `respawn_anchor_side2.png`, `respawn_anchor_side2.png.mcmeta`, `respawn_anchor_side3.png`, `respawn_anchor_side3.png.mcmeta`, `respawn_anchor_side4.png`, `respawn_anchor_side4.png.mcmeta`, `shroomlight.png`, `shroomlight.png.mcmeta`, `trial_spawner_side_active.png`, `trial_spawner_side_active.png.mcmeta`, `trial_spawner_side_active_ominous.png`, `trial_spawner_side_active_ominous.png.mcmeta`, `trial_spawner_top_active.png`, `trial_spawner_top_active.png.mcmeta`, `trial_spawner_top_active_ominous.png`, `trial_spawner_top_active_ominous.png.mcmeta`, `vault_front_on.png`, `vault_front_on.png.mcmeta`, `vault_front_on_ominous.png`, `vault_front_on_ominous.png.mcmeta`, `vault_side_on.png`, `vault_side_on.png.mcmeta`, `vault_side_on_ominous.png`, `vault_side_on_ominous.png.mcmeta`, `verdant_froglight_side.png`, `verdant_froglight_side.png.mcmeta`, `verdant_froglight_top.png`, `verdant_froglight_top.png.mcmeta`, `waxed_copper_bulb_lit.png`, `waxed_copper_bulb_lit.png.mcmeta`, `waxed_copper_bulb_lit_powered.png`, `waxed_copper_bulb_lit_powered.png.mcmeta`, `waxed_exposed_copper_bulb_lit.png`, `waxed_exposed_copper_bulb_lit.png.mcmeta`, `waxed_exposed_copper_bulb_lit_powered.png`, `waxed_exposed_copper_bulb_lit_powered.png.mcmeta`, `waxed_oxidized_copper_bulb_lit.png`, `waxed_oxidized_copper_bulb_lit.png.mcmeta`, `waxed_oxidized_copper_bulb_lit_powered.png`, `waxed_oxidized_copper_bulb_lit_powered.png.mcmeta`, `waxed_weathered_copper_bulb_lit.png`, `waxed_weathered_copper_bulb_lit.png.mcmeta`, `waxed_weathered_copper_bulb_lit_powered.png`, `waxed_weathered_copper_bulb_lit_powered.png.mcmeta`, `weathered_copper_bulb_lit.png`, `weathered_copper_bulb_lit.png.mcmeta`, `weathered_copper_bulb_lit_powered.png`, `weathered_copper_bulb_lit_powered.png.mcmeta`
+
+</details>
+
 ## Protótipos: 417 arquivos
 
 <details><summary><code>prototipos/ceu/aquarela</code> (6)</summary>

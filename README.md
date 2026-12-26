@@ -16,6 +16,7 @@ Tudo o que foi feito a partir de 25/12/2026 está sinalizado em **[PRODUCAO-DE-N
 | `assets/` | a textura oficial, a que vai no download |
 | `proximas/` | peças de versões do Minecraft depois da 1.21.1 |
 | `bedrock/` | a versão para telefone |
+| `animada/` | GM Animada, uma variação com mais movimento, fora do download |
 | `prototipos/` | ideias guardadas, fora do download |
 | `pendentes/` | ajustes prontos, esperando aprovação |
 | `alternativos/` | versões antigas que foram trocadas |
