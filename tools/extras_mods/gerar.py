@@ -68,7 +68,10 @@ def toquinha(c):
     return tinta(media(caminho(f'block/{c}_wool')), [claro] * 3)
 def portal(): t = cor('9063B5'); return t * 255 / t.max()   # roxo claro do portal do Nether GM
 def micelio(): return media(caminho('block/mycelium_top'))
-def abertura(): return np.median(abrir(caminho('block/red_wool'))[..., :3].reshape(-1, 3), 0)   # fundo da tela da Mojang: vermelho do meio da la vermelha
+def abertura():   # fundo da tela da Mojang: o vermelho original, so com a matiz do corante vermelho GM (L e C mantidos)
+    o, c = cor('EF323D'), abrir(caminho('item/red_dye')); L, C, H = lch(c)
+    L0, C0, _ = lch(np.array([[[*o, 255]]], float)); q = opaco(c) & (C > .15); h = np.radians(np.median(H[q]))
+    return rgb(np.stack([L0, C0 * np.cos(h), C0 * np.sin(h)], -1))[0, 0]
 CAULE = cor('E0C71C')                                        # a cor do caule maduro, em todas as idades
 
 def grade(cores):
