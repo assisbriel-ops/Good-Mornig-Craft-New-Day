@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 26/12: **pata branca** de volta como galinha comum, na 26.1 e no telefone (0.11.12); tinha virado cópia do pato verde. Aprovado; falta ver no jogo.
 - 26/12: **livros encantados com desenho próprio**, coleção completa: 43, um por encantamento, sem mod (1.21.5 em diante), em `proximas/1.21.5/`. Julgamento tem 2 caveiras, a primeira em `alternativos/`. Lista em `docs/decisoes/itens.md`. Aprovado; falta ver no jogo.
 - 26/12: **tela de abertura da Mojang** na matiz do nosso vermelho (corante vermelho), com o brilho e a saturação originais, a pedido do Ilan. Só aparece com OptiFine ou Puzzle; falta ver no jogo.
 - 25/12: **revisão dos mobs**, aprovada: sela do camelo com apoio de ferro, camelo ressecado de múmia, lã na cabeça do cordeirinho, abertura da concha do náutilo, parte de trás do devastador e filhote do farejador com 4 patas. Antigos em `alternativos/`. Falta ver no jogo.
