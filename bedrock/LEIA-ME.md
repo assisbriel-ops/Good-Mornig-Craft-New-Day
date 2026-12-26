@@ -85,3 +85,4 @@ Depois de `refino/montar.py`, nesta ordem, cada um com `PACOTE ORIGINAIS` (podem
 - `refino/telefone.py`: sem o risco nos painéis (imagem esticada pede `"keep_ratio": false`), telas acima do escurecido do mundo, barra de rolagem fina, cortador de pedra e suporte de poções sem a sombra de canto;
 - `refino/abas.py`: a aba é só a pedra lisa; o círculo é uma imagem à parte, de tamanho fixo, sempre redondo;
 - `refino/polimento.py`: títulos em marrom escuro, sinalizador redesenhado, ejetor, funil, fabricador e ferraria mais claros.
+- `refino/menu.py PACOTE CAMAS_DO_JAVA` (0.11.18): miolo dos painéis cheio (o cenário não aparece mais na tela de carregando), botões do menu sem contorno preto e ícones das camas em pé. A moldura do Marketplace vem na imagem da loja.
