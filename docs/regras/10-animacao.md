@@ -26,3 +26,12 @@ Consultar ao **criar ou revisar qualquer textura animada** (`.png.mcmeta`). Ferr
 - Kelp / kelp_plant: onda subindo, A 1,5 px, 20 quadros, frametime 4.
 - Seagrass: A 2 px, 20 quadros, frametime 3.
 - Tall seagrass (top+bottom como 32 linhas): A 3 px, 20 quadros, frametime 3.
+
+## 4. Estilo GM de animação de luz e magia (aprovado em 26/12, pasta `animada/`)
+- **Conceito antes do movimento.** Lâmpada falha, fungo respira, espiral conduz, olho olha. Sem motivo, fica parada.
+- **Luz nasce do centro.** O pulso cresce do miolo e recolhe; o miolo não passeia.
+- **Cor lisa.** A cor de cada pixel muda aos poucos, quadro a quadro (OKLab), entre tons da textura. Nunca saltar para o tom mais próximo da rampa: é isso que granula. O grão do desenho não se mexe.
+- **Sem fusão:** nunca `"interpolate": true`, nem para brilho (vale sobre a seção 1).
+- **Um gesto por peça.** Só a parte que tem motivo se mexe.
+- **Calma e raridade.** Respiro de 4 a 5 s; defeito ou surpresa é curto e raro (ciclo de 20 s).
+- **Faísca é de minério e gema.** Planta e líquen não brilham como minério.
