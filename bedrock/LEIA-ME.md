@@ -86,3 +86,6 @@ Depois de `refino/montar.py`, nesta ordem, cada um com `PACOTE ORIGINAIS` (podem
 - `refino/abas.py`: a aba é só a pedra lisa; o círculo é uma imagem à parte, de tamanho fixo, sempre redondo;
 - `refino/polimento.py`: títulos em marrom escuro, sinalizador redesenhado, ejetor, funil, fabricador e ferraria mais claros.
 - `refino/menu.py PACOTE CAMAS_DO_JAVA` (0.11.18): miolo dos painéis cheio (o cenário não aparece mais na tela de carregando), botões do menu sem contorno preto e ícones das camas em pé. A moldura do Marketplace vem na imagem da loja.
+
+## Partículas (0.11.19, 26/12)
+`geradores/particulas/montar.py PACOTE ORIGINAIS REPO` roda por último, depois de `itens/`, `natal/` e `vibrant/`, e pode repetir. Os `particles/*.json` são cópias do original em que só o desenho muda: se o jogo atualizar uma partícula, rodar de novo com os originais novos. Prévias em `previas/particulas.png` (a 17 foi trocada pela opção 1 de `previas/particulas-fogo.png`).

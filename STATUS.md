@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 26/12: Bedrock 0.11.19: **partículas do telefone** iguais às aprovadas no Java (poção = bolha que estoura, crítico, redstone, portal, pingos e outras) e o bicho pegando fogo com a chama da nossa fogueira. Antigas em `alternativos/bedrock/`. Aprovado; falta ver no jogo.
 - 26/12: **GM Animada**, variação à parte em `animada/` (fora do download): luzes, lâmpadas com mau contato, blocos mágicos, abóbora, vara do End e centáurea que gira. Estilo em `docs/regras/10-animacao.md`. Aprovado; falta ver no jogo. Minérios e itens passam pelo mesmo estilo; plantas ficam para depois.
 - 26/12: **pata branca** de volta como galinha comum, na 26.1 e no telefone (0.11.12); tinha virado cópia do pato verde. Aprovado; falta ver no jogo.
 - 26/12: **céu Aquarela** em `prototipos/ceu/` (fora do download): amanhecer, dia, tarde, noite e estrelas em espiral, para OptiFine ou mod de céu. Falta ver no jogo e decidir se entra.
