@@ -24,7 +24,8 @@ Pacote em [`bedrock/GM-bedrock.mcpack`](bedrock/GM-bedrock.mcpack) e skins em [`
 - Interface refinada: mira, painéis, abinhas e telas mais claras
 - Mobs revistos, shulker com a abertura mais alta e golem de cobre lâmpada
 - Ícone da cama em 16x16
-<!-- telefone-novo -->
+- Tela de carregando e menu inicial refeitos
+- Partículas iguais às do computador, com a fogueira no bicho queimando
 
 ## 🎨 Protótipos, fora do download
 - [Tijolos, plantas, ferramentas e itens, quadros e dimensão nova](prototipos/producao-de-natal)

@@ -804,7 +804,7 @@ Gerada por `tools/lista_natal.py`: tudo o que entrou ou mudou no repositório de
 
 </details>
 
-## No telefone (Bedrock): 1528 arquivos
+## No telefone (Bedrock): 1603 arquivos
 
 <details><summary><code>bedrock/pacote</code> (2)</summary>
 
@@ -827,6 +827,18 @@ Gerada por `tools/lista_natal.py`: tudo o que entrou ou mudou no repositório de
 <details><summary><code>bedrock/pacote/models/entity</code> (18)</summary>
 
 `chicken.cold.geo.json`, `chicken.geo.json`, `cow.cold.geo.json`, `cow.v2.geo.json`, `cow.warm.geo.json`, `evoker.geo.json`, `iron_golem.geo.json`, `mooshroom.v2.geo.json`, `pillager.geo.json`, `ravager.geo.json`, `shulker.geo.json`, `slime.geo.json`, `slime_armor.geo.json`, `sniffer.geo.json`, `villager_v2.geo.json`, `vindicator.geo.json`, `witch.geo.json`, `zombie_villager_v2.geo.json`
+
+</details>
+
+<details><summary><code>bedrock/pacote/particles</code> (64)</summary>
+
+`basic_crit.json`, `basic_portal.json`, `critical_hit.json`, `crop_growth.json`, `crop_growth_area.json`, `dragon_breath_fire.json`, `dragon_breath_lingering.json`, `dragon_breath_trail.json`, `dripstone_lava_drip.json`, `dripstone_water_drip.json`, `dust_plume.json`, `electric_spark.json`, `end_chest.json`, `evocation_fang.json`, `explosion_cauldron.json`, `explosion_death.json`, `explosion_egg_destroy.json`, `explosion_eyeofender_death.json`, `explosion_labtable_fire.json`, `explosion_level.json`, `explosion_manual.json`, `falling_dust.json`, `falling_dust_concrete_powder.json`, `falling_dust_dragon_egg.json`, `falling_dust_gravel.json`, `falling_dust_red_sand.json`, `falling_dust_sand.json`, `falling_dust_scaffolding.json`, `falling_dust_top_snow.json`, `glow.json`, `honey_drip.json`, `ink.json`, `knockback_roar.json`, `lab_table_heatblock_dust.json`, `lava_drip.json`, `llama_spit.json`, `magic_critical_hit.json`, `mob_block_spawn.json`, `mob_portal.json`, `mycelium_dust.json`, `nectar_drip.json`, `obsidian_glow_dust.json`, `obsidian_tear.json`, `phantom_trail.json`, `portal_directional.json`, `portal_east_west.json`, `portal_north_south.json`, `portal_reverse.json`, `rain_splash.json`, `redstone_ore_dust.json`, `redstone_repeater_dust.json`, `redstone_torch_dust.json`, `redstone_wire_dust.json`, `sculk_sensor_redstone_particle.json`, `silverfish_grief.json`, `snowflake.json`, `spore_blossom_ambient_block_actor.json`, `spore_blossom_shower.json`, `totem.json`, `totem_manual.json`, `villager_happy.json`, `water_drip.json`, `water_wake.json`, `wax.json`
+
+</details>
+
+<details><summary><code>bedrock/pacote/textures</code> (2)</summary>
+
+`flame_atlas.png` (refeito), `flame_atlas_mers.tga` (refeito)
 
 </details>
 
@@ -1028,9 +1040,9 @@ Gerada por `tools/lista_natal.py`: tudo o que entrou ou mudou no repositório de
 
 </details>
 
-<details><summary><code>bedrock/pacote/textures/particle</code> (4)</summary>
+<details><summary><code>bedrock/pacote/textures/particle</code> (5)</summary>
 
-`particles.png` (refeito), `particles_mers.tga` (refeito), `shelf_mushroom_particle.png` (refeito), `shelf_mushroom_particle_mers.tga` (refeito)
+`gm_particulas.png`, `particles.png` (refeito), `particles_mers.tga` (refeito), `shelf_mushroom_particle.png` (refeito), `shelf_mushroom_particle_mers.tga` (refeito)
 
 </details>
 
@@ -1094,9 +1106,9 @@ Gerada por `tools/lista_natal.py`: tudo o que entrou ou mudou no repositório de
 
 </details>
 
-<details><summary><code>bedrock/pacote/textures/ui/gm/celular</code> (26)</summary>
+<details><summary><code>bedrock/pacote/textures/ui/gm/celular</code> (28)</summary>
 
-`caixa.png` (refeito), `chao_chapa.png` (refeito), `chao_fim.png` (refeito), `chao_fios.png` (refeito), `chao_madeira.png` (refeito), `chao_pagina.png` (refeito), `chao_papel.png` (refeito), `degrade.png` (refeito), `ejetor.png` (refeito), `enchantment_slot.png` (refeito), `enchantment_slot_disabled.png` (refeito), `enchantment_slot_highlighted.png` (refeito), `faixa.json`, `faixa.png`, `foto_jogador.png` (refeito), `foto_montaria.png` (refeito), `funil.png` (refeito), `garrafa.png` (refeito), `linha.png` (refeito), `linha_off.png` (refeito), `linha_on.png` (refeito), `livro_sombra.png` (refeito), `lugar_escuro.png` (refeito), `lugar_furo.png` (refeito), `martelo.png` (refeito), `seta_clara.png` (refeito)
+`caixa.png` (refeito), `chao_chapa.png` (refeito), `chao_fim.png` (refeito), `chao_fios.png` (refeito), `chao_madeira.png` (refeito), `chao_pagina.png` (refeito), `chao_papel.png` (refeito), `degrade.png` (refeito), `ejetor.png` (refeito), `enchantment_slot.png` (refeito), `enchantment_slot_disabled.png` (refeito), `enchantment_slot_highlighted.png` (refeito), `faixa.json`, `faixa.png`, `foto_jogador.png` (refeito), `foto_montaria.png` (refeito), `funil.png` (refeito), `garrafa.png` (refeito), `linha.png` (refeito), `linha_off.png` (refeito), `linha_on.png` (refeito), `livro_sombra.png` (refeito), `lugar_escuro.png` (refeito), `lugar_furo.png` (refeito), `martelo.png` (refeito), `sem_contorno.json`, `sem_contorno.png`, `seta_clara.png` (refeito)
 
 </details>
 
@@ -1136,6 +1148,12 @@ Gerada por `tools/lista_natal.py`: tudo o que entrou ou mudou no repositório de
 
 </details>
 
+<details><summary><code>bedrock/pacote/textures/ui/gm/menu</code> (1)</summary>
+
+`casca_escura.png` (refeito)
+
+</details>
+
 <details><summary><code>bedrock/pacote/textures/ui/gm/rebolo</code> (1)</summary>
 
 `erro.png` (refeito)
@@ -1166,9 +1184,9 @@ Gerada por `tools/lista_natal.py`: tudo o que entrou ou mudou no repositório de
 
 </details>
 
-<details><summary><code>bedrock/pacote/ui</code> (21)</summary>
+<details><summary><code>bedrock/pacote/ui</code> (26)</summary>
 
-`_global_variables.json`, `anvil_screen.json` (refeito), `beacon_screen.json` (refeito), `beacon_screen_pocket.json` (refeito), `brewing_stand_screen.json` (refeito), `brewing_stand_screen_pocket.json` (refeito), `cartography_screen_pocket.json` (refeito), `crafter_screen_pocket.json` (refeito), `enchanting_screen.json` (refeito), `furnace_screen_pocket.json` (refeito), `grindstone_screen.json` (refeito), `horse_screen.json` (refeito), `horse_screen_pocket.json` (refeito), `inventory_screen_pocket.json` (refeito), `loom_screen_pocket.json` (refeito), `pocket_containers.json` (refeito), `smithing_table_2_screen_pocket.json` (refeito), `stonecutter_screen_pocket.json` (refeito), `trade_2_screen.json` (refeito), `trade_2_screen_pocket.json` (refeito), `ui_template_tabs.json` (refeito)
+`_global_variables.json`, `anvil_screen.json` (refeito), `beacon_screen.json` (refeito), `beacon_screen_pocket.json` (refeito), `brewing_stand_screen.json` (refeito), `brewing_stand_screen_pocket.json` (refeito), `cartography_screen_pocket.json` (refeito), `crafter_screen_pocket.json` (refeito), `enchanting_screen.json` (refeito), `furnace_screen_pocket.json` (refeito), `grindstone_screen.json` (refeito), `horse_screen.json` (refeito), `horse_screen_pocket.json` (refeito), `inventory_screen_pocket.json` (refeito), `loom_screen_pocket.json` (refeito), `pocket_containers.json` (refeito), `progress_screen.json` (refeito), `smithing_table_2_screen_pocket.json` (refeito), `start_screen.json`, `stonecutter_screen_pocket.json` (refeito), `trade_2_screen.json` (refeito), `trade_2_screen_pocket.json` (refeito), `ui_common.json` (refeito), `ui_template_buttons.json` (refeito), `ui_template_dialogs.json` (refeito), `ui_template_tabs.json` (refeito)
 
 </details>
 
