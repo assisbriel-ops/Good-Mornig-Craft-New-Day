@@ -155,10 +155,12 @@ def cena(grade, tex, escala=4, ceu=(150, 190, 230)):
     return im.resize((im.width * escala, im.height * escala), Image.NEAREST)
 
 def slots(itens, escala=4):
-    """Itens no slot de inventario, lado a lado."""
-    s = 18; im = Image.new('RGBA', (len(itens) * s + 2, s + 2), (139, 139, 139, 255)); d = ImageDraw.Draw(im)
+    """Itens nos lugares do inventario GM (gui/container/generic_54), ate 9 por fileira e 6 fileiras. None = lugar vazio."""
+    fundo = Image.open(caminho('gui/container/generic_54')).convert('RGBA')
+    n = min(len(itens), 9); fil = (len(itens) + 8) // 9
+    im = fundo.crop((4, 14, 11 + n * 18, 18 + fil * 18))
     for i, a in enumerate(itens):
-        d.rectangle([i*s+1, 1, i*s+s, s], outline=(55, 55, 55)); t = _img(a); im.paste(t, (i*s+2, 2), t)
+        if a is not None: t = _img(a); im.alpha_composite(t.crop((0, 0, 16, 16)), (4 + i % 9 * 18, 4 + i // 9 * 18))
     return im.resize((im.width * escala, im.height * escala), Image.NEAREST)
 
 def prancha_revisao(atual, opcoes, nomes=None, extra=None, escala=10, fundo=(90, 110, 80)):

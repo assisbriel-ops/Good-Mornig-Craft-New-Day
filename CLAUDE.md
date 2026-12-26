@@ -27,6 +27,7 @@ Este arquivo é o único que se lê sempre. **Todo o resto é consulta sob deman
 - Português, curto e objetivo. Diferenças em **porcentagem** (claridade e saturação); matiz pelo nome da cor.
 - **Até 3 opções**, diferentes no que foi pedido, numeradas a partir de 1 a cada entrega (dois eixos: 1.1, 1.2). A atual sempre ao lado, marcada "atual".
 - Durante as rodadas, só **uma prancha** de visualização (`prancha_revisao`, com cena ou slots). Olhar uma vez antes de enviar; problema pequeno → enviar e avisar.
+- **Item se mostra no fundo do inventário GM**, nunca no do Vanilla (`slots` do `gm_tools` já usa o nosso).
 - Opção aprovada vale como foi mostrada. Ajuste mexe **só no que foi pedido**. Não "corrigir" sem perguntar.
 - **Nenhuma cor sai do nada:** toda cor vem de pixels da GM, e a fonte é dita junto.
 - Pedido ambíguo: perguntar em uma linha.
