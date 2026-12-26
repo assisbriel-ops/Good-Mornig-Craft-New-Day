@@ -3,6 +3,7 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 26/12: **céu Aquarela** em `prototipos/ceu/` (fora do download): amanhecer, dia, tarde, noite e estrelas em espiral, para OptiFine ou mod de céu. Falta ver no jogo e decidir se entra.
 - 26/12: **livros encantados com desenho próprio**, coleção completa: 43, um por encantamento, sem mod (1.21.5 em diante), em `proximas/1.21.5/`. Julgamento tem 2 caveiras, a primeira em `alternativos/`. Lista em `docs/decisoes/itens.md`. Aprovado; falta ver no jogo.
 - 26/12: **tela de abertura da Mojang** na matiz do nosso vermelho (corante vermelho), com o brilho e a saturação originais, a pedido do Ilan. Só aparece com OptiFine ou Puzzle; falta ver no jogo.
 - 25/12: **revisão dos mobs**, aprovada: sela do camelo com apoio de ferro, camelo ressecado de múmia, lã na cabeça do cordeirinho, abertura da concha do náutilo, parte de trás do devastador e filhote do farejador com 4 patas. Antigos em `alternativos/`. Falta ver no jogo.
