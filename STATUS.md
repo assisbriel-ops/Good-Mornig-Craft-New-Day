@@ -3,6 +3,8 @@
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
 ## ✅ Feito
+- 25/12: **revisão dos mobs**, aprovada: sela do camelo com apoio de ferro, camelo ressecado de múmia, lã na cabeça do cordeirinho, abertura da concha do náutilo, parte de trás do devastador e filhote do farejador com 4 patas. Antigos em `alternativos/`. Falta ver no jogo.
+- 25/12: Bedrock 0.11.4: os mesmos mobs, golem de cobre lâmpada, baú do burro, da mula e da lhama virado para fora e peças vazias que apareciam pretas. **Em revisão:** shulker com a abertura 3 pixels acima (só no telefone; antigo em `alternativos/bedrock/`).
 - 25/12: **extras para OptiFine e Polytone** no mesmo pacote (sem mod, o jogo ignora): água turquesa da GM original em cada bioma, grama do cerejeiral, pântano, mangue e terras áridas, ovelhas na cor das lãs, vitória-régia, caule novo, gota, portal, micélio e toquinha (só OptiFine). Regras em `docs/extras-mods.md`. Aprovado; falta ver no jogo, sobretudo a água (opções 2 e 3 no gerador: `meio`, `gelo`).
 - 25/12: as quatro skins que faltavam, braço largo e fino: Jardineiro (Sunny), Músico (Efe), Ceramista (Makena) e Astrônoma (Noor). Skins padrão completas. Aprovado; falta ver no jogo.
 - 25/12: skins padrão novas, braço largo e fino: ruivo de flanela (Ari), moreno de jaqueta jeans (Zuri), ruiva meio gótica (Alex) e loira de rosa com flor no cabelo (Kai). Aprovado; falta ver no jogo.

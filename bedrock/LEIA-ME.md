@@ -76,3 +76,6 @@ Primeiro teste no jogo, no celular do Ilan. `refino/montar.py PACOTE ORIGINAIS` 
 - botões, campos e barras que esticam ficaram lisos no sentido em que esticam, com o canto inteiro;
 - papel, chapa, pedra do fim, madeira e fios refeitos sem marcas de espaço nem emendas;
 - caixa marrom que sobrava atrás do inventário em cinco telas foi retirada.
+
+## Ajustes dos mobs (`geradores/ajustes-mobs/`)
+`montar.py <pacote> <bedrock-samples/resource_pack>` roda por último, depois do vibrant, e **uma vez só** por pacote novo: tira do modelo as peças que a GM deixou vazias, vira os baús de burro, mula e lhama para fora, põe o golem de cobre lâmpada e sobe a abertura do shulker (em revisão). O `pacote/` do repositório já passou por ele. O camelo, o camelo ressecado, o cordeirinho, o náutilo, o devastador e o filhote do farejador vêm dos aprovados do Java.
