@@ -1,5 +1,7 @@
 # Livros encantados com nível (protótipo, 26/12)
 
+🎄 Produção de natal ([resumo](../../PRODUCAO-DE-NATAL.md)).
+
 43 livros, 128 ícones: um por encantamento e por nível. Fora do download. Prévia em `previa.png`. Falta ver no jogo.
 
 - **Capa amadurece:** clara e desbotada no nível I, funda e viva no nível máximo de cada livro.

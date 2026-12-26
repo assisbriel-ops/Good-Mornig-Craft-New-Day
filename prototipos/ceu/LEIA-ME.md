@@ -1,5 +1,7 @@
 # Céu (protótipo, fora do download)
 
+🎄 Produção de natal ([resumo](../../PRODUCAO-DE-NATAL.md)).
+
 Aprovado em 26/12: **Aquarela**. Só funciona com OptiFine ou outro mod de céu compatível.
 
 - `aquarela/amanhecer`, `dia`, `tarde`, `noite`: o céu parado, 768x512 (6 faces no formato do OptiFine).

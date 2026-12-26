@@ -2,6 +2,8 @@
 
 **Baixar a versão mais nova:** aba *Releases* → "Versão mais nova" → GoodMorningCraft-NewDay-1.21.1.zip
 
+**🎄 Produção de natal (desde 25/12):** resumo em [`PRODUCAO-DE-NATAL.md`](PRODUCAO-DE-NATAL.md).
+
 ## ✅ Feito
 - 26/12: **pata branca** de volta como galinha comum, na 26.1 e no telefone (0.11.12); tinha virado cópia do pato verde. Aprovado; falta ver no jogo.
 - 26/12: **céu Aquarela** em `prototipos/ceu/` (fora do download): amanhecer, dia, tarde, noite e estrelas em espiral, para OptiFine ou mod de céu. Falta ver no jogo e decidir se entra.
