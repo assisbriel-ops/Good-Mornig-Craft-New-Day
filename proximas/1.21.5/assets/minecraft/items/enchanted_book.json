@@ -513,6 +513,224 @@
           "type": "minecraft:model",
           "model": "minecraft:item/enchanted_book/piercing"
         }
+      },
+      {
+        "when": [
+          {
+            "minecraft:quick_charge": 1
+          },
+          {
+            "minecraft:quick_charge": 2
+          },
+          {
+            "minecraft:quick_charge": 3
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/quick_charge"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:impaling": 1
+          },
+          {
+            "minecraft:impaling": 2
+          },
+          {
+            "minecraft:impaling": 3
+          },
+          {
+            "minecraft:impaling": 4
+          },
+          {
+            "minecraft:impaling": 5
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/impaling"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:loyalty": 1
+          },
+          {
+            "minecraft:loyalty": 2
+          },
+          {
+            "minecraft:loyalty": 3
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/loyalty"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:riptide": 1
+          },
+          {
+            "minecraft:riptide": 2
+          },
+          {
+            "minecraft:riptide": 3
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/riptide"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:channeling": 1
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/channeling"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:luck_of_the_sea": 1
+          },
+          {
+            "minecraft:luck_of_the_sea": 2
+          },
+          {
+            "minecraft:luck_of_the_sea": 3
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/luck_of_the_sea"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:lure": 1
+          },
+          {
+            "minecraft:lure": 2
+          },
+          {
+            "minecraft:lure": 3
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/lure"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:density": 1
+          },
+          {
+            "minecraft:density": 2
+          },
+          {
+            "minecraft:density": 3
+          },
+          {
+            "minecraft:density": 4
+          },
+          {
+            "minecraft:density": 5
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/density"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:breach": 1
+          },
+          {
+            "minecraft:breach": 2
+          },
+          {
+            "minecraft:breach": 3
+          },
+          {
+            "minecraft:breach": 4
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/breach"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:wind_burst": 1
+          },
+          {
+            "minecraft:wind_burst": 2
+          },
+          {
+            "minecraft:wind_burst": 3
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/wind_burst"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:lunge": 1
+          },
+          {
+            "minecraft:lunge": 2
+          },
+          {
+            "minecraft:lunge": 3
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/lunge"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:binding_curse": 1
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/binding_curse"
+        }
+      },
+      {
+        "when": [
+          {
+            "minecraft:vanishing_curse": 1
+          }
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/enchanted_book/vanishing_curse"
+        }
       }
     ],
     "fallback": {

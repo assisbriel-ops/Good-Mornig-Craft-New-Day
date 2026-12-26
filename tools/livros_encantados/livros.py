@@ -26,7 +26,9 @@ CORES = {
     '4': '#93BDDC', '5': '#A8DBFE', '6': '#346EBB', 'b': '#6CA0E0',                  # bolha e la azul-clara
     '7': '#63C1D6', '8': '#93DBEC', '9': '#DFFFFF',                                  # diamante
     'T': '#3F3F3F', 'a': '#B79ECF',                                                  # la cinza e fogo das almas
-    't': '#5D5D5D',
+    't': '#5D5D5D', 'K': '#1B1B1B',                                                  # la cinza e la preta
+    'C': '#D57A36', 'O': '#99521E',                                                  # la laranja
+    'J': '#C27745', 'j': '#E3C2AD',                                                  # cachorro caramelo
 }
 
 # id: (nivel maximo, la da capa, claridade, croma, desenho, canto do desenho)
@@ -61,6 +63,19 @@ LIVROS = {
     'infinity': (1, 'purple', -.03, .85, [".YY.YY.", "Y..Y..Y", "y..y..y", ".yy.yy."], (3, 5)),
     'multishot': (1, 'cyan', -.05, .80, ["...w...", "..vwv..", "w..N..w", "wv.N.vw", "N..N..N", "N..N..N", "N..N..N", "p.pNp.p", "p..p..p"], (3, 3)),
     'piercing': (4, 'light_blue', -.04, .85, ["...n22.", "...n2..", ".RRnRR.", ".wRRRr.", "pNNNNNk", ".RRRRr.", ".RRRrr.", "..R.r.."], (3, 3)),
+    'quick_charge': (3, 'red', -.05, .85, ["..ooo..", "...o..o", ".yyyyy.", "yppkppy", "yppkppy", "yppkkky", "ypppppy", ".yyyyy."], (3, 3)),
+    'impaling': (5, 'cyan', -.05, .80, ["w..w..w", "w..w..w", "v..v..v", ".vvvvv.", "...N...", ".CCNC.C", "CTCCCCC", ".CCNC.C", "...N..."], (3, 3)),
+    'loyalty': (3, 'green', -.03, .85, ["O.....O", "OJJJJJO", "OJJJJJO", "OhJJJhO", ".JjjjJ.", ".jjhjj.", ".jjjjj.", "..jRj.."], (3, 3)),
+    'riptide': (3, 'blue', -.03, .85, ["..ppp...", ".p555p..", "p55..5p.", "p5.p..p.", "p5..pp..", "555.....", "55555.55", "44555554"], (3, 3)),
+    'channeling': (1, 'gray', -.03, .85, ["...YYY.", "..YYY..", ".YYY...", ".yyyyy.", "...yy..", "..yy...", "..y....", ".y....."], (3, 3)),
+    'luck_of_the_sea': (3, 'light_blue', -.04, .85, [".22.22.", "2221222", "2221222", ".11311.", "2221222", "2221222", ".22322.", "....33."], (3, 3)),
+    'lure': (3, 'lime', -.05, .85, ["...h...", "..RRR..", ".RwRRR.", "RRRRRRr", "kkkkkkk", "pppppPP", ".pppPP.", "..pPP..", "...v...", "..vv..."], (3, 3)),
+    'density': (5, 'cyan', -.05, .80, ["...d.d.d", "....sss.", "...swwsd", "...swssd", "...dssd.", "..Nd.d.d", ".nN.....", "nN......"], (3, 3)),
+    'breach': (4, 'brown', -.02, .80, ["pppr....", "ppp.rpPP", "ppprrpPP", "rrr.rrrr", "ppprrrrr", "ppp.rpPP", ".pprrpPP", "..p.rPP.", "....rP.."], (3, 3)),
+    'wind_burst': (3, 'light_blue', -.05, .85, ["...pp..", "..p..p.", ".....p.", "pppppP.", ".......", "PPPPPPp", "......p", "....pP."], (3, 3)),
+    'lunge': (3, 'yellow', -.05, .85, ["p....www", "..p..wwv", "p...Nwwv", "...N.vv.", "..N.....", ".N...p..", "N...p...", "...p...."], (3, 3)),
+    'binding_curse': (1, 'red', -.10, .85, ["..vvv..", ".v...d.", ".v...d.", "yyyyyyy", "yYykyyo", "yyykyyo", "yyyyyyo", "ooooooo"], (3, 3)),
+    'vanishing_curse': (1, 'red', -.10, .85, ["p..p..p", "...Y...", ".Y...Y.", "KKKKKKK", ".KTKKK.", ".RRRRR.", ".KTKKK.", ".KTKKK."], (3, 3)),
 }
 # outras versoes guardadas (vao para alternativos/)
 GUARDADOS = {
