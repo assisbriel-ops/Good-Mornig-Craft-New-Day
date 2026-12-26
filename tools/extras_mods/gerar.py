@@ -68,6 +68,7 @@ def toquinha(c):
     return tinta(media(caminho(f'block/{c}_wool')), [claro] * 3)
 def portal(): t = cor('9063B5'); return t * 255 / t.max()   # roxo claro do portal do Nether GM
 def micelio(): return media(caminho('block/mycelium_top'))
+def abertura(): return np.median(abrir(caminho('block/red_wool'))[..., :3].reshape(-1, 3), 0)   # fundo da tela da Mojang: vermelho do meio da la vermelha
 CAULE = cor('E0C71C')                                        # a cor do caule maduro, em todas as idades
 
 def grade(cores):
@@ -94,7 +95,7 @@ def gerar(qual, mc):
     for nome in ('pumpkinstem', 'melonstem'): salvar(np.tile([*CAULE, 255], (1, 8, 1)), f'{cm}/{nome}.png')
     salvar(np.tile([*micelio(), 255], (4, 4, 1)), f'{cm}/myceliumparticle.png')
     txt(f'{of}/color.properties', ['# Good Morning Craft: New Day. Gerado por tools/extras_mods/gerar.py',
-        'particle.water=ffffff', f'particle.portal={s(portal())}', f'lilypad={s(vitoria())}',
+        'particle.water=ffffff', f'particle.portal={s(portal())}', f'lilypad={s(vitoria())}', f'screen.loading={s(abertura())}',
         *[f'sheep.{c}={s(ovelha(c))}' for c in CORES], *[f'collar.{c}={s(toquinha(c))}' for c in CORES]])
 
     # --- Polytone ---
