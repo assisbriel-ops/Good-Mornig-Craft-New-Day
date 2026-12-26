@@ -9,3 +9,6 @@
 - Vale da 1.21.5 em diante, sem mod. Para usar: copiar `assets/` por cima de `proximas/1.21.5/assets/` (a versão sem nível, aprovada em 26/12).
 
 Gerado por `tools/livros_encantados/niveis.py`.
+
+## Livro remendado (`personagens/remendo.png`)
+Da rodada em que cada livro era um personagem, o único que ficou: Remendo com a capa de retalhos costurados, nas lãs marrom, lima, azul-clara e amarela da GM, e linha branca. O Gabriel gostou; não está em uso. Em `personagens/previa.png`, ao lado do Remendo atual.
